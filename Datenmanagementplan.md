@@ -1,4 +1,3 @@
-# **hallo world**
 wiki ist die Dokumentation -> Code für Menschen 
 -> ersetellen und dokumentieren vom Datenmanagementplan
 
