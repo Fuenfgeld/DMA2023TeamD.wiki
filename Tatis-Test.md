@@ -55,91 +55,83 @@
 
 ### **3.1 Datenerhebung (Daten generieren und bearbeiten)**
 
-1. **Beschreibung der zu erhebenden Forschungsdaten**
+**A. Beschreibung der zu erhebenden Forschungsdaten**
 
-*Voraussetzung: Einverständniserklärungen…
+* Voraussetzung: Einverständniserklärungen…
 Folgende Variablen werden erhoben:*
 
-*Die Forschungsdaten werden erfasst über …*
+* Die Forschungsdaten werden erfasst über …*
 
-*Oder: Eine Sekundäranalyse erfolgt auf existierenden Datenbeständen …*
+* Oder: Eine Sekundäranalyse erfolgt auf existierenden Datenbeständen …*
 
-1. **Verarbeitungsschritte der Rohdaten und Datenanalyse**
+**B. Verarbeitungsschritte der Rohdaten und Datenanalyse**
 
-*Transkription, Bereinigung, Anonymisierung*
+* Transkription, Bereinigung, Anonymisierung*
 
-*Die statistische Analyse erfolgt mit* **…**
+* Die statistische Analyse erfolgt mit* **…**
 
 
-1. **Maßnahmen zur Qualitätssicherung**
+**C. Maßnahmen zur Qualitätssicherung**
 
-*Die Qualität der Daten wird überprüft auf … mittels …*
-
-### **3.1 Datenerhebung (Daten generieren und bearbeiten)**
-### **3.1 Datenerhebung (Daten generieren und bearbeiten)**
+* Die Qualität der Daten wird überprüft auf … mittels …*
 
 ### **3.2 Datenspeicherung und Datenzugriff**
 
-1. **Datenorganisation inklusive Versionierung**
+**A. Datenorganisation inklusive Versionierung**
 
-*Die Ordnerstruktur ist hierarchisch klar organisiert.*
+* Die Ordnerstruktur ist hierarchisch klar organisiert.*
 
-*Dateien sind eindeutig identifiziebar und versioniert gemäß der Namenskonvention:*
+* Dateien sind eindeutig identifiziebar und versioniert gemäß der Namenskonvention:*
 
-*<Projektname>\_<Datensatzname>\_ID\_Version*
+* <Projektname>\_<Datensatzname>\_ID\_Version*
 
-*Die Daten werden mit den Formaten xy,generiert, xy aufbewahrt und xy verfügbar gemacht.*
+* Die Daten werden mit den Formaten xy,generiert, xy aufbewahrt und xy verfügbar gemacht.*
 \*
 
 
 
-1. **Datenerhaltung (inkl. Speicherung und Backup)**
+**B. Datenerhaltung (inkl. Speicherung und Backup)**
 
-*Speicherung und Backup werden während der Projektlaufzeit durch den Studienleiter/Projektleiter in Kooperation mit dem HLZ sichergestellt.
+* Speicherung und Backup werden während der Projektlaufzeit durch den Studienleiter/Projektleiter in Kooperation mit dem HLZ sichergestellt.
 Das Backup erfolgt 1mal wöchentlich.*
 
 
-1. **Zugriffssicherheit**
+**C. Zugriffssicherheit**
 
-*Technische und organisatorische Schutzmaßnahmen der Daten (Verschlüsselung, Passwortschutz, Firewall, …), auch während des Transfers*
+* Technische und organisatorische Schutzmaßnahmen der Daten (Verschlüsselung, Passwortschutz, Firewall, …), auch während des Transfers*
 
-*Beschreibung des Rechtemanagements (Beratung IT?)*
+* Beschreibung des Rechtemanagements (Beratung IT?)*
 
 ### **3.3 Datendokumentation und Metadaten erstellen**
 
-*Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für die (Roh-) Datensätze, die Transformationen sowie der Ergebnisse wird angefertigt und gespeichert in… in Zusammenarbeit mit …*
+* Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für die (Roh-) Datensätze, die Transformationen sowie der Ergebnisse wird angefertigt und gespeichert in… in Zusammenarbeit mit …*
 
-*Eine zusätzliche Dokumentation der Forschungsdaten erfolgt über Schlagwörter nach fachspezifischen Thesauri xy*
+* Eine zusätzliche Dokumentation der Forschungsdaten erfolgt über Schlagwörter nach fachspezifischen Thesauri xy*
 
-- *Folgende Dateien werden erstellt unter Beschreibung der benutzten Datenelemente und Formate und Metadaten:*
-  - *Auflistung aller generierten relevanten (Roh-) Datensätze* 
-  - *Auflistung aller relevanten Methoden, Programme, log-files*
-  - *Auflistung der Ergebnisdateien*
+  * Folgende Dateien werden erstellt unter Beschreibung der benutzten Datenelemente und Formate und Metadaten:*
+   * Auflistung aller generierten relevanten (Roh-) Datensätze* 
+   * Auflistung aller relevanten Methoden, Programme, log-files*
+   * Auflistung der Ergebnisdateien*
 
-*Metadaten werden in einem XML Schema zur Verfügung gestellt.*
+* Metadaten werden in einem XML Schema zur Verfügung gestellt.*
 
 ### **3.4 Data Sharing**
-1. ## Data Sharing
 
-1. **Publikation, Verfügbarmachung der Daten**
+**A. Publikation, Verfügbarmachung der Daten**
 
-*Alle Daten werden verfügbar gemacht. Aber es wird verschiedene Zugriffslevel geben. Anonymisierte Daten sind offen verfügbar. Sensitive Daten sind nicht öffentlich zugänglich aufgrund des Datenschutzgesetzes. Zugang kann beantragt werden über …*
-
-
-*Die Verfügbarmachung und Bereitstellung der Daten erfolgt über das Repositorium xx.*
-
-*Lizenztyp: Creative Commons CC BY Lizenz.*
-
-*Urheberrechte: ?*
+* Alle Daten werden verfügbar gemacht. Aber es wird verschiedene Zugriffslevel geben. Anonymisierte Daten sind offen verfügbar. Sensitive Daten sind nicht öffentlich zugänglich aufgrund des Datenschutzgesetzes. Zugang kann beantragt werden über …*
 
 
-1. **Langzeitarchivierung**
+* Die Verfügbarmachung und Bereitstellung der Daten erfolgt über das Repositorium xx.*
 
-*Wie in den Regeln zur guten wissenschaftlichen Praxis der DFG vorgesehen, werden die Forschungsdaten für mind. 10 Jahre archiviert. Die Langzeitarchivierung erfolgt über das HLU in der heiCloud der Universität Heidelberg. Zusätzlich werden die Projektergebnisse und alle relevanten Forschungsdaten für xx Jahre wo abgelegt.
+* Lizenztyp: Creative Commons CC BY Lizenz.*
+
+* Urheberrechte: ?*
+
+
+**B. Langzeitarchivierung**
+
+* Wie in den Regeln zur guten wissenschaftlichen Praxis der DFG vorgesehen, werden die Forschungsdaten für mind. 10 Jahre archiviert. Die Langzeitarchivierung erfolgt über das HLU in der heiCloud der Universität Heidelberg. Zusätzlich werden die Projektergebnisse und alle relevanten Forschungsdaten für xx Jahre wo abgelegt.
 Die zu erwartende Gesamtgröße beträgt maximal xx GB.*
 
-*Zusätzlich werden alle Daten intern abgelegt unter ….*
-
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-` `Draft02\_BestPractice\_DMP
+* Zusätzlich werden alle Daten intern abgelegt unter ….*
