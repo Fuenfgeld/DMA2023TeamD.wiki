@@ -125,9 +125,9 @@
 * Eine zusätzliche Dokumentation der Forschungsdaten erfolgt über Schlagwörter nach fachspezifischen Thesauri xy
 
   * Folgende Dateien werden erstellt unter Beschreibung der benutzten Datenelemente und Formate und Metadaten:
-  ** Auflistung aller generierten relevanten (Roh-) Datensätze 
-  ** Auflistung aller relevanten Methoden, Programme, log-files
-  ** Auflistung der Ergebnisdateien
+  - Auflistung aller generierten relevanten (Roh-) Datensätze 
+  - Auflistung aller relevanten Methoden, Programme, log-files
+  - Auflistung der Ergebnisdateien
 
 * Metadaten werden in einem XML Schema zur Verfügung gestellt.
 
