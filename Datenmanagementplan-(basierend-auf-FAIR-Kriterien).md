@@ -21,7 +21,7 @@
 
 **3.2.1** [**Datenorganisation inklusive Versionierung**](#321-datenorganisation-inklusive-versionierung)
 
-**3.2.2** [**Datenerhaltung (inkl. Speicherung und Backup)**](322-datenerhaltung-inkl-speicherung-und-backup)
+**3.2.2** [**Datenerhaltung (inkl. Speicherung und Backup)**](#322-datenerhaltung-inkl-speicherung-und-backup)
 
 **3.2.3** [**Zugriffssicherheit**](#323-zugriffssicherheit)
 
