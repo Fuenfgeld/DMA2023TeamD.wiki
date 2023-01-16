@@ -73,7 +73,7 @@
 
 #### **3.1.1 Beschreibung der zu erhebenden Forschungsdaten**
 
-* Voraussetzung: Einverständniserklärungen…
+* Voraussetzung: Einverständniserklärungen …
 
 * Folgende Variablen werden erhoben:
 
@@ -85,7 +85,7 @@
 
 * Transkription, Bereinigung, Anonymisierung
 
-* Die statistische Analyse erfolgt mit…
+* Die statistische Analyse erfolgt mit …
 
 
 #### **3.1.3 Maßnahmen zur Qualitätssicherung**
@@ -100,7 +100,7 @@
 
 * Dateien sind eindeutig identifiziebar und versioniert gemäß der Namenskonvention:
 
-* <Projektname>\_<Datensatzname>\_ID\_Version
+* *Projektname* *Datensatzname* *ID_Version*
 
 * Die Daten werden mit den Formaten xy,generiert, xy aufbewahrt und xy verfügbar gemacht.
 
@@ -120,14 +120,14 @@
 
 ### **3.3 Datendokumentation und Metadaten erstellen**
 
-* Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für die (Roh-) Datensätze, die Transformationen sowie der Ergebnisse wird angefertigt und gespeichert in… in Zusammenarbeit mit …
+* Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für die (Roh-) Datensätze, die Transformationen sowie der Ergebnisse wird angefertigt und gespeichert in … in Zusammenarbeit mit …
 
 * Eine zusätzliche Dokumentation der Forschungsdaten erfolgt über Schlagwörter nach fachspezifischen Thesauri xy
 
   * Folgende Dateien werden erstellt unter Beschreibung der benutzten Datenelemente und Formate und Metadaten:
-  - Auflistung aller generierten relevanten (Roh-) Datensätze 
-  - Auflistung aller relevanten Methoden, Programme, log-files
-  - Auflistung der Ergebnisdateien
+    * Auflistung aller generierten relevanten (Roh-) Datensätze 
+    * Auflistung aller relevanten Methoden, Programme, log-files
+    * Auflistung der Ergebnisdateien
 
 * Metadaten werden in einem XML Schema zur Verfügung gestellt.
 
