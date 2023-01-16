@@ -11,6 +11,8 @@
 
 **3.1** [**Datenerhebung (Daten generieren und bearbeiten)**](#31-datenerhebung-daten-generieren-und-bearbeiten)
 
+**3.1.1** [**Beschreibung der zu erhebenden Forschungsdaten**](#311-beschreibung-der-zu-erhebenden-forschungsdaten)
+
 **3.2** [**Datenspeicherung und Datenzugriff**](#32-datenspeicherung-und-datenzugriff)
 
 **3.3** [**Datendokumentation und Metadaten erstellen**](#33-datendokumentation-und-metadaten-erstellen)
@@ -55,7 +57,7 @@
 
 ### **3.1 Datenerhebung (Daten generieren und bearbeiten)**
 
-**A. Beschreibung der zu erhebenden Forschungsdaten**
+#### **3.1.1 Beschreibung der zu erhebenden Forschungsdaten**
 
 * Voraussetzung: Einverständniserklärungen…
 Folgende Variablen werden erhoben:*
@@ -64,20 +66,20 @@ Folgende Variablen werden erhoben:*
 
 * Oder: Eine Sekundäranalyse erfolgt auf existierenden Datenbeständen …*
 
-**B. Verarbeitungsschritte der Rohdaten und Datenanalyse**
+#### **3.1.2 Verarbeitungsschritte der Rohdaten und Datenanalyse**
 
 * Transkription, Bereinigung, Anonymisierung*
 
 * Die statistische Analyse erfolgt mit* **…**
 
 
-**C. Maßnahmen zur Qualitätssicherung**
+#### **3.1.3 Maßnahmen zur Qualitätssicherung**
 
 * Die Qualität der Daten wird überprüft auf … mittels …*
 
 ### **3.2 Datenspeicherung und Datenzugriff**
 
-**A. Datenorganisation inklusive Versionierung**
+#### **3.2.1 Datenorganisation inklusive Versionierung**
 
 * Die Ordnerstruktur ist hierarchisch klar organisiert.*
 
@@ -90,13 +92,13 @@ Folgende Variablen werden erhoben:*
 
 
 
-**B. Datenerhaltung (inkl. Speicherung und Backup)**
+#### **3.2.2 Datenerhaltung (inkl. Speicherung und Backup)**
 
 * Speicherung und Backup werden während der Projektlaufzeit durch den Studienleiter/Projektleiter in Kooperation mit dem HLZ sichergestellt.
 Das Backup erfolgt 1mal wöchentlich.*
 
 
-**C. Zugriffssicherheit**
+#### **3.2.3 Zugriffssicherheit**
 
 * Technische und organisatorische Schutzmaßnahmen der Daten (Verschlüsselung, Passwortschutz, Firewall, …), auch während des Transfers*
 
@@ -117,7 +119,7 @@ Das Backup erfolgt 1mal wöchentlich.*
 
 ### **3.4 Data Sharing**
 
-**A. Publikation, Verfügbarmachung der Daten**
+#### **3.4.1 Publikation, Verfügbarmachung der Daten**
 
 * Alle Daten werden verfügbar gemacht. Aber es wird verschiedene Zugriffslevel geben. Anonymisierte Daten sind offen verfügbar. Sensitive Daten sind nicht öffentlich zugänglich aufgrund des Datenschutzgesetzes. Zugang kann beantragt werden über …*
 
@@ -129,7 +131,7 @@ Das Backup erfolgt 1mal wöchentlich.*
 * Urheberrechte: ?*
 
 
-**B. Langzeitarchivierung**
+#### **3.4.2 Langzeitarchivierung**
 
 * Wie in den Regeln zur guten wissenschaftlichen Praxis der DFG vorgesehen, werden die Forschungsdaten für mind. 10 Jahre archiviert. Die Langzeitarchivierung erfolgt über das HLU in der heiCloud der Universität Heidelberg. Zusätzlich werden die Projektergebnisse und alle relevanten Forschungsdaten für xx Jahre wo abgelegt.
 Die zu erwartende Gesamtgröße beträgt maximal xx GB.*
