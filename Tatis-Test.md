@@ -3,23 +3,24 @@
 
 ## Inhaltsverzeichnis
 
-[**1**](#_gjdgxs)[	](#_gjdgxs)**Administrative Daten**
+**1.** [**Administrative Daten**](#1-administrative-daten)
 
-[**2**](#_30j0zll)[	](#_30j0zll)**Verantwortlichkeiten (Kontaktdaten)**
+**2.** [**Verantwortlichkeiten (Kontaktdaten)**](#2-verantwortlichkeiten-kontaktdaten)
 
-[**3**](#_1fob9te)[	](#_1fob9te)**Datenmanagement**
+**3.** [**Datenmanagement**](#3-datenmanagement)
 
-[**3.1**](#_3znysh7)[	](#_3znysh7)**Datenerhebung (Daten generieren und bearbeiten)**
+**3.1** [**Datenerhebung (Daten generieren und bearbeiten)**](#31-datenerhebung-daten-generieren-und-bearbeiten)
 
-[**3.2**](#_2et92p0)[	](#_2et92p0)**Datenspeicherung und Datenzugriff**
+**3.2** [**Datenspeicherung und Datenzugriff**](#32-datenspeicherung-und-datenzugriff)
 
-[**3.3**](#_tyjcwt)[	](#_tyjcwt)**Datendokumentation und Metadaten erstellen**
+**3.3** [**Datendokumentation und Metadaten erstellen**](#33-datendokumentation-und-metadaten-erstellen)
 
-[**3.4**](#_3dy6vkm)[	](#_3dy6vkm)**Data Sharing**
+**3.4** [**Data Sharing**](#34-data-sharing)
 
 
-## [**1**](#_gjdgxs) Administrative Daten
 
+
+## **1. Administrative Daten**
 
 |Projekt ID||
 | :- | :- |
@@ -36,7 +37,9 @@
 |Geplantes Publikationsdatum / Zeitraum der Datenpublikation||
 |Geplante Kosten (falls Kosten nicht durch Dritte getragen werden, z.B. für Datenmanagement (FAIRe Daten), Archivierung)||
 |Datum der Erstellung/Änderung DMP, Version|*<dd-mmm-yyyy, Version 1.0>*|
-1. # Verantwortlichkeiten (Kontaktdaten)
+
+
+## **2. Verantwortlichkeiten (Kontaktdaten)**
 
 
 |Rolle|Name / Kontaktdaten|Kommentar|
@@ -48,10 +51,9 @@
 
 
 
+## **3. Datenmanagement**
 
-1. # Datenmanagement
-
-1. ## Datenerhebung (Daten generieren und bearbeiten)
+### **3.1 Datenerhebung (Daten generieren und bearbeiten)**
 
 1. **Beschreibung der zu erhebenden Forschungsdaten**
 
@@ -73,7 +75,11 @@ Folgende Variablen werden erhoben:*
 
 *Die Qualität der Daten wird überprüft auf … mittels …*
 
-1. ## Datenspeicherung und Datenzugriff
+### **3.1 Datenerhebung (Daten generieren und bearbeiten)**
+### **3.1 Datenerhebung (Daten generieren und bearbeiten)**
+
+### **3.2 Datenspeicherung und Datenzugriff**
+
 1. **Datenorganisation inklusive Versionierung**
 
 *Die Ordnerstruktur ist hierarchisch klar organisiert.*
@@ -99,7 +105,8 @@ Das Backup erfolgt 1mal wöchentlich.*
 
 *Beschreibung des Rechtemanagements (Beratung IT?)*
 
-1. ## Datendokumentation und Metadaten erstellen
+### **3.3 Datendokumentation und Metadaten erstellen**
+
 *Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für die (Roh-) Datensätze, die Transformationen sowie der Ergebnisse wird angefertigt und gespeichert in… in Zusammenarbeit mit …*
 
 *Eine zusätzliche Dokumentation der Forschungsdaten erfolgt über Schlagwörter nach fachspezifischen Thesauri xy*
@@ -110,6 +117,8 @@ Das Backup erfolgt 1mal wöchentlich.*
   - *Auflistung der Ergebnisdateien*
 
 *Metadaten werden in einem XML Schema zur Verfügung gestellt.*
+
+### **3.4 Data Sharing**
 1. ## Data Sharing
 
 1. **Publikation, Verfügbarmachung der Daten**
