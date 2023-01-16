@@ -1,30 +1,24 @@
-|Projekt ID|	|
-|Projektname|	|
-|Projekttitel|	|
-
-Vorschlag BEST PRACTICE auf Basis des Template Datenmanagementplan
-(basierend auf FAIR Kriterien)
-
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-Inhaltsverzeichnis
-
-[**1**](#_gjdgxs)[	](#_gjdgxs)**Administrative Daten	2****
-
-[**2**](#_30j0zll)[	](#_30j0zll)**Verantwortlichkeiten (Kontaktdaten)	2**
-
-[**3**](#_1fob9te)[	](#_1fob9te)**Datenmanagement	3**
-
-[**3.1**](#_3znysh7)[	](#_3znysh7)**Datenerhebung (Daten generieren und bearbeiten)	3**
-
-[**3.2**](#_2et92p0)[	](#_2et92p0)**Datenspeicherung und Datenzugriff	3**
-
-[**3.3**](#_tyjcwt)[	](#_tyjcwt)**Datendokumentation und Metadaten erstellen	3**
-
-[**3.4**](#_3dy6vkm)[	](#_3dy6vkm)**Data Sharing	4**
+# Datenmanagementplan (basierend auf FAIR Kriterien)
 
 
-1. # Administrative Daten
+## Inhaltsverzeichnis
+
+[**1**](#_gjdgxs)[	](#_gjdgxs)**Administrative Daten**
+
+[**2**](#_30j0zll)[	](#_30j0zll)**Verantwortlichkeiten (Kontaktdaten)**
+
+[**3**](#_1fob9te)[	](#_1fob9te)**Datenmanagement**
+
+[**3.1**](#_3znysh7)[	](#_3znysh7)**Datenerhebung (Daten generieren und bearbeiten)**
+
+[**3.2**](#_2et92p0)[	](#_2et92p0)**Datenspeicherung und Datenzugriff**
+
+[**3.3**](#_tyjcwt)[	](#_tyjcwt)**Datendokumentation und Metadaten erstellen**
+
+[**3.4**](#_3dy6vkm)[	](#_3dy6vkm)**Data Sharing**
+
+
+## [**1**](#_gjdgxs) Administrative Daten
 
 
 |Projekt ID||
