@@ -125,9 +125,9 @@
 * Eine zusätzliche Dokumentation der Forschungsdaten erfolgt über Schlagwörter nach fachspezifischen Thesauri xy
 
   * Folgende Dateien werden erstellt unter Beschreibung der benutzten Datenelemente und Formate und Metadaten:
-   * Auflistung aller generierten relevanten (Roh-) Datensätze
-   * Auflistung aller relevanten Methoden, Programme, log-files
-   * Auflistung der Ergebnisdateien
+  ** Auflistung aller generierten relevanten (Roh-) Datensätze 
+  ** Auflistung aller relevanten Methoden, Programme, log-files
+  ** Auflistung der Ergebnisdateien
 
 * Metadaten werden in einem XML Schema zur Verfügung gestellt.
 
@@ -149,4 +149,4 @@
 * Wie in den Regeln zur guten wissenschaftlichen Praxis der DFG vorgesehen, werden die Forschungsdaten für mind. 10 Jahre archiviert. Die Langzeitarchivierung erfolgt über das HLU in der heiCloud der Universität Heidelberg. Zusätzlich werden die Projektergebnisse und alle relevanten Forschungsdaten für xx Jahre wo abgelegt.
 Die zu erwartende Gesamtgröße beträgt maximal xx GB.
 
-* Zusätzlich werden alle Daten intern abgelegt unter ….
+* Zusätzlich werden alle Daten intern abgelegt unter …
