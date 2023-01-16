@@ -13,11 +13,22 @@
 
 **3.1.1** [**Beschreibung der zu erhebenden Forschungsdaten**](#311-beschreibung-der-zu-erhebenden-forschungsdaten)
 
+**3.1.2** [**Verarbeitungsschritte der Rohdaten und Datenanalyse**](#312-verarbeitungsschritte-der-rohdaten-und-datenanalyse)
+
+**3.1.3** [**Maßnahmen zur Qualitätssicherung**](#313-maßnahmen-zur-qualitätssicherung)
+
 **3.2** [**Datenspeicherung und Datenzugriff**](#32-datenspeicherung-und-datenzugriff)
+
+**3.2.1** [**Datenorganisation inklusive Versionierung**](#321-datenorganisation-inklusive-versionierung)
+
+**3.2.2** [**Datenerhaltung (inkl. Speicherung und Backup)**](322-datenerhaltung-inkl-speicherung-und-backup)
+
+**3.2.3** [**Zugriffssicherheit**](#323-zugriffssicherheit)
 
 **3.3** [**Datendokumentation und Metadaten erstellen**](#33-datendokumentation-und-metadaten-erstellen)
 
 **3.4** [**Data Sharing**](#34-data-sharing)
+
 
 
 
@@ -129,7 +140,6 @@ Das Backup erfolgt 1mal wöchentlich.*
 * Lizenztyp: Creative Commons CC BY Lizenz.*
 
 * Urheberrechte: ?*
-
 
 #### **3.4.2 Langzeitarchivierung**
 
