@@ -29,6 +29,9 @@
 
 **3.4** [**Data Sharing**](#34-data-sharing)
 
+**3.4.1 [**Publikation, Verfügbarmachung der Daten**](341-publikation-verfügbarmachung-der-daten)
+
+**3.4.2 [**Langzeitarchivierung**](#342-langzeitarchivierung)
 
 
 
