@@ -1,4 +1,4 @@
-# "Projektname" DMA Gruppe D 
+# "Projektname" |  DMA Gruppe D WS22/23
 
 ## [[Willkommen]]
 
