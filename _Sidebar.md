@@ -1,6 +1,6 @@
 # "Projektname" |  DMA Gruppe D WS22/23
 
-## [[Willkommen(hier anfangen)]]
+## [[Willkommen (hier anfangen)]]
 
 ## [[Datenmanagementplan (basierend auf FAIR Kriterien)]]
 
