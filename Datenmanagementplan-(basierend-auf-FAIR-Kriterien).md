@@ -43,7 +43,7 @@
 |Projektname||
 |Projekttitel||
 |Projektbeschreibung mit Datensatzbeschreibung|<p>*Warum werden Daten erhoben ?*</p><p>*Für wen nützlich ?*</p>|
-|Projektlaufzeit (Beginn/Ende)||
+|Projektlaufzeit (Beginn/Ende)|09.01. bis 19.02.2023|
 |Forschungsförderer und –programm bzw. Eigenfinanzierung|<p></p><p></p><p></p>|
 |Projektleiter ICON||
 |Studienleiter (Principal Investigator), falls bekannt ORCID||
