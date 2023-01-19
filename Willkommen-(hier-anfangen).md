@@ -1,5 +1,0 @@
-Projektvorstellung
-
-Mitarbeiter
-
-Forschungsfrage
