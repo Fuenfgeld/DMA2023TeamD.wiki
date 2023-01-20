@@ -1,4 +1,4 @@
-#24
+[[#24]]
 
 **Willkommen zur WIKI des Projektes  "Projektname" der Gruppe DMA2023TeamD!**
 
