@@ -1,4 +1,4 @@
-[[#24]]
+[#24](https://github.com/Fuenfgeld/DMA2023TeamD/issues/24)
 
 **Willkommen zur WIKI des Projektes  "Projektname" der Gruppe DMA2023TeamD!**
 
