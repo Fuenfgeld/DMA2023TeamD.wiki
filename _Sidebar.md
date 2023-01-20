@@ -1,4 +1,4 @@
-## [[Willkommen|"Projektname"|DMA Gruppe D WS22 23]]
+## [[Home "Projektname" | DMA Gruppe D WS22 23]]
 
 ## [[Fragestellung---Hypothese]]
 
