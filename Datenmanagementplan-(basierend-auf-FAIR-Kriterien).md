@@ -1,6 +1,3 @@
-# Datenmanagementplan (basierend auf FAIR Kriterien)
-
-
 ## Inhaltsverzeichnis
 
 **1.** [**Administrative Daten**](#1-administrative-daten)
