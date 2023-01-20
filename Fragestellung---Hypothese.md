@@ -1,4 +1,4 @@
-#5
+[#5]
 
 Nach Sichtung der Quelldaten erfolgte die Formulierung folgender Hypothesen:
 
