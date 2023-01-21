@@ -49,8 +49,8 @@
 |Zuständige Ethikkommission,<br>Votum|n.a.|
 |Relevante Policies (falls vorhanden)|<p>*Research Data Policy:*</p><p>*Richtlinien für das Management von Forschungsdaten*</p><p>*Z.B. DIZ Geschäftsordnung/Nutzungsordnung*</p>|
 |Zu beachtende Vorgaben von Dritten, optional|n.a.|
-|Geplantes Publikationsdatum / Zeitraum der Datenpublikation||
-|Geplante Kosten (falls Kosten nicht durch Dritte getragen werden, z.B. für Datenmanagement (FAIRe Daten), Archivierung)||
+|Geplantes Publikationsdatum / Zeitraum der Datenpublikation|13.02.2023|
+|Geplante Kosten (falls Kosten nicht durch Dritte getragen werden, z.B. für Datenmanagement (FAIRe Daten), Archivierung)|keine|
 |Datum der Erstellung/Änderung DMP, Version|*<dd-mmm-yyyy, Version 1.0>*|
 
 
