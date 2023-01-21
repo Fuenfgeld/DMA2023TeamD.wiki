@@ -1,4 +1,4 @@
-## [[Home "ReHealthCo" | DMA Gruppe D WS22 23]]
+## [[Home Projekt "ReHealthCo" | DMA Gruppe D WS22 23]]
 
 ## [[Fragestellung---Hypothese]]
 
