@@ -37,7 +37,7 @@
 
 ## **1. Administrative Daten**
 
-|Projekt ID||
+|Projekt ID|WS_2022_23_DTeam|
 | :- | :- |
 |Projektname|ReHealthCo|
 |Projekttitel||
