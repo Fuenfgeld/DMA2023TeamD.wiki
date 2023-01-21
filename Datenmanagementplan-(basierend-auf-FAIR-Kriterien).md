@@ -39,7 +39,7 @@
 
 |Projekt ID||
 | :- | :- |
-|Projektname||
+|Projektname|ReHealthCo|
 |Projekttitel||
 |Projektbeschreibung mit Datensatzbeschreibung|<p>*Warum werden Daten erhoben ?*</p><p>*Für wen nützlich ?*</p>|
 |Projektlaufzeit (Beginn/Ende)|09.01. bis 19.02.2023|
