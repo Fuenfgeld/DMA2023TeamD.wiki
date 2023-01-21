@@ -1,4 +1,4 @@
-## [[Home Projekt "ReHealthCo" | DMA Gruppe D WS22 23](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Home-Projekt-%22ReHealthCo%22-%7C-DMA-Gruppe-D-WS22-23)]
+## [Home Projekt "ReHealthCo" | DMA Gruppe D WS22 23](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Home-Projekt-%22ReHealthCo%22-%7C-DMA-Gruppe-D-WS22-23)
 
 ## [[Fragestellung---Hypothese]]
 
