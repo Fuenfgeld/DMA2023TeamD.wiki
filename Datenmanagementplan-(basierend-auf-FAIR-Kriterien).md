@@ -45,10 +45,10 @@
 |Projektlaufzeit (Beginn/Ende)|09.01. bis 19.02.2023|
 |Forschungsförderer und –programm bzw. Eigenfinanzierung|<p></p><p></p><p></p>|
 |Projektleiter ICON||
-|Studienleiter (Principal Investigator), falls bekannt ORCID||
-|Zuständige Ethikkommission,<br>Votum||
+|Studienleiter (Principal Investigator), falls bekannt ORCID|n.a.|
+|Zuständige Ethikkommission,<br>Votum|n.a.|
 |Relevante Policies (falls vorhanden)|<p>*Research Data Policy:*</p><p>*Richtlinien für das Management von Forschungsdaten*</p><p>*Z.B. DIZ Geschäftsordnung/Nutzungsordnung*</p>|
-|Zu beachtende Vorgaben von Dritten, optional||
+|Zu beachtende Vorgaben von Dritten, optional|n.a.|
 |Geplantes Publikationsdatum / Zeitraum der Datenpublikation||
 |Geplante Kosten (falls Kosten nicht durch Dritte getragen werden, z.B. für Datenmanagement (FAIRe Daten), Archivierung)||
 |Datum der Erstellung/Änderung DMP, Version|*<dd-mmm-yyyy, Version 1.0>*|
