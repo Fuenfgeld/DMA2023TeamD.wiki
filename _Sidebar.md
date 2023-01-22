@@ -2,6 +2,8 @@
 
 ## [[Fragestellung---Hypothese]]
 
+## [Projektmanagment](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Projektmanagment)
+
 ## [[Datenmanagementplan (basierend auf FAIR Kriterien)]]
 **1.** [**Administrative Daten**](#1-administrative-daten)
 
