@@ -1,7 +1,7 @@
 [#27] Zusätze
 
 ## Projekt- und Datensatzbeschreibung
-ReHealthCo-Projekt: Untersuchung der Zusammenhänge zwischen den Investitionen der Patienten in die eigene Gesundheit und der tatsächlichen Verbesserung des Gesundheitszustands der Patienten. 
+ReHealthCo-Projekt: Untersuchung der Zusammenhänge zwischen den Investitionen der Patienten in die eigene Gesundheit und der tatsächlichen Verbesserung des Gesundheitszustands (z.B. Normalisierung der Laborwerte, Vitalzeichen) der Patienten. 
 Patienteneinwilligung und Ethik? 
 
 Um die Hypothese zu prüfen soll die Korrelation zwischen verschiedenen Daten überprüft werden:
