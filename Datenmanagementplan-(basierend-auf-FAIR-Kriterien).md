@@ -1,6 +1,6 @@
 [#27]
 
-## Inhaltsverzeichnis
+## **Inhaltsverzeichnis**
 
 ### **1.** [Administrative Daten](#1-administrative-daten)
 
