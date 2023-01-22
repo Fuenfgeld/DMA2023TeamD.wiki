@@ -51,7 +51,7 @@
 |Zu beachtende Vorgaben von Dritten, optional|n.a.|
 |Geplantes Publikationsdatum / Zeitraum der Datenpublikation|13.02.2023|
 |Geplante Kosten (falls Kosten nicht durch Dritte getragen werden, z.B. für Datenmanagement (FAIRe Daten), Archivierung)|keine|
-|Datum der Erstellung/Änderung DMP, Version|*<22-01-2023, Version 1.0>*|
+|Datum der Erstellung/Änderung DMP, Version|<22-01-2023, Version 1.0>|
 
 
 ## **2. Verantwortlichkeiten (Kontaktdaten)**
@@ -59,10 +59,12 @@
 
 |Rolle|Name / Kontaktdaten|Kommentar|
 | :- | :- | :- |
-|Forscher,|||
+|Arzt|Sabine Sayegh-Jodehl||
+|Arzt|Tatjana Groß||
+|Forscher|Jan Eric Schoberer||
 |DIZ, optional|||
 |Datenmanager||Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten|
-|Externe Partner|||
+|Externe Partner|n.a.|n.a.|
 
 
 
