@@ -4,11 +4,11 @@ ReHealthCo ist ein Data Management Projekt zu Studienzwecken basierend auf synth
 ## Stammdaten
 Die folgenden Module aus Synthea wurden für dieses Projekt als **Stammdaten** ausgewählt:
 
-> **COVID19** enthält die folgenden Tabellen: patients, medications, procedures, observations, conditions
+> **COVID19** mit den folgenden Tabellen: patients, medications, procedures, observations, conditions
 
-> **Asthma** enthält die folgenden Tabellen: patients, medications, procedures, observations, conditions
+> **Asthma** mit den folgenden Tabellen: patients, medications, procedures, observations, conditions
 
-> **metabolic_syndrome_disease** enthält die folgenden Tabellen: patients, medications, procedures, observations, conditions
+> **metabolic_syndrome_disease** mit den folgenden Tabellen: patients, medications, procedures, observations, conditions
 
 
 ## Datenbankschema
