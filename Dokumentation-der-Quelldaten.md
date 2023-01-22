@@ -2,6 +2,10 @@
 ReHealthCo ist ein Data Management Projekt zu Studienzwecken basierend auf synthetischen Patientendaten, die mit [Synthea](https://synthetichealth.github.io/synthea/) erzeugt wurden (Walonoski et al. 2017)
 
 ## Datenbankschema
+![DW_Schema](https://user-images.githubusercontent.com/122606103/213944173-e673f0c7-c3c8-4095-be77-c061a947e3bb.png)
+
+![Datenbankschema_Rohdatenbank drawio](https://user-images.githubusercontent.com/122606103/213943566-ad06108a-e5db-4a29-ad08-e732f5d1be7d.png)
+
 
 
 ## Stammdaten
