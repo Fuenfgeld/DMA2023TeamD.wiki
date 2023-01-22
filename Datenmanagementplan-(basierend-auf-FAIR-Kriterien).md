@@ -40,7 +40,7 @@
 |Projekt ID|WS_2022_23_DTeam|
 | :- | :- |
 |Projektname|ReHealthCo|
-|Projekttitel||
+|Projekttitel|Relation between Health and Cost|
 |Projektbeschreibung mit Datensatzbeschreibung|<p>*Warum werden Daten erhoben ?*</p><p>*Für wen nützlich ?*</p>|
 |Projektlaufzeit (Beginn/Ende)|09.01. bis 19.02.2023|
 |Forschungsförderer und –programm bzw. Eigenfinanzierung|<p></p><p></p><p></p>|
@@ -51,7 +51,7 @@
 |Zu beachtende Vorgaben von Dritten, optional|n.a.|
 |Geplantes Publikationsdatum / Zeitraum der Datenpublikation|13.02.2023|
 |Geplante Kosten (falls Kosten nicht durch Dritte getragen werden, z.B. für Datenmanagement (FAIRe Daten), Archivierung)|keine|
-|Datum der Erstellung/Änderung DMP, Version|*<dd-mmm-yyyy, Version 1.0>*|
+|Datum der Erstellung/Änderung DMP, Version|*<22-01-2023, Version 1.0>*|
 
 
 ## **2. Verantwortlichkeiten (Kontaktdaten)**
