@@ -61,7 +61,9 @@
 | :- | :- | :- |
 |Arzt|Sabine Sayegh-Jodehl||
 |Arzt|Tatjana Groß||
-|Forscher|Jan Eric Schoberer|SwissAnalysis>Labor für Spezialdiagnostik und klinische Chemie>Hauptstrasse 137<p>8272 Tägerwilen<p>Schweiz<p>jan.eric.schoberer@master-bids.de|
+|Forscher|Jan Eric Schoberer|SwissAnalysis
+Labor für Spezialdiagnostik und klinische Chemie
+Hauptstrasse 137<p>8272 Tägerwilen<p>Schweiz<p>jan.eric.schoberer@master-bids.de|
 |DIZ, optional|||
 |Datenmanager||Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten|
 |Externe Partner|n.a.|n.a.|
