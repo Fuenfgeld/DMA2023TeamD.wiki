@@ -103,3 +103,10 @@ Die Tabelle enthält die folgenden Spalten:
 
 ## conditions
 
+
+***
+noch zu verarbeitende Infos
+
+Index
+
+**Asthma**: patients - FIRST, LAST - Indexname (für beide Spalten) "idx_contacts_asthma_name" ; medications - PATIENT - Indexname "idx_patname_asthma_medications"; procedures - PATIENT - Indexname "idx_patname_asthma_procedures"; observations - PATIENT - Indexname "idx_patname_asthma_observations"; conditions - PATIENT - Indexname "idx_patname_asthma_conditions"
