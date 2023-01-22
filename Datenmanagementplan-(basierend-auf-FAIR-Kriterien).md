@@ -59,8 +59,8 @@
 
 |Rolle|Name / Kontaktdaten|Kommentar|
 | :- | :- | :- |
-|Arzt|Sabine Sayegh-Jodehl||
-|Arzt|Tatjana Groß||
+|Ärztin|Sabine Sayegh-Jodehl||
+|Ärztin|Tatjana Groß|Studentin im Online-Master-Studiengang „Biomedizinische Informatik und Data Science“<br>tatjana.gross@master-bids.de|
 |Forscher|Jan Eric Schoberer|SwissAnalysis<br>Labor für Spezialdiagnostik und klinische Chemie<br>Hauptstrasse 137<br>8272 Tägerwilen<br>Schweiz<br>jan.eric.schoberer@master-bids.de|
 |DIZ, optional|||
 |Datenmanager||Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten|
