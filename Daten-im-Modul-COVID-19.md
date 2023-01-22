@@ -103,3 +103,11 @@ Die Tabelle enthält die folgenden Spalten:
 
 ## conditions
 
+
+
+***
+
+## Indexe:
+
+**COVID19**: patients - FIRST, LAST - Indexname (für beide Spalten) "idx_contacts_name" ; medications - PATIENT - Indexname "idx_patname_medications"; procedures - PATIENT - Indexname "idx_patname_procedures"; observations - PATIENT - Indexname "idx_patname_observations"; conditions - PATIENT - Indexname "idx_patname_conditions"
+
