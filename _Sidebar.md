@@ -39,11 +39,15 @@
 
 ## [[Dokumentation der Quelldaten]]
 
-[Daten im Modul COVID 19](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Daten-im-Modul-COVID-19)
+[Stammdaten](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dokumentation-der-Quelldaten#stammdaten)
 
-[Daten im Modul Asthma](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Daten-im-Modul-Asthma)
+[Datenbankschema](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dokumentation-der-Quelldaten#datenbankschema)
 
-[Daten im Modul metabolic_syndrome_disease](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Daten-im-Modul-metabolic_syndrome_disease)
+> [Daten im Modul COVID 19](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Daten-im-Modul-COVID-19)
 
-## [[Projektmanagement]]
+> [Daten im Modul Asthma](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Daten-im-Modul-Asthma)
+
+> [Daten im Modul metabolic_syndrome_disease](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Daten-im-Modul-metabolic_syndrome_disease)
+
+
 
