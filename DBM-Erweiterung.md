@@ -1,4 +1,4 @@
-[#27] Zusätze
+[ #27 ] Zusätze
 
 # 1. Administrative Daten
 ## Projekt- und Datensatzbeschreibung
