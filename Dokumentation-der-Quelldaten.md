@@ -1,6 +1,11 @@
 #6 [Datenmodell](https://github.com/Fuenfgeld/DMA2023TeamD/issues/6)
+[Stammdaten](#Stammdaten)
 
 ReHealthCo ist ein Data Management Projekt zu Studienzwecken basierend auf synthetischen Patientendaten, die mit [Synthea](https://synthetichealth.github.io/synthea/) erzeugt wurden (Walonoski et al. 2017)
+
+Zunächst werden die gleichartigen Tabellen mit gleichem Relationsschemata der verschieden Datenbanken kombiniert.
+--> einfügen Code
+
 
 ## Stammdaten
 Die folgenden Module aus Synthea wurden für dieses Projekt als **Stammdaten** ausgewählt:
