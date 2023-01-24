@@ -74,17 +74,24 @@
 
 #### **3.1.1 Beschreibung der zu erhebenden Forschungsdaten**
 
-* Voraussetzung: Einverständniserklärungen …
-
 * Folgende Variablen werden erhoben:
 
 * Die Forschungsdaten werden erfasst über …
 
 * Oder: Eine Sekundäranalyse erfolgt auf existierenden Datenbeständen …
 
-Den Ursprung der Daten, anhand welcher die Fragestellung analysiert werden soll, bilden synthetische Patientendaten. Diese werden vom Synthea<sup>TM</sup> bezogen. In Synthea<sup>TM</sup> werden synthetische Patientendaten generiert, welche die vollständige Anamnese der Patienten darstellen soll. (Da es sich um synthetische Patientendaten handelt, ist es nicht notwendig, dass Einverständniserklärungen der Patienten eingeholt werden.) Bei realen Patienten muss sonst darauf geachtet werden, dass 
+Den Ursprung der Daten, anhand welcher die Fragestellung analysiert werden soll, bilden synthetische Patientendaten. Diese werden vom Synthea<sup>TM</sup> bezogen. In Synthea<sup>TM</sup> werden synthetische Patientendaten generiert, welche die vollständige Anamnese der Patienten darstellen soll. (Da es sich um synthetische Patientendaten handelt, ist es nicht notwendig, dass Einverständniserklärungen der Patienten eingeholt werden.) Bei realen Patienten muss sonst darauf geachtet werden, dass ???DIE DATEN ANONYMISIERT VORLIEGEN UND SICH AN DIE DSGVO GEHALTEN WIRD??? - WIRD NOCH BEARBEITET.
+
+Verweis auf Quelldaten und auf Synthea<sup>TM</sup>
+Datenspeicherung (Drive) und Datenverfügbarkeit
 
 #### **3.1.2 Verarbeitungsschritte der Rohdaten und Datenanalyse**
+
+* Im Projekt wird sich auf die Daten in den Datenbanken: 'Asthma', 'Covid19' und 'Metabolic_Syndrom_Disease' bezogen. In den Datenbanken wird sich wiederum auf die Relationen 'patients', 'conditions', 'observations', 'medication' und 'procedures' bezogen. 
+
+* Verknüpfung zu Stammdaten und Datenbankschema
+
+* Datenverarbeitung .csv Quelldaten (SQL Panada?)
 
 * Transkription, Bereinigung, Anonymisierung
 
@@ -110,6 +117,10 @@ Den Ursprung der Daten, anhand welcher die Fragestellung analysiert werden soll,
 
 #### **3.2.2 Datenerhaltung (inkl. Speicherung und Backup)**
 
+* Speicherung der Rohdaten vorerst im .csv Format auf Google drive
+
+* aus Rohdaten Generierung von Stammdaten durch Auswahl von geeigneten Attributen
+
 * Speicherung und Backup werden während der Projektlaufzeit durch den Studienleiter/Projektleiter in Kooperation mit dem HLZ sichergestellt.
 
 * Das Backup erfolgt 1mal wöchentlich.
@@ -129,7 +140,15 @@ Den Ursprung der Daten, anhand welcher die Fragestellung analysiert werden soll,
 
   * Folgende Dateien werden erstellt unter Beschreibung der benutzten Datenelemente und Formate und Metadaten:
     * Auflistung aller generierten relevanten (Roh-) Datensätze 
+      * patients
+      * conditions
+      * observations
+      * medications
+      * procedures
     * Auflistung aller relevanten Methoden, Programme, log-files
+      * Google Colaboratory
+      * GitHub
+      * SQLite
     * Auflistung der Ergebnisdateien
 
 * Metadaten werden in einem XML Schema zur Verfügung gestellt.
@@ -153,3 +172,7 @@ Den Ursprung der Daten, anhand welcher die Fragestellung analysiert werden soll,
 Die zu erwartende Gesamtgröße beträgt maximal xx GB.
 
 * Zusätzlich werden alle Daten intern abgelegt unter …
+
+* Quelldaten: noch nicht anonymisiert
+
+* Öffentliche Daten: Patienten sind anonym - Pseudonym verwendet
