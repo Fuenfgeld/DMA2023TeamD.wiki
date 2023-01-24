@@ -59,9 +59,9 @@
 
 |Rolle|Name / Kontaktdaten|Kommentar|
 | :- | :- | :- |
-|Ärztin|Dr. med. Sabine Sayegh-Jodehl||Studentin im Online-Master-Studiengang „Biomedizinische Informatik und Data Science“
+|Ärztin|Dr. med. Sabine Sayegh-Jodehl|Studentin im Online-Master-Studiengang „Biomedizinische Informatik und Data Science“
 |Ärztin|Tatjana Groß|Studentin im Online-Master-Studiengang „Biomedizinische Informatik und Data Science“<br>tatjana.gross@master-bids.de|
-|Forscher|Jan Eric Schoberer|SwissAnalysis<br>Labor für Spezialdiagnostik und klinische Chemie<br>Hauptstrasse 137<br>8272 Tägerwilen<br>Schweiz<br>jan.eric.schoberer@master-bids.de|
+|Forscher|Jan Eric Schoberer|Student im Online-Master-Studiengang „Biomedizinische Informatik und Data Science“<br>jan.eric.schoberer@master-bids.de|
 |DIZ, optional|||
 |Datenmanager||Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten|
 |Externe Partner|n.a.|n.a.|
@@ -81,6 +81,8 @@
 * Die Forschungsdaten werden erfasst über …
 
 * Oder: Eine Sekundäranalyse erfolgt auf existierenden Datenbeständen …
+
+Den Ursprung der Daten, anhand welcher die Fragestellung analysiert werden soll, bilden synthetische Patientendaten. Diese werden vom Synthea<sup>TM</sup> bezogen. In Synthea<sup>TM</sup> werden synthetische Patientendaten generiert, welche die vollständige Anamnese der Patienten darstellen soll. (Da es sich um synthetische Patientendaten handelt, ist es nicht notwendig, dass Einverständniserklärungen der Patienten eingeholt werden.) Bei realen Patienten muss sonst darauf geachtet werden, dass 
 
 #### **3.1.2 Verarbeitungsschritte der Rohdaten und Datenanalyse**
 
