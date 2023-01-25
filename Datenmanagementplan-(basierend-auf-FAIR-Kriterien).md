@@ -44,7 +44,7 @@
 |Projektbeschreibung mit Datensatzbeschreibung|<p>*Die (synthetischen) Patientendaten werden generiert, um die Datenstruktur eines Gesundheitssystems darzustellen. Neben der Darstellung der Anamnese von Patienten und dem Teilen von Patientenbefunden zwischen den Krankenhäusern werden die Daten auch für die Abrechnung der Krankenkasse benutzt. Außerdem kann auf die Datenbank zurückgegriffen werden, um medizinische Fragestellungen zu beantworten, da eine Vielzahl von Daten von Patienten mit unterschiedlichen Krankheitsbildern vorliegt. In diesem Projekt wird untersucht ob es für Patienten einen Zusammenhang zwischen Kosten und Gesundheit gibt.*</p><p>*Anhand der Datenbank ist es allen Zugriffsberechtigten möglich medizinische Fragestellungen beantworten, ohne vorher eigene Daten sammeln zu müssen.*</p>|
 |Projektlaufzeit (Beginn/Ende)|09.01. bis 19.02.2023|
 |Forschungsförderer und –programm bzw. Eigenfinanzierung|Eigenfinanzierung|
-|Projektleiter ICON||
+|Projektleiter|Dr. rer. nat. Maximilian Fünfgeld|
 |Studienleiter (Principal Investigator), falls bekannt ORCID|n.a.|
 |Zuständige Ethikkommission,<br>Votum|n.a.|
 |Relevante Policies (falls vorhanden)|<p>*Research Data Policy:*</p><p>*Richtlinien für das Management von Forschungsdaten*</p><p>*Z.B. DIZ Geschäftsordnung/Nutzungsordnung*</p>|
