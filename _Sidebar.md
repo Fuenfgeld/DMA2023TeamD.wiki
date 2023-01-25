@@ -5,11 +5,11 @@
 
 * [[Datenmanagementplan (basierend auf FAIR Kriterien)]]
 
-> **1.** [Administrative Daten](#1-administrative-daten)
+> * [Administrative Daten](#1-administrative-daten)
 
-> **2.** [Verantwortlichkeiten (Kontaktdaten)](#2-verantwortlichkeiten-kontaktdaten)
+> * [Verantwortlichkeiten (Kontaktdaten)](#2-verantwortlichkeiten-kontaktdaten)
 
-> **3.** [Datenmanagement](#3-datenmanagement)
+> * [Datenmanagement](#3-datenmanagement)
 
 * [[Dokumentation der Quelldaten]]
 
