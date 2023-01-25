@@ -1,4 +1,4 @@
-[#27] (https://github.com/Fuenfgeld/DMA2023TeamD/issues/27)
+[Issue#27](#27)
 
 ## **Inhaltsverzeichnis**
 
