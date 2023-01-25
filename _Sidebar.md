@@ -6,9 +6,7 @@
 * [[Datenmanagementplan (basierend auf FAIR Kriterien)]]
 
 > * [Administrative Daten](#1-administrative-daten)
-
 > * [Verantwortlichkeiten (Kontaktdaten)](#2-verantwortlichkeiten-kontaktdaten)
-
 > * [Datenmanagement](#3-datenmanagement)
 
 * [[Dokumentation der Quelldaten]]
