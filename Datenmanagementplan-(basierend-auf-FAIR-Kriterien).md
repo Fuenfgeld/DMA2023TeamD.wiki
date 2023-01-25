@@ -1,4 +1,4 @@
-[#27] (https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Datenmanagementplan-%28basierend-auf-FAIR-Kriterien%29/_edit) 
+[#27] (https://github.com/Fuenfgeld/DMA2023TeamD/issues/27)
 
 ## **Inhaltsverzeichnis**
 
