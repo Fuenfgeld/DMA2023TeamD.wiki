@@ -41,7 +41,7 @@
 | :- | :- |
 |Projektname|ReHealthCo|
 |Projekttitel|Relation between Health and Cost|
-|Projektbeschreibung mit Datensatzbeschreibung|<p>*Warum werden Daten erhoben ?*</p><p>*Für wen nützlich ?*</p>|
+|Projektbeschreibung mit Datensatzbeschreibung|<p>*Die (synthetischen) Patientendaten werden generiert, um die Datenstruktur eines Gesundheitssystems darzustellen. Neben der Darstellung der Anamnese von Patienten und dem Teilen von Patientenbefunden zwischen den Krankenhäusern werden die Daten auch für die Abrechnung der Krankenkasse benutzt. Außerdem kann auf die Datenbank zurückgegriffen werden, um medizinische Fragestellungen zu beantworten, da eine Vielzahl von Daten von Patienten mit unterschiedlichen Krankheitsbildern vorliegt. In diesem Projekt wird untersucht ob es für Patienten einen Zusammenhang zwischen Kosten und Gesundheit gibt.*</p><p>*Anhand der Datenbank ist es allen Zugriffsberechtigten möglich medizinische Fragestellungen beantworten, ohne vorher eigene Daten sammeln zu müssen.*</p>|
 |Projektlaufzeit (Beginn/Ende)|09.01. bis 19.02.2023|
 |Forschungsförderer und –programm bzw. Eigenfinanzierung|<p></p><p></p><p></p>|
 |Projektleiter ICON||
