@@ -98,7 +98,7 @@ Datenspeicherung (Drive) und Datenverfügbarkeit
 * Die statistische Analyse erfolgt mit …
 
 
-#### **3.1.3 Maßnahmen zur Qualitätssicherung**
+#### **3.1.3 ???MAßNAHMEN DER QUALITÄTSSICHERUNG???**
 
 * Die Qualität der Daten wird überprüft auf … mittels …
 
