@@ -43,7 +43,7 @@
 |Projekttitel|Relation between Health and Cost|
 |Projektbeschreibung mit Datensatzbeschreibung|<p>*Die (synthetischen) Patientendaten werden generiert, um die Datenstruktur eines Gesundheitssystems darzustellen. Neben der Darstellung der Anamnese von Patienten und dem Teilen von Patientenbefunden zwischen den Krankenhäusern werden die Daten auch für die Abrechnung der Krankenkasse benutzt. Außerdem kann auf die Datenbank zurückgegriffen werden, um medizinische Fragestellungen zu beantworten, da eine Vielzahl von Daten von Patienten mit unterschiedlichen Krankheitsbildern vorliegt. In diesem Projekt wird untersucht ob es für Patienten einen Zusammenhang zwischen Kosten und Gesundheit gibt.*</p><p>*Anhand der Datenbank ist es allen Zugriffsberechtigten möglich medizinische Fragestellungen beantworten, ohne vorher eigene Daten sammeln zu müssen.*</p>|
 |Projektlaufzeit (Beginn/Ende)|09.01. bis 19.02.2023|
-|Forschungsförderer und –programm bzw. Eigenfinanzierung|<p></p><p></p><p></p>|
+|Forschungsförderer und –programm bzw. Eigenfinanzierung|Eigenfinanzierung|
 |Projektleiter ICON||
 |Studienleiter (Principal Investigator), falls bekannt ORCID|n.a.|
 |Zuständige Ethikkommission,<br>Votum|n.a.|
@@ -51,7 +51,7 @@
 |Zu beachtende Vorgaben von Dritten, optional|n.a.|
 |Geplantes Publikationsdatum / Zeitraum der Datenpublikation|13.02.2023|
 |Geplante Kosten (falls Kosten nicht durch Dritte getragen werden, z.B. für Datenmanagement (FAIRe Daten), Archivierung)|keine|
-|Datum der Erstellung/Änderung DMP, Version|<22-01-2023, Version 1.0>|
+|Datum der Erstellung/Änderung DMP, Version|<25-01-2023, Version 1.1>|
 
 
 ## **2. Verantwortlichkeiten (Kontaktdaten)**
@@ -74,9 +74,9 @@
 
 #### **3.1.1 Beschreibung der zu erhebenden Forschungsdaten**
 
-* Folgende Variablen werden erhoben:
+* Folgende Variablen werden erhoben: ???GESAMTE KOSTEN, KOSTEN KRANKENKASSE, KOSTEN EIGENBETEILIGUNG; ALTER DER PATIENTEN, ANZAHL AN DIAGNOSEN ÜBER DIE LEBENSSPANNE, ANZAHL DER MEDIKAMENTE/ PROZEDUREN???
 
-* Die Forschungsdaten werden erfasst über …
+* Die Forschungsdaten werden erfasst über ???GOOGLE COLAB???
 
 * Oder: Eine Sekundäranalyse erfolgt auf existierenden Datenbeständen …
 
