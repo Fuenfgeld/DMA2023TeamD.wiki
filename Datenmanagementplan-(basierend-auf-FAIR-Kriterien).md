@@ -87,7 +87,7 @@ Datenspeicherung (Drive) und Datenverfügbarkeit
 
 * Im Projekt wird sich auf die Daten in den Datenbanken: 'Asthma', 'Covid19' und 'Metabolic_Syndrom_Disease' bezogen. In den Datenbanken wird sich wiederum auf die Relationen 'patients', 'conditions', 'observations', 'medication' und 'procedures' bezogen. 
 
-* Verknüpfung zu Stammdaten und [Datenbankschema] (https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dokumentation-der-Quelldaten#datenbankschema)
+* Verknüpfung zu Stammdaten und [Datenbankschema](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dokumentation-der-Quelldaten#datenbankschema)
 
 * Datenverarbeitung .csv Quelldaten (SQL Panada?)
 
