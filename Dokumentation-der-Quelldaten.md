@@ -7,7 +7,7 @@ Zunächst werden die gleichartigen Tabellen mit gleichem Relationsschemata der v
 --> einfügen Code
 
 
-## Stammdaten
+## * Stammdaten
 Die folgenden Module aus Synthea wurden für dieses Projekt als **Stammdaten** ausgewählt:
 
 > **COVID19** mit den folgenden Tabellen: patients, medications, procedures, observations, conditions
@@ -17,7 +17,7 @@ Die folgenden Module aus Synthea wurden für dieses Projekt als **Stammdaten** a
 > **metabolic_syndrome_disease** mit den folgenden Tabellen: patients, medications, procedures, observations, conditions
 
 
-## Datenbankschema
+## * Datenbankschema
 Als **Stammdatensatz** werden die folgenden äquivalent aufgebauten Datenbanken kombiniert:
 COVID-19 , Asthma und Metabolic-Syndrom
 
