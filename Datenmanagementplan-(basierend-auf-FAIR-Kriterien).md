@@ -24,13 +24,13 @@
 
 > #### **3.2.3** [**Zugriffssicherheit**](#323-zugriffssicherheit)
 
-> ### **3.3** [**Datendokumentation und Metadaten erstellen**](#33-datendokumentation-und-metadaten-erstellen)
+> #### **3.3** [**Datendokumentation und Metadaten erstellen**](#33-datendokumentation-und-metadaten-erstellen)
 
-> ### **3.4** [**Data Sharing**](#34-data-sharing)
+> #### **3.4** [**Data Sharing**](#34-data-sharing)
 
 > #### **3.4.1** [**Publikation, Verfügbarmachung der Daten**](#341-publikation-verfügbarmachung-der-daten)
 
-> ####**3.4.2** [**Langzeitarchivierung**](#342-langzeitarchivierung)
+> #### **3.4.2** [**Langzeitarchivierung**](#342-langzeitarchivierung)
 
 
 
