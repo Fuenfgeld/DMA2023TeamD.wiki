@@ -42,18 +42,17 @@
 |Projektname|ReHealthCo|
 |Projekttitel|Relation between Health and Cost|
 |Projektbeschreibung mit Datensatzbeschreibung|<p>*Die (synthetischen) Patientendaten werden generiert, um die Datenstruktur eines Gesundheitssystems darzustellen. Neben der Darstellung der Anamnese von Patienten und dem Teilen von Patientenbefunden zwischen den Krankenhäusern werden die Daten auch für die Abrechnung der Krankenkasse benutzt. Außerdem kann auf die Datenbank zurückgegriffen werden, um medizinische Fragestellungen zu beantworten, da eine Vielzahl von Daten von Patienten mit unterschiedlichen Krankheitsbildern vorliegt. In diesem Projekt wird untersucht ob es für Patienten einen Zusammenhang zwischen Kosten und Gesundheit gibt.*</p><p>*Anhand der Datenbank ist es allen Zugriffsberechtigten möglich medizinische Fragestellungen beantworten, ohne vorher eigene Daten sammeln zu müssen.*</p>|
-|Projektlaufzeit (Beginn/Ende)|09.01. bis 19.02.2023|
+|Projektlaufzeit (Beginn/Ende)|09.01. bis 17.02.2023|
 |Forschungsförderer und –programm bzw. Eigenfinanzierung|Eigenfinanzierung|
 |Projektleiter|Dr. rer. nat. Maximilian Fünfgeld|
 |Studienleiter (Principal Investigator), falls bekannt ORCID|n.a.|
 |Zuständige Ethikkommission,<br>Votum|n.a.|
 |Relevante Policies (falls vorhanden)|<p>*Research Data Policy:*</p><p>*Richtlinien für das Management von Forschungsdaten*</p><p>*Z.B. DIZ Geschäftsordnung/Nutzungsordnung*</p>|
 |Zu beachtende Vorgaben von Dritten, optional|n.a.|
-|Geplantes Publikationsdatum / Zeitraum der Datenpublikation|13.02.2023|
+|Geplantes Publikationsdatum / Zeitraum der Datenpublikation|17.02.2023|
 |Geplante Kosten (falls Kosten nicht durch Dritte getragen werden, z.B. für Datenmanagement (FAIRe Daten), Archivierung)|keine|
 |Datum der Erstellung/Änderung DMP, Version|<25-01-2023, Version 1.1>|
 
-[#27] (https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Datenmanagementplan-%28basierend-auf-FAIR-Kriterien%29/_edit) befüllen Projektbeschreibung mit Datensatzbeschreibung - zu viel Inhalt?
 
 ## **2. Verantwortlichkeiten (Kontaktdaten)**
 
@@ -63,9 +62,7 @@
 |Ärztin|Dr. med. Sabine Sayegh-Jodehl|Studentin im Online-Master-Studiengang „Biomedizinische Informatik und Data Science“
 |Ärztin|Tatjana Groß|Studentin im Online-Master-Studiengang „Biomedizinische Informatik und Data Science“<br>tatjana.gross@master-bids.de|
 |Forscher|Jan Eric Schoberer|Student im Online-Master-Studiengang „Biomedizinische Informatik und Data Science“<br>jan.eric.schoberer@master-bids.de|
-|DIZ, optional|||
-|Datenmanager||Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten|
-|Externe Partner|n.a.|n.a.|
+
 
 
 
