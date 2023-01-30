@@ -2,9 +2,9 @@
 * [[Fragestellung---Hypothese]]
 * [Projektmanagment](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Projektmanagment)
 # [[Datenmanagementplan (basierend auf FAIR Kriterien)]]
-> * [Administrative Daten](#1-administrative-daten)
-> * [Verantwortlichkeiten (Kontaktdaten)](#2-verantwortlichkeiten-kontaktdaten)
-> * [Datenmanagement](#3-datenmanagement)
+* [Administrative Daten](#1-administrative-daten)
+* [Verantwortlichkeiten (Kontaktdaten)](#2-verantwortlichkeiten-kontaktdaten)
+* [Datenmanagement](#3-datenmanagement)
 
 # [[Dokumentation der Quelldaten]]
 ## [Datenbankschema](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dokumentation-der-Quelldaten#datenbankschema)
