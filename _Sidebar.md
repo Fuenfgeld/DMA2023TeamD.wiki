@@ -1,5 +1,5 @@
 ## [Home Projekt "ReHealthCo" | DMA Gruppe D WS22 23](https://github.com/Fuenfgeld/DMA2023TeamD/wiki)
-## [[Fragestellung-Erstellung der Hypothese]](https://github.com/Fuenfgeld/DMA2023TeamD/wiki#fragestellung-erstellung-der-hypothese)
+## [Fragestellung-Erstellung der Hypothese](https://github.com/Fuenfgeld/DMA2023TeamD/wiki#fragestellung-erstellung-der-hypothese)
 ## [Projektmanagment](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Projektmanagment)
 # [[Datenmanagementplan (basierend auf FAIR Kriterien)]]
 * [Administrative Daten](#1-administrative-daten)
