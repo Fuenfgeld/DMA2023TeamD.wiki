@@ -7,29 +7,40 @@ graph TD
 ```
 
 ```mermaid
-mindmap
-    id[I am a square];
+flowchart TD;
+  A((patient));
+  B-->A;
+  C-->A;
+  D-->A;
+  E-->A;
+  F-->A;
 ```
 
-mindmap [central node name]
-    [title A title]
-    [?parent]-->[name] [position] [bg-color] [text-color]
-    -->mindmap-notation:right white black
-    mindmap-notation-->has
-    has-->position
-    has-->bg-color
-    has-->text-color
-    position-->positions
-    positions-->top
-    positions-->bottom
-    positions-->left
-    positions-->right
-    positions-->top-left
-    positions-->top-right
-    positions-->bottom-left
-    positions-->bottom-right
-    -->implementation:bottom blue
-    implementation-->d3 is hard:red white
-    -->backlog
-    backlog-->TODO:yellow
-    backlog-->notation to set a node as collapsed or expanded, provided they can be expanded on-click
+```mermaid
+graph LR
+  A((patients))
+  B[medication]
+  C[conditions]
+  D[procedures]
+  E[observations]
+
+  B-->A;
+  C-->A;
+  D-->A;
+  E-->A;
+```
+
+```mermaid
+classDiagram
+
+  class patients
+  patients : Total-Cost
+  patients : +death()
+  patients : +age()
+  
+  class medication
+  patients <|-- medication
+  patients <|-- conditions
+  patients <|-- procedures
+  patients <|-- observations
+```  
