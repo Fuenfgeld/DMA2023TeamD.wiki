@@ -22,15 +22,30 @@ Zunächst wird eine leere **ReHealthCo-Projektdatenbank** angelegt.
       "outputs": []
     },
 ```
-https://github.com/Fuenfgeld/DMA2023TeamD/blob/4e1d1218d618a9066fbefd52b145768759104d11/ReHealthCo.ipynb?short_path=856dabc#L159-L174
+[Link to Code](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/dev_branch_EDA_Prediction/ReHealthCo.ipynb#scrollTo=Etsz1N7Qp7zz&line=1&uniqifier=1)
+
 
 
 Zur Herstellung eines **Stammdatensatz** werden daraufhin Daten der Tabellen gleicher Relationsschemata (patients, medications, procedures, observations, conditions) aus den Synthea-Modulen **COVID19**, **Asthma** und  **metabolic_syndrome_disease**    zusammengeführt in der ReHealthCo-Projektdatenbank.
 
+```# Get connections to the databases 
+# von asthma nach rehealthco
+def copy_table(rhc_conn, ast_cur, rhc_cur, table_name):
+  ast_cur.execute(f'SELECT * FROM {table_name}')
+  output = ast_cur.fetchall()   # Returns the results as a list.
+  # Insert those contents into another table.
+  for row in output:
+      rowlen = len(row)
+      repstring = ""
+      for i in range(rowlen -1):
+        repstring += "?,"
+      repstring += "?"
+      rhc_cur.execute(f'INSERT INTO {table_name} VALUES ({repstring})', row)
+  # Cleanup
+  rhc_conn.commit()
+```
 
-[rehealthco befüllen](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/dev_branch_EDA_Prediction/ReHealthCo.ipynb#scrollTo=8rZy6v1iRZFC&line=15&uniqifier=1)https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/dev_branch_EDA_Prediction/ReHealthCo.ipynb#scrollTo=8rZy6v1iRZFC&line=1&uniqifier=1
-
-
+[Link to code](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/dev_branch_EDA_Prediction/ReHealthCo.ipynb#scrollTo=8rZy6v1iRZFC&line=15&uniqifier=1)
 
 
 
