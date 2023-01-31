@@ -7,6 +7,6 @@ graph TD
 ```
 
 ```mermaid
-mindmap;
+mindmap
     id[I am a square];
 ```
