@@ -53,4 +53,5 @@ def copy_table(rhc_conn, ast_cur, rhc_cur, table_name):
 [Link to Code](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/dev_branch_EDA_Prediction/ReHealthCo.ipynb#scrollTo=MRvMREOeW4tb&line=1&uniqifier=1)
 
 Schematische Darstellung des **ReHaelthCo Data Warehouses**:
+
 ![Datenbankschema ReHealthCo-Projektdatenbank](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/Diagramme/Datenbankschema_ReHealthCo.jpg)
