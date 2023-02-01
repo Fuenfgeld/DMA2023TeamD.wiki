@@ -24,7 +24,7 @@ classDiagram
 
   note for ReHealthCo "Sammlung ausgewählter .csv files\naus Asthma, Covid19 und\nMetabolic_Syndrom_Disease"
 
-  Asthma : Relationen:
+  Asthma : Relationen
   Asthma : patients.csv()
   Asthma : conditions.csv()
   Asthma : observations.csv()
