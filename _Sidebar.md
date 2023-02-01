@@ -1,5 +1,5 @@
 # [[Home des Projekts ReHealthCo]]
-## [Einführung](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Home-des-Projekts-ReHealthCo#einf%C3%BChrung)
+* [Einführung](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Home-des-Projekts-ReHealthCo#einf%C3%BChrung)
 ## [Fragestellung-Erstellung der Hypothese](https://github.com/Fuenfgeld/DMA2023TeamD/wiki#fragestellung-erstellung-der-hypothese)
 ## [Projektmanagment](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Projektmanagment)
 # [[Datenmanagementplan (basierend auf FAIR Kriterien)]]
