@@ -1,3 +1,5 @@
+[#54](https://github.com/Fuenfgeld/DMA2023TeamD/issues/54)
+
 ```mermaid
 ---
 title: Flowchart
@@ -22,6 +24,7 @@ classDiagram
 
   note for ReHealthCo "Sammlung ausgewählter .csv files\naus Asthma, Covid19 und\nMetabolic_Syndrom_Disease"
 
+  Asthma : Relationen:
   Asthma : patients.csv()
   Asthma : conditions.csv()
   Asthma : observations.csv()
