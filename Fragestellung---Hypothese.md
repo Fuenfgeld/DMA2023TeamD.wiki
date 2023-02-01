@@ -1,11 +1,15 @@
-[#5]
+**ReHealthCo-Projekt:** 
 
-**ReHealthCo-Projekt:** Untersuchung der Zusammenhänge zwischen den Investitionen der Patienten in die eigene Gesundheit und der tatsächlichen Verbesserung des Gesundheitszustands der Patienten (z.B. Normalisierung der Laborwerte, Vitalzeichen). Patienteneinwilligung und Ethik?
+untersucht Zusammenhänge zwischen der Investition in Behandlungen und den von Patient:innen selbst in ihre eigene Gesundheit investierten Betrag im Verhältnis zur erreichten Verbesserung ihres Gesundheitszustands. 
 
-Um die Hypothese zu prüfen soll die Korrelation zwischen verschiedenen Daten überprüft werden:
+**Hypothese 1:**
+Je höher die Behandlungskosten insgesamt, desto besser der Gesundheitszustand der Patient:innen.
 
-* Zum einen werden die Kosten, die ein Patient über sein ganzes Leben in das Gesundheitssystem investiert hat, herangezogen. Diese beinhalten sowohl die Krankenkassenbeiträge, als auch die Kosten, die nicht von der Krankenkasse getragen werden.
-* Zum anderen wird der Gesundheitszustand über die Lebensdauer (bei bereits verstorbenen Patienten), als auch die Anzahl der Diagnosen im Leben eines Patienten, dargelegt.
-* Um die Patienten besser vergleichen zu können, werden sie nach ihrem Alter in Gruppen geteilt.
+**Hypothese 2:**
+Je mehr Kosten Patient:innen eigenfinanzieren bei Ihrer Gesundheitsversorgung, desto schneller werden sie gesünder.
 
-Die Ergebnisse der Hypothese sollen zeigen, dass eine Investition in das Gesundheitswesen zu einem besseren Gesundheitszustand und einer längeren Lebenserwartung führen.
+Um diese Hypothesen zu prüfen werden folgende Betrachtungen unternommen:
+- Es werden die Gesamtkosten zu dem von Patiente:innen bezahltem Eigenanteil in Verhältnis gesetzt.
+- Es wird die Häufigkeit der beobachteten Diagnosen erhoben
+- Die Gruppe der Patienten wird nach Alter gruppiert
+- Bereits verstorbene Patienten werden getrennt betrachtet
