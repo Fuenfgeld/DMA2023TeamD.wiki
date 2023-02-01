@@ -8,7 +8,7 @@
 
 Hier weitere Zusammenfassung = Text  Readme einfügen
 
-# Fragestellung - Erstellung der Hypothese
+# [Fragestellung und Forschungshypothesen](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Fragestellung---Hypothese)
 
 # Struktur
 ## Dokumentation administrative und technische
