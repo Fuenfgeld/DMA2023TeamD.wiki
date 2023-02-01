@@ -12,31 +12,29 @@ flowchart TD;
 ```
 
 ```mermaid
-
-graph TD
-    A-->B;
-    A-->C;
-    B-->D;
-    C-->D;
-```
-
-```mermaid
-graph LR
-  A((patients))
-  B[medication]
-  C[conditions]
-  D[procedures]
-  E[observations]
-
-  B-->A;
-  C-->A;
-  D-->A;
-  E-->A;
-```
-
-```mermaid
+---
+title: Class Diagram
+---
 classDiagram
+  ReHealthCo <|-- Asthma
+  ReHealthCo <|-- Covid19
+  ReHealthCo <|-- Metabolic_Syndrom_Disease
 
+  note for ReHealthCo "Sammlung ausgewählter .csv files\naus Asthma, Covid19 und\nMetabolic_Syndrom_Disease"
+
+  Asthma : patients.csv()
+  Asthma : conditions.csv()
+  Asthma : observations.csv()
+  Asthma : medication.csv()
+  Asthma : procedures.csv()
+```
+
+
+```mermaid
+---
+title: Class Diagram
+---
+classDiagram
   class patients
   patients : +ID
   patients : -first and last Name
@@ -77,4 +75,26 @@ erDiagram
     date STOP
     string PATIENT
   }
+```
+
+```mermaid
+graph TD
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
+```
+
+```mermaid
+graph LR
+  A((patients))
+  B[medication]
+  C[conditions]
+  D[procedures]
+  E[observations]
+
+  B-->A;
+  C-->A;
+  D-->A;
+  E-->A;
 ```
