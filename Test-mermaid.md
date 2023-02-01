@@ -98,3 +98,10 @@ graph LR
   D-->A;
   E-->A;
 ```
+```mermaid
+mindmap
+  Root
+    A
+      B
+      C
+```
