@@ -51,52 +51,23 @@ Die Tabelle enthält die folgenden Spalten:
 ||PREFIX |STRING| Namenspräfix, z. B. "Herr", "Frau", "Dr." usw.|||||
 ||FIRST |STRING| Vorname|||||
 ||LAST |STRING| Nachname|||||
-||SUFFIX |STRING|
-||MAIDEN |STRING|
-||MARITAL |STRING||
-||RACE |STRING|
-||ETHNICITY |STRING|
-||GENDER |STRING|
-||BIRTHPLACE |STRING|
-||ADDRESS |STRING|
-||CITY |STRING|
-||STATE |STRING|
-||COUNTRY |STRING|
-||ZIP |STRING|
-||LAT |INTEGER|
-||LON |INTEGER|
-||HEALTHCARE_EXPENSES| INTEGER|
-||HEALTHCARE_COVERAGE| INTEGER| 
+||SUFFIX |STRING| Namenszusatz, z. B. PhD, MD, JD, usw.|||||
+||MAIDEN |STRING| Mädchenname der Patientin|||||
+||MARITAL |STRING| Familienstand. M" ist verheiratet, "S" ist ledig. Derzeit keine Unterstützung für Scheidung (`D`) oder Verwitwung (`W`)||||
+||RACE |STRING| Beschreibung der Hauptrasse des Patienten|||||
+||ETHNICITY |STRING| Beschreibung der primären ethnischen Zugehörigkeit des Patienten
+||GENDER |STRING| Geschlecht. M" ist männlich, "F" ist weiblich. 
+||BIRTHPLACE |STRING| Geburtsort |||||
+||ADDRESS |STRING| Adresse des Patienten ohne Kommas oder Zeilenumbrüche|||||
+||CITY |STRING| Wohnort ||||
+||STATE |STRING| Staat des Wohnortes|||||
+||COUNTRY |STRING| Land des Wohnortes |||||
+||ZIP |STRING| POSTLEITZAHL||||||
+||LAT |INTEGER| Breitengrad der Adresse des Patienten |||||
+||LON |INTEGER| Längengrad der Adresse des Patienten|||||
+||HEALTHCARE_EXPENSES| INTEGER| Die gesamten Lebenszeitkosten der Gesundheitsfürsorge für den Patienten (d. h. was der Patient bezahlt hat) |||||
+||HEALTHCARE_COVERAGE| INTEGER| Die gesamten Lebenszeitkosten für Gesundheitsleistungen, die von den Kostenträgern übernommen wurden (d. h. was die Versicherungsgesellschaft bezahlt hat) ||||||
 
-# Patients
-| | Column Name | Data Type | Required? | Description |
-|-|-------------|-----------|-----------|-------------|
-| :key: | Id | UUID | `true` | Primary Key. Unique Identifier of the patient. |
-| | BirthDate | Date (`YYYY-MM-DD`) | `true` | The date the patient was born. |
-| | DeathDate | Date (`YYYY-MM-DD`) | `false` | The date the patient died. |
-| | SSN | String | `true` | Patient Social Security identifier. |
-| | Drivers | String | `false` | Patient Drivers License identifier. |
-| | Passport | String | `false` | Patient Passport identifier. |
-| | Prefix | String | `false` | Name prefix, such as `Mr.`, `Mrs.`, `Dr.`, etc. |
-| | First | String | `true` | First name of the patient. |
-| | Last | String | `true` | Last or surname of the patient. |
-| | Suffix | String | `false` | Name suffix, such as `PhD`, `MD`, `JD`, etc. |
-| | Maiden | String | `false` | Maiden name of the patient. |
-| | Marital | String | `false` | Marital Status. `M` is married, `S` is single. Currently no support for divorce (`D`) or widowing (`W`) |
-| | Race | String | `true` | Description of the patient's primary race. |
-| | Ethnicity | String | `true` | Description of the patient's primary ethnicity. |
-| | Gender | String | `true` | Gender. `M` is male, `F` is female. |
-| | BirthPlace | String | `true` | Name of the town where the patient was born. |
-| | Address | String | `true` | Patient's street address without commas or newlines. |
-| | City | String | `true` | Patient's address city. |
-| | State | String | `true` | Patient's address state. |
-| | County | String | `false` | Patient's address county. |
-| | Zip | String | `false` | Patient's zip code. |
-| | Lat | Numeric | `false` | Latitude of Patient's address. |
-| | Lon | Numeric | `false` | Longitude of Patient's address. |
-| | Healthcare_Expenses | Numeric | `true` | The total lifetime cost of healthcare to the patient (i.e. what the patient paid). |
-| | Healthcare_Coverage | Numeric | `true` | The total lifetime cost of healthcare services that were covered by Payers (i.e. what the insurance company paid). |
-| | Income | Numeric | `true` | Annual income for the Patient |
 
 
 
