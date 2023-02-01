@@ -9,10 +9,11 @@
 
 # [[Dokumentation der Quelldaten]]
 * ## [Datenbankschema](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dokumentation-der-Quelldaten#datenbankschema)
-* ## [Stammdaten](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dokumentation-der-Quelldaten#stammdaten)
-  * [Daten im Modul COVID 19](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Daten-im-Modul-COVID-19)
-  * [Daten im Modul Asthma](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Daten-im-Modul-Asthma)
-  * [Daten im Modul metabolic_syndrome_disease](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Daten-im-Modul-metabolic_syndrome_disease)
-
+* ## [Stammdaten in ReHealthCo Data Warehouse](--)
+  * [patients](---)
+  * [observations](---)
+  * [medication](---)
+  * [procedures](---)
+  * [conditions](---)
 
 
