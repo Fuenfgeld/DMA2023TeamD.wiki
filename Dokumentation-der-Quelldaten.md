@@ -26,7 +26,10 @@ Zunächst wird eine leere **ReHealthCo-Projektdatenbank** angelegt, im Weiteren 
 
 
 Zur Herstellung eines **Stammdatensatz** im Data Warehouse werden daraufhin Daten der Tabellen gleicher Relationsschemata (patients, medications, procedures, observations, conditions) aus den Synthea-Modulen **COVID19**, **Asthma** und  **metabolic_syndrome_disease**    zusammengeführt in der ReHealthCo-Projektdatenbank.
-Dies erfolgt durch Kopieren der Datensets pro gewähltem Modul und Einfügen in das ReHaelthCo Data Warehouse:
+
+![Kombination der Module](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/Diagramme/DW_Schema.png)
+
+Auf Ebene der Tabellen wird dies durch Kopieren der Datensets pro gewähltem Modul und Einfügen in das **ReHaelthCo Data Warehouse** erreicht:
 
 ```# Get connections to the databases 
 # von asthma nach rehealthco
@@ -49,4 +52,5 @@ def copy_table(rhc_conn, ast_cur, rhc_cur, table_name):
 
 [Link to Code](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/dev_branch_EDA_Prediction/ReHealthCo.ipynb#scrollTo=MRvMREOeW4tb&line=1&uniqifier=1)
 
-Schematische Darstellung des ReHaelthCo Datawarehouses:
+Schematische Darstellung des **ReHaelthCo Data Warehouses**:
+![Datenbankschema ReHealthCo-Projektdatenbank](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/Diagramme/Datenbankschema_ReHealthCo.jpg)
