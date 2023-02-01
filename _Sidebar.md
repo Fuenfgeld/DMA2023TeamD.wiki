@@ -9,8 +9,8 @@
 
 # [[Dokumentation der Quelldaten]]
 * ## [Datenbankschema](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dokumentation-der-Quelldaten#datenbankschema)
-* ## [Stammdaten in ReHealthCo Data Warehouse](--)
-  * [patients](---)
+* ## [Stammdaten im ReHealthCo Data Warehouse](--)
+  * [patients](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/patients)
   * [observations](---)
   * [medication](---)
   * [procedures](---)
