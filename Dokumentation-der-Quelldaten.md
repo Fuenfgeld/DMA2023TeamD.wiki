@@ -43,11 +43,9 @@ def copy_table(rhc_conn, ast_cur, rhc_cur, table_name):
       rhc_cur.execute(f'INSERT INTO {table_name} VALUES ({repstring})', row)
   # Cleanup
   rhc_conn.commit()
-```[#6](## Herstellung Datawarehouses * Erstellung der (leeren) Datenbanken (asthma, covid, metabolic, rehealthco) * Erstellung der Tabellen * Datenbanken befüllen mit csv-Dateien * Copy a table from one database to another)
+```
 
 [Link to code](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/dev_branch_EDA_Prediction/ReHealthCo.ipynb#scrollTo=8rZy6v1iRZFC&line=15&uniqifier=1)
-
-
 
 [Link to Code](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/dev_branch_EDA_Prediction/ReHealthCo.ipynb#scrollTo=MRvMREOeW4tb&line=1&uniqifier=1)
 
