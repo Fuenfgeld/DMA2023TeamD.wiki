@@ -53,10 +53,10 @@ title: Entity Relationship Diagram Example
 ---
 
 erDiagram
-  patients }o--o{ conditions : has
-  patients }o--o{ procedures : has
-  patients }o--o{ medication : has
-  patients }o--o{ observations : has
+  patients |o--o{ conditions : has
+  patients |o--o{ procedures : has
+  patients |o--o{ medication : has
+  patients |o--o{ observations : has
 
 
   patients {
