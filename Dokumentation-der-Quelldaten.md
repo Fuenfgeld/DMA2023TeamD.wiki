@@ -1,6 +1,6 @@
 #6 [Datenmodell](https://github.com/Fuenfgeld/DMA2023TeamD/issues/6)
 
-# ReHaelthCo Data Warehouses
+# ReHealthCo Data Warehouse
 
 
 ReHealthCo ist ein Data Management Projekt zu Studienzwecken basierend auf synthetischen Patientendaten, die mit Hilfe von [Synthea](https://synthetichealth.github.io/synthea/) erzeugt wurden (Walonoski et al. 2017).
