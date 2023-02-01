@@ -1,19 +1,23 @@
 ```mermaid
+---
+title: Flowchart
+---
+flowchart TD;
+  A[(ReHealthCo.db)];
+  patients-- fließt in -->A;
+  medication-->A;
+  procedures-->A;
+  conditions-->A;
+  observations-->A;
+```
+
+```mermaid
+
 graph TD
     A-->B;
     A-->C;
     B-->D;
     C-->D;
-```
-
-```mermaid
-flowchart TD;
-  A((patient));
-  B-->A;
-  C-->A;
-  D-->A;
-  E-->A;
-  F-->A;
 ```
 
 ```mermaid
