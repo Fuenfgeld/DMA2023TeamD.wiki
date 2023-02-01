@@ -9,7 +9,7 @@
 Hier weitere Zusammenfassung = Text  Readme einfügen
 
 # [Fragestellung und Forschungshypothesen](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Fragestellung-und-Hypothesen)
-
+Es wird der Zusammenhang zwischen dem Gesundheitszustand und den Gesundheitskosten beobachtet.
 # Struktur
 ## Dokumentation administrative und technische
 ## Dokumentation der Ergebnisse
