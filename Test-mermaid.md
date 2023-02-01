@@ -46,3 +46,31 @@ classDiagram
   patients <|-- procedures
   patients <|-- observations
 ```  
+
+```mermaid
+---
+title: Entity Relationship Diagram Example
+---
+
+erDiagram
+  patients }o--o{ conditions : has
+  patients }o--o{ procedures : has
+  patients }o--o{ medication : has
+  patients }o--o{ observations : has
+
+
+  patients {
+    string ID
+    date Birthdate
+    date Deathdate
+    string SSN
+    int HEALTHCARE_EXPANSES
+    int HEALTHCARE_COVERAGE
+  }
+
+  conditions {
+    date START
+    date STOP
+    string PATIENT
+  }
+```
