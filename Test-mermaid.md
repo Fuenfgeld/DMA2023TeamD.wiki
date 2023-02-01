@@ -34,6 +34,8 @@ graph LR
 classDiagram
 
   class patients
+  patients : +ID
+  patients : -first and last Name
   patients : Total-Cost
   patients : +death()
   patients : +age()
