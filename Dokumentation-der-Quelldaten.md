@@ -4,7 +4,7 @@
 
 ReHealthCo ist ein Data Management Projekt zu Studienzwecken basierend auf synthetischen Patientendaten, die mit Hilfe von [Synthea](https://synthetichealth.github.io/synthea/) erzeugt wurden (Walonoski et al. 2017).
 
-Zunächst wird eine leere **ReHealthCo-Projektdatenbank** angelegt. 
+Zunächst wird eine leere **ReHealthCo-Projektdatenbank** angelegt, im Weiteren als Data Warehouse bezeichnet. 
 ```
   {
       "cell_type": "code",
@@ -25,8 +25,8 @@ Zunächst wird eine leere **ReHealthCo-Projektdatenbank** angelegt.
 [Link to Code](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/dev_branch_EDA_Prediction/ReHealthCo.ipynb#scrollTo=Etsz1N7Qp7zz&line=1&uniqifier=1)
 
 
-
-Zur Herstellung eines **Stammdatensatz** werden daraufhin Daten der Tabellen gleicher Relationsschemata (patients, medications, procedures, observations, conditions) aus den Synthea-Modulen **COVID19**, **Asthma** und  **metabolic_syndrome_disease**    zusammengeführt in der ReHealthCo-Projektdatenbank.
+Zur Herstellung eines **Stammdatensatz** im Data Warehouse werden daraufhin Daten der Tabellen gleicher Relationsschemata (patients, medications, procedures, observations, conditions) aus den Synthea-Modulen **COVID19**, **Asthma** und  **metabolic_syndrome_disease**    zusammengeführt in der ReHealthCo-Projektdatenbank.
+Dies erfolgt durch Kopieren der Datensets pro gewähltem Modul und Einfügen in das ReHaelthCo Data Warehouse:
 
 ```# Get connections to the databases 
 # von asthma nach rehealthco
@@ -43,23 +43,12 @@ def copy_table(rhc_conn, ast_cur, rhc_cur, table_name):
       rhc_cur.execute(f'INSERT INTO {table_name} VALUES ({repstring})', row)
   # Cleanup
   rhc_conn.commit()
-```
+```[#6](## Herstellung Datawarehouses * Erstellung der (leeren) Datenbanken (asthma, covid, metabolic, rehealthco) * Erstellung der Tabellen * Datenbanken befüllen mit csv-Dateien * Copy a table from one database to another)
 
 [Link to code](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/dev_branch_EDA_Prediction/ReHealthCo.ipynb#scrollTo=8rZy6v1iRZFC&line=15&uniqifier=1)
 
 
 
+[Link to Code](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/dev_branch_EDA_Prediction/ReHealthCo.ipynb#scrollTo=MRvMREOeW4tb&line=1&uniqifier=1)
 
-
-
-
-* ## Datenbankschema
-Als  werden die folgenden äquivalent aufgebauten Datenbanken kombiniert:
-COVID-19 , Asthma und Metabolic-Syndrom
-
-![DW_Schema](https://user-images.githubusercontent.com/122606103/213944251-0f2036ec-29f5-437b-8122-147c5890b860.png)
-
-Exemplarisch zeigt die folgende Abbildung das **Datenbankschema** der Datenbank COVID-19
-
-![Datenbankschema_Rohdatenbank drawio](https://user-images.githubusercontent.com/122606103/213943566-ad06108a-e5db-4a29-ad08-e732f5d1be7d.png)
-
+Schematische Darstellung des ReHaelthCo Datawarehouses:
