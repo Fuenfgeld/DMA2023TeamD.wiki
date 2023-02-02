@@ -29,7 +29,7 @@ Die Tabelle enthält die folgenden Spalten:
 |---| ------------ | -------- | ------------------- | ----- |------------| --------- |----------------------- |------------------------------ |
 | | Date | iso8601 UTC Date (`yyyy-MM-dd'T'HH:mm'Z'`) | The date and time the observation was performed. |
 | :old_key: | Patient | UUID | Fremdschlüssel zu patients |
-| :old_key: | Encounter | UUID | Fremdschlüssel Bewegnung zu denen die Beobachtung gemacht wurde |
+| :old_key: | Encounter | UUID | Fremdschlüssel Begegnung zu denen die Beobachtung gemacht wurde |
 | | Category | String | Observation category. |
 | | Code | String | Observation or Lab code from LOINC |
 | | Description | String | Description of the observation or lab. |
