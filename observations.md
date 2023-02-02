@@ -4,36 +4,21 @@ _dictionary key: name of table, values: sql query to create table_
 sql_table = {}
 
 ```
-_sql query to create patients table_
+_sql query to create observations table_
 ```
-sql_table["patients"] = """CREATE TABLE IF NOT EXISTS patients (
-                           Id STRING PRIMARY KEY,
-                           BIRTHDATE DATE,
-                           DEATHDATE DATE,
-                           SSN STRING,
-                           DRIVERS STRING,
-                           PASSPORT STRING,
-                           PREFIX STRING,
-                           FIRST STRING,
-                           LAST STRING,
-                           SUFFIX STRING,
-                           MAIDEN STRING,
-                           MARITAL STRING,
-                           RACE STRING,
-                           ETHNICITY STRING,
-                           GENDER STRING,
-                           BIRTHPLACE STRING,
-                           ADDRESS STRING,
-                           CITY STRING,
-                           STATE STRING,
-                           COUNTRY STRING,
-                           ZIP STRING,
-                           LAT INTEGER,
-                           LON INTEGER,
-                           HEALTHCARE_EXPENSES INTEGER,
-                           HEALTHCARE_COVERAGE INTEGER
-                       );"""
+sql_table["observations"] = """CREATE TABLE IF NOT EXISTS observations (
+                           DATE DATE,
+                           PATIENT STRING,
+                           ENCOUNTER STRING,
+                           CODE STRING,
+                           DESCRIPTION STRING,
+                           VALUE STRING,
+                           UNITS STRING,
+                           TYPE STRING,
+                           FOREIGN KEY (PATIENT)
+                              REFERENCES patients (Id) 
 
+                       );"""
 ```
 [Link to Code](fehlt zu sql text file)
 
@@ -42,16 +27,15 @@ Die Tabelle enthält die folgenden Spalten:
 
 |   | Bezeichnung  | Datentyp | Inhaltsbeschreibung | Index | Index Name | Index Typ | Foreign Key constraint | Link zur verbundenen Tabellen |
 |---| ------------ | -------- | ------------------- | ----- |------------| --------- |----------------------- |------------------------------ |
-|🔑| Id |STRING|Unique Identifier des Patienten| ||| PRIMARY KEY||
-| | Date | iso8601 UTC Date (`yyyy-MM-dd'T'HH:mm'Z'`) | `true` | The date and time the observation was performed. |
-| :old_key: | Patient | UUID | `true` | Foreign key to the Patient. |
-| :old_key: | Encounter | UUID | `true` | Foreign key to the Encounter where the observation was performed. |
-| | Category | String | `false` | Observation category. |
-| | Code | String | `true` | Observation or Lab code from LOINC |
-| | Description | String | `true` | Description of the observation or lab. |
-| | Value | String | `true` | The recorded value of the observation. |
-| | Units | String | `false` | The units of measure for the value. |
-| | Type | String | `true` | The datatype of `Value`: `text` or `numeric` |
+| | Date | iso8601 UTC Date (`yyyy-MM-dd'T'HH:mm'Z'`) | The date and time the observation was performed. |
+| :old_key: | Patient | UUID | Fremdschlüssel zu patients |
+| :old_key: | Encounter | UUID | Fremdschlüssel Bewegnung zu denen die Beobachtung gemacht wurde |
+| | Category | String | Observation category. |
+| | Code | String | Observation or Lab code from LOINC |
+| | Description | String | Description of the observation or lab. |
+| | Value | String | The recorded value of the observation. |
+| | Units | String | The units of measure for the value. |
+| | Type | String | The datatype of `Value`: `text` or `numeric` |
 
 
 ***
