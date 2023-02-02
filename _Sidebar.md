@@ -2,7 +2,7 @@
 * [Einführung](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Home-%7C-Projekt-ReHealthCo#einf%C3%BChrung)
 ## [Fragestellung-Erstellung der Hypothese](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Fragestellung-und-Hypothesen)
 ## [Projektmanagment](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Projektmanagment)
-- [Pojektplan](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Projektmanagment#projektplan)
+- [Projektplan](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Projektmanagment#projektplan)
 - [Workflow](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Workflow)
 # [[Datenmanagementplan (basierend auf FAIR Kriterien)]]
 * [Administrative Daten](#1-administrative-daten)
