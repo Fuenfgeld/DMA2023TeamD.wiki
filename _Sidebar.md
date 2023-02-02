@@ -1,4 +1,4 @@
-# [Home des Projekts "ReHealthCo"](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Home-Projekt-%22ReHealthCo%22-%7C-DMA-Gruppe-D-WS22-23)
+# [Home |  Projekts "ReHealthCo"](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Home-%7C-Projekt-ReHealthCo)
 * [Einführung](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Home-des-Projekts-ReHealthCo#einf%C3%BChrung)
 ## [Fragestellung-Erstellung der Hypothese](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Fragestellung-und-Hypothesen)
 ## [Projektmanagment](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Projektmanagment)
