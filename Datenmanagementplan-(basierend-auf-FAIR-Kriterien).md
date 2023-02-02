@@ -2,35 +2,35 @@
 
 ## **Inhaltsverzeichnis**
 
-### **1.** [Administrative Daten](#1-administrative-daten)
+**1.** [**Administrative Daten**](#1-administrative-daten)
 
-### **2.** [Verantwortlichkeiten (Kontaktdaten)](#2-verantwortlichkeiten-kontaktdaten)
+**2.** [**Verantwortlichkeiten (Kontaktdaten)**](#2-verantwortlichkeiten-kontaktdaten)
 
-### **3.** [Datenmanagement](#3-datenmanagement)
+**3.** [**Datenmanagement**](#3-datenmanagement)
 
-> #### **3.1** [Datenerhebung (Daten generieren und bearbeiten)](#31-datenerhebung-daten-generieren-und-bearbeiten)
+ - **3.1** [Datenerhebung (Daten generieren und bearbeiten)](#31-datenerhebung-daten-generieren-und-bearbeiten)
 
-> #### **3.1.1** [Beschreibung der zu erhebenden Forschungsdaten](#311-beschreibung-der-zu-erhebenden-forschungsdaten)
+   - **3.1.1** _[Beschreibung der zu erhebenden Forschungsdaten](#311-beschreibung-der-zu-erhebenden-forschungsdaten)_
 
-> #### **3.1.2**[Verarbeitungsschritte der Rohdaten und Datenanalyse](#312-verarbeitungsschritte-der-rohdaten-und-datenanalyse)
+   - **3.1.2** _[Verarbeitungsschritte der Rohdaten und Datenanalyse](#312-verarbeitungsschritte-der-rohdaten-und-datenanalyse)_
 
-> #### **3.1.3** [**Maßnahmen zur Qualitätssicherung**](#313-maßnahmen-zur-qualitätssicherung)
+   - **3.1.3** _[Maßnahmen zur Qualitätssicherung](#313-maßnahmen-zur-qualitätssicherung)_
 
-> #### **3.2** [**Datenspeicherung und Datenzugriff**](#32-datenspeicherung-und-datenzugriff)
+ - **3.2** [Datenspeicherung und Datenzugriff](#32-datenspeicherung-und-datenzugriff)
 
-> #### **3.2.1** [**Datenorganisation inklusive Versionierung**](#321-datenorganisation-inklusive-versionierung)
+   - **3.2.1** _[Datenorganisation inklusive Versionierung](#321-datenorganisation-inklusive-versionierung)_
 
-> #### **3.2.2** [**Datenerhaltung (inkl. Speicherung und Backup)**](#322-datenerhaltung-inkl-speicherung-und-backup)
+   - **3.2.2** _[Datenerhaltung (inkl. Speicherung und Backup)](#322-datenerhaltung-inkl-speicherung-und-backup)_
 
-> #### **3.2.3** [**Zugriffssicherheit**](#323-zugriffssicherheit)
+   - **3.2.3** _[Zugriffssicherheit](#323-zugriffssicherheit)_
 
-> #### **3.3** [**Datendokumentation und Metadaten erstellen**](#33-datendokumentation-und-metadaten-erstellen)
+ - **3.3** [Datendokumentation und Metadaten erstellen](#33-datendokumentation-und-metadaten-erstellen)
 
-> #### **3.4** [**Data Sharing**](#34-data-sharing)
+ - **3.4** [Data Sharing](#34-data-sharing)
 
-> #### **3.4.1** [**Publikation, Verfügbarmachung der Daten**](#341-publikation-verfügbarmachung-der-daten)
+    - **3.4.1** _[Publikation, Verfügbarmachung der Daten](#341-publikation-verfügbarmachung-der-daten)_
 
-> #### **3.4.2** [**Langzeitarchivierung**](#342-langzeitarchivierung)
+    - **3.4.2** _[Langzeitarchivierung](#342-langzeitarchivierung)_
 
 
 
@@ -41,17 +41,17 @@
 | :- | :- |
 |Projektname|ReHealthCo|
 |Projekttitel|Relation between Health and Cost|
-|Projektbeschreibung mit Datensatzbeschreibung|<p>*Die (synthetischen) Patientendaten werden generiert, um die Datenstruktur eines Gesundheitssystems darzustellen. Neben der Darstellung der Anamnese von Patienten und dem Teilen von Patientenbefunden zwischen den Krankenhäusern werden die Daten auch für die Abrechnung der Krankenkasse benutzt. Außerdem kann auf die Datenbank zurückgegriffen werden, um medizinische Fragestellungen zu beantworten, da eine Vielzahl von Daten von Patienten mit unterschiedlichen Krankheitsbildern vorliegt. In diesem Projekt wird untersucht ob es für Patienten einen Zusammenhang zwischen Kosten und Gesundheit gibt.*</p><p>*Anhand der Datenbank ist es allen Zugriffsberechtigten möglich medizinische Fragestellungen beantworten, ohne vorher eigene Daten sammeln zu müssen.*</p>|
+|Projektbeschreibung mit Datensatzbeschreibung| <p>Das Projekt ReHealthCo fokussiert sich auf mögliche Zusammenhänge zwischen entstandenen Behandlungskosten und Gesundheitsverbesserung für behandelte Patient:innen.</p><p>Um Patientendaten und deren Datenstruktur einer Gesundheitseinrichtung beispielhaft generieren zu können, greift dieses Projekt auf synthetischen Daten zurück. Über den Lauf des Projektes werden diese wie echte Patientendaten behandelt. Patientendaten dienen neben der Dokumentation des Behandlungsverlaufes und der Kommunikation zwischen verschiedenen Leistungsträger, auch zur Abstimmung zwischen Krankenkassen und Versorgungseinrichtungen, um entstandene Behandlungskosten betrachten zu können. Die hier zusammengestellte Rohdatenbank beinhaltet exemplarisch Daten über Patient:innen mit COVID 19, Asthma und Metabolic Syndrom Disease. Die anvisierten medizinischen Fragestellungen können so durch Zugriffsberechtigte beantwortet werden, ohne eine Datenerhebung voranzustellen.|
 |Projektlaufzeit (Beginn/Ende)|09.01. bis 17.02.2023|
 |Forschungsförderer und –programm bzw. Eigenfinanzierung|Eigenfinanzierung|
 |Projektleiter|Dr. rer. nat. Maximilian Fünfgeld|
-|Studienleiter (Principal Investigator), falls bekannt ORCID|n.a.|
+|Studienleitung (Principal Investigator), falls bekannt ORCID| DMA2023 Team D|
 |Zuständige Ethikkommission,<br>Votum|n.a.|
 |Relevante Policies (falls vorhanden)|<p>*Research Data Policy:*</p><p>*Richtlinien für das Management von Forschungsdaten*</p><p>*Z.B. DIZ Geschäftsordnung/Nutzungsordnung*</p>|
 |Zu beachtende Vorgaben von Dritten, optional|n.a.|
-|Geplantes Publikationsdatum / Zeitraum der Datenpublikation|17.02.2023|
+|Geplantes Publikationsdatum / Zeitraum der Datenpublikation| Onlinepräsentation / 17.02.2023|
 |Geplante Kosten (falls Kosten nicht durch Dritte getragen werden, z.B. für Datenmanagement (FAIRe Daten), Archivierung)|keine|
-|Datum der Erstellung/Änderung DMP, Version|<25-01-2023, Version 1.1>|
+|Datum der Erstellung/Änderung DMP, Version|<25-01-2023, Version 1.1>|erste Revision 02.02.2023|
 
 
 ## **2. Verantwortlichkeiten (Kontaktdaten)**
@@ -59,9 +59,9 @@
 
 |Rolle|Name / Kontaktdaten|Kommentar|
 | :- | :- | :- |
-|Ärztin|Dr. med. Sabine Sayegh-Jodehl|Studentin im Online-Master-Studiengang „Biomedizinische Informatik und Data Science“
-|Ärztin|Tatjana Groß|Studentin im Online-Master-Studiengang „Biomedizinische Informatik und Data Science“<br>tatjana.gross@master-bids.de|
-|Forscher|Jan Eric Schoberer|Student im Online-Master-Studiengang „Biomedizinische Informatik und Data Science“<br>jan.eric.schoberer@master-bids.de|
+|Projektmanagement|Dr. med. Sabine Sayegh-Jodehl|Ärztin, Studentin im Online-Master-Studiengang „Biomedizinische Informatik und Data Science“<br>sabine.sayegh-jodehl@master-bids.de
+|main responsible Code Engineer |Tatjana Groß|Ärztin, Studentin im Online-Master-Studiengang „Biomedizinische Informatik und Data Science“<br>tatjana.gross@master-bids.de|
+|main responsible Datenmanager |Jan Eric Schoberer| Forscher, Student im Online-Master-Studiengang „Biomedizinische Informatik und Data Science“<br>jan.eric.schoberer@master-bids.de|
 
 
 
