@@ -54,7 +54,7 @@ classDiagram
 
 ```mermaid
 ---
-title: Entity Relationship Diagram Example
+title: Datenbankschema: ReHealthCo
 ---
 
 erDiagram
@@ -65,10 +65,30 @@ erDiagram
 
 
   patients {
-    string ID
+    string ID-KEY
     date Birthdate
     date Deathdate
     string SSN
+    string DRIVERS
+    string PASSPORT
+    string PREFIX
+    string FIRST
+    string LAST
+    string SUFFIX
+    string MAIDEN
+    string SSN
+    string MARITAL
+    string RACE
+    string ETHNICITY
+    string GENDER
+    string BIRTHPLACE
+    string ADRESS
+    string CITY
+    string STATE
+    string COUNTRY
+    string ZIP 
+    int LAT
+    int LON
     int HEALTHCARE_EXPANSES
     int HEALTHCARE_COVERAGE
   }
@@ -76,7 +96,49 @@ erDiagram
   conditions {
     date START
     date STOP
-    string PATIENT
+    string PATIENT-FOREIGN-KEY 
+    string PAYER
+    string ENCOUNTER
+    string CODE
+    string DESCRIPTION
+  }
+  
+  observations {
+    date DATE
+    string PATIENT-FOREIGN-KEY
+    string ENCOUNTER
+    string CODE
+    string DESCRIPTION
+    int VALUE
+    string UNITS
+    string TYPE
+  }
+
+  medication {
+    date START
+    date STOP
+    string PATIENT-FOREIGN-KEY 
+    string PAYER
+    string ENCOUNTER
+    string CODE
+    string DESCRIPTION
+    int BASE_COST
+    int PAYER_COVERAGE
+    int DISPENSES
+    int TOTALCOST
+    string REASONCODE
+    string REASONDESCRIPTION
+  }
+
+  procedures {
+    date DATE
+    string PATIENT-FOREIGN-KEY
+    string ENCOUNTER
+    string CODE
+    string DESCRIPTION
+    int BASE_COST
+    string REASONCODE
+    string REASONDESCRIPTION
   }
 ```
 
