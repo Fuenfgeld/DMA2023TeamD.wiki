@@ -41,15 +41,21 @@
 | :- | :- |
 |Projektname|ReHealthCo|
 |Projekttitel|Relation between Health and Cost|
-|Projektbeschreibung mit Datensatzbeschreibung| <p>Das Projekt ReHealthCo fokussiert sich auf mögliche Zusammenhänge zwischen entstandenen Behandlungskosten und Gesundheitsverbesserung für behandelte Patient:innen.</p><p>Um Patientendaten und deren Datenstruktur einer Gesundheitseinrichtung beispielhaft generieren zu können, greift dieses Projekt auf synthetischen Daten zurück. Über den Lauf des Projektes werden diese wie echte Patientendaten behandelt. Patientendaten dienen neben der Dokumentation des Behandlungsverlaufes und der Kommunikation zwischen verschiedenen Leistungsträger, auch zur Abstimmung zwischen Krankenkassen und Versorgungseinrichtungen, um entstandene Behandlungskosten betrachten zu können. Die hier zusammengestellte Rohdatenbank beinhaltet exemplarisch Daten über Patient:innen mit COVID 19, Asthma und Metabolic Syndrom Disease. Die anvisierten medizinischen Fragestellungen können so durch Zugriffsberechtigte beantwortet werden, ohne eine Datenerhebung voranzustellen.|
 |Projektlaufzeit (Beginn/Ende)|09.01. bis 17.02.2023|
-|Forschungsförderer und –programm bzw. Eigenfinanzierung|Eigenfinanzierung|
+|Geplantes Publikationsdatum | Onlinepräsentation am 17.02.2023|
+### Projektbeschreibung mit Datensatzbeschreibung 
+Das Projekt ReHealthCo fokussiert sich auf mögliche Zusammenhänge zwischen entstandenen Behandlungskosten und Gesundheitsverbesserung für behandelte Patient:innen.</p><p>Um Patientendaten und deren Datenstruktur einer Gesundheitseinrichtung beispielhaft generieren zu können, greift dieses Projekt auf synthetischen Daten zurück. Über den Lauf des Projektes werden diese wie echte Patientendaten behandelt. Patientendaten dienen neben der Dokumentation des Behandlungsverlaufes und der Kommunikation zwischen verschiedenen Leistungsträger, auch zur Abstimmung zwischen Krankenkassen und Versorgungseinrichtungen, um entstandene Behandlungskosten betrachten zu können. Das hier zusammengestellte [Data Warehouse](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dokumentation-der-Quelldaten#rehealthco-data-warehouse) beinhaltet exemplarisch Daten über Patient:innen mit COVID 19, Asthma und Metabolic Syndrom Disease. Die anvisierten medizinischen Fragestellungen können so durch Zugriffsberechtigte beantwortet werden, ohne eine Datenerhebung voranzustellen.
+
+### Projektbeteiligte
 |Projektleiter|Dr. rer. nat. Maximilian Fünfgeld|
+| :- | :- |
 |Studienleitung (Principal Investigator), falls bekannt ORCID| DMA2023 Team D|
-|Zuständige Ethikkommission,<br>Votum|n.a.|
-|Relevante Policies (falls vorhanden)|<p>*Research Data Policy:*</p><p>*Richtlinien für das Management von Forschungsdaten*</p><p>*Z.B. DIZ Geschäftsordnung/Nutzungsordnung*</p>|
-|Zu beachtende Vorgaben von Dritten, optional|n.a.|
-|Geplantes Publikationsdatum / Zeitraum der Datenpublikation| Onlinepräsentation / 17.02.2023|
+|Zuständige Ethikkommission|n.a.|
+|Relevante Policies|n.a.|
+|Zu beachtende Vorgaben von Dritten|n.a.|
+### Finanzierung
+|Programmförderung|Eigenfinanzierung|
+| :- | :- |
 |Geplante Kosten (falls Kosten nicht durch Dritte getragen werden, z.B. für Datenmanagement (FAIRe Daten), Archivierung)|keine|
 |Datum der Erstellung/Änderung DMP, Version|<25-01-2023, Version 1.1>|erste Revision 02.02.2023|
 
@@ -61,7 +67,7 @@
 | :- | :- | :- |
 |Projektmanagement|Dr. med. Sabine Sayegh-Jodehl|Ärztin, Studentin im Online-Master-Studiengang „Biomedizinische Informatik und Data Science“<br>sabine.sayegh-jodehl@master-bids.de
 |main responsible Code Engineer |Tatjana Groß|Ärztin, Studentin im Online-Master-Studiengang „Biomedizinische Informatik und Data Science“<br>tatjana.gross@master-bids.de|
-|main responsible Datenmanager |Jan Eric Schoberer| Forscher, Student im Online-Master-Studiengang „Biomedizinische Informatik und Data Science“<br>jan.eric.schoberer@master-bids.de|
+|main responsible Datamanager |Jan Eric Schoberer| Forscher, Student im Online-Master-Studiengang „Biomedizinische Informatik und Data Science“<br>jan.eric.schoberer@master-bids.de|
 
 
 
@@ -80,14 +86,17 @@
 
 Den Ursprung der Daten, anhand welcher die Fragestellung analysiert werden soll, bilden synthetische Patientendaten. Diese werden vom Synthea<sup>TM</sup> bezogen. In Synthea<sup>TM</sup> werden synthetische Patientendaten generiert, welche die vollständige Anamnese der Patienten darstellen soll. (Da es sich um synthetische Patientendaten handelt, ist es nicht notwendig, dass Einverständniserklärungen der Patienten eingeholt werden.) Bei realen Patienten muss sonst darauf geachtet werden, dass ???DIE DATEN ANONYMISIERT VORLIEGEN UND SICH AN DIE DSGVO GEHALTEN WIRD??? - WIRD NOCH BEARBEITET.
 
-Verweis auf Quelldaten und auf Synthea<sup>TM</sup>
+Verweis auf [Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dokumentation-der-Quelldaten) und auf [Synthea<sup>TM</sup>](https://github.com/synthetichealth/synthea/wiki) 
 Datenspeicherung (Drive) und Datenverfügbarkeit
 
-#### **3.1.2 Verarbeitungsschritte der Rohdaten und Datenanalyse**
+#### **3.1.2 Verarbeitungsschritte der Quelldaten und Datenanalyse**
 
-* Im Projekt wird sich auf die Daten in den Datenbanken: 'Asthma', 'Covid19' und 'Metabolic_Syndrom_Disease' bezogen. In den Datenbanken wird sich wiederum auf die Relationen 'patients', 'conditions', 'observations', 'medication' und 'procedures' bezogen. 
+* Im Projekt wird sich auf die Daten in den Quelldatenbanken: 'Asthma', 'Covid19' und 'Metabolic_Syndrom_Disease' bezogen. In den Datenbanken wird sich wiederum auf die Relationen 'patients', 'conditions', 'observations', 'medication' und 'procedures' bezogen. 
 
-* Verknüpfung zu ??? Stammdaten sind untergliedert in [COVID19](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Daten-im-Modul-COVID-19), [Asthma](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Daten-im-Modul-Asthma) und [metabolic_syndrom_disease](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Daten-im-Modul-metabolic_syndrome_disease) ???
+* Quelldaetnbanken:
+>> [COVID19](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Daten-im-Modul-COVID-19) <br>
+>> [Asthma](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Daten-im-Modul-Asthma) <br>
+>> [Metabolic_Syndrom_Disease](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Daten-im-Modul-metabolic_syndrome_disease) 
 
 * Verknüpfung zu [Datenbankschema](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dokumentation-der-Quelldaten#datenbankschema)
 
