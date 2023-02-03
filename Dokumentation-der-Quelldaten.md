@@ -54,9 +54,99 @@ def copy_table(rhc_conn, ast_cur, rhc_cur, table_name):
 [Link to Code](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/dev_branch_EDA_Prediction/ReHealthCo.ipynb#scrollTo=MRvMREOeW4tb&line=1&uniqifier=1)
 
 # Datenbankschema
-Schematische Darstellung des **ReHaelthCo Data Warehouses**:
+Schematische Darstellung des **ReHaelthCo Data Warehouse**:
 
 ![Datenbankschema ReHealthCo-Projektdatenbank](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/Diagramme/Datenbankschema_ReHealthCo.jpg)
+
+```mermaid
+---
+title: Warehouse ReHealthCo
+---
+
+erDiagram
+  patients |o--o{ conditions : has
+  patients |o--o{ procedures : has
+  patients |o--o{ medication : has
+  patients |o--o{ observations : has
+
+
+  patients {
+    string ID-KEY
+    date Birthdate
+    date Deathdate
+    string SSN
+    string DRIVERS
+    string PASSPORT
+    string PREFIX
+    string FIRST
+    string LAST
+    string SUFFIX
+    string MAIDEN
+    string SSN
+    string MARITAL
+    string RACE
+    string ETHNICITY
+    string GENDER
+    string BIRTHPLACE
+    string ADRESS
+    string CITY
+    string STATE
+    string COUNTRY
+    string ZIP 
+    int LAT
+    int LON
+    int HEALTHCARE_EXPANSES
+    int HEALTHCARE_COVERAGE
+  }
+
+  conditions {
+    date START
+    date STOP
+    string PATIENT-FOREIGN-KEY 
+    string PAYER
+    string ENCOUNTER
+    string CODE
+    string DESCRIPTION
+  }
+  
+  observations {
+    date DATE
+    string PATIENT-FOREIGN-KEY
+    string ENCOUNTER
+    string CODE
+    string DESCRIPTION
+    int VALUE
+    string UNITS
+    string TYPE
+  }
+
+  medication {
+    date START
+    date STOP
+    string PATIENT-FOREIGN-KEY 
+    string PAYER
+    string ENCOUNTER
+    string CODE
+    string DESCRIPTION
+    int BASE_COST
+    int PAYER_COVERAGE
+    int DISPENSES
+    int TOTALCOST
+    string REASONCODE
+    string REASONDESCRIPTION
+  }
+
+  procedures {
+    date DATE
+    string PATIENT-FOREIGN-KEY
+    string ENCOUNTER
+    string CODE
+    string DESCRIPTION
+    int BASE_COST
+    string REASONCODE
+    string REASONDESCRIPTION
+  }
+```
 
 # Beschreibung der Stammdaten 
 unter [Stammdaten im ReHealthCo Data Warehouse](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Stammdaten-im-ReHealth-Data-Warehouse)
