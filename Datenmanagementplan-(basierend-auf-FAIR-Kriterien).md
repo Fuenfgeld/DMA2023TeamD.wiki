@@ -47,15 +47,17 @@
 Das Projekt ReHealthCo fokussiert sich auf mögliche Zusammenhänge zwischen entstandenen Behandlungskosten und Gesundheitsverbesserung für behandelte Patient:innen.</p><p>Um Patientendaten und deren Datenstruktur einer Gesundheitseinrichtung beispielhaft generieren zu können, greift dieses Projekt auf synthetischen Daten zurück. Über den Lauf des Projektes werden diese wie echte Patientendaten behandelt. Patientendaten dienen neben der Dokumentation des Behandlungsverlaufes und der Kommunikation zwischen verschiedenen Leistungsträger, auch zur Abstimmung zwischen Krankenkassen und Versorgungseinrichtungen, um entstandene Behandlungskosten betrachten zu können. Das hier zusammengestellte [Data Warehouse](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dokumentation-der-Quelldaten#rehealthco-data-warehouse) beinhaltet exemplarisch Daten über Patient:innen mit COVID 19, Asthma und Metabolic Syndrom Disease. Die anvisierten medizinischen Fragestellungen können so durch Zugriffsberechtigte beantwortet werden, ohne eine Datenerhebung voranzustellen.
 
 ### Projektbeteiligte
+|Bereich|Name|
+| :- | :- | 
 |Projektleiter|Dr. rer. nat. Maximilian Fünfgeld|
-| :- | :- |
 |Studienleitung (Principal Investigator), falls bekannt ORCID| DMA2023 Team D|
 |Zuständige Ethikkommission|n.a.|
 |Relevante Policies|n.a.|
 |Zu beachtende Vorgaben von Dritten|n.a.|
 ### Finanzierung
-|Programmförderung|Eigenfinanzierung|
+|Name|Beschreibung|
 | :- | :- |
+|Programmförderung|Eigenfinanzierung|
 |Geplante Kosten (falls Kosten nicht durch Dritte getragen werden, z.B. für Datenmanagement (FAIRe Daten), Archivierung)|keine|
 |Datum der Erstellung/Änderung DMP, Version|<25-01-2023, Version 1.1>|erste Revision 02.02.2023|
 
