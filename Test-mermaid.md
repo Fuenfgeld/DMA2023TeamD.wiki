@@ -54,7 +54,7 @@ classDiagram
 
 ```mermaid
 ---
-title: Datenbankschema: ReHealthCo
+title: Datenbankschema ReHealthCo
 ---
 
 erDiagram
