@@ -44,7 +44,7 @@
 |Projektlaufzeit (Beginn/Ende)|09.01. bis 17.02.2023|
 |Geplantes Publikationsdatum | Onlinepräsentation am 17.02.2023|
 ### Projektbeschreibung mit Datensatzbeschreibung 
-Das Projekt ReHealthCo fokussiert sich auf **mögliche Zusammenhänge zwischen entstandenen Behandlungskosten und Gesundheitsverbesserung für behandelte Patient:innen**.</p><p>Um Patientendaten und deren Datenstruktur einer Gesundheitseinrichtung beispielhaft generieren zu können, greift dieses Projekt auf synthetischen Daten zurück. Über den Lauf des Projektes werden diese wie echte Patientendaten behandelt. Patientendaten dienen neben der Dokumentation des Behandlungsverlaufes und der Kommunikation zwischen verschiedenen Leistungsträger, auch zur Abstimmung zwischen Krankenkassen und Versorgungseinrichtungen, um entstandene Behandlungskosten betrachten zu können. Das hier zusammengestellte [Data Warehouse](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dokumentation-der-Quelldaten#rehealthco-data-warehouse) beinhaltet exemplarisch Daten über Patient:innen mit COVID 19, Asthma und Metabolic Syndrom Disease. Die anvisierten medizinischen Fragestellungen können so durch Zugriffsberechtigte beantwortet werden, ohne eine Datenerhebung voranzustellen.
+Das Projekt ReHealthCo fokussiert sich auf mögliche Zusammenhänge zwischen entstandenen Behandlungskosten und Gesundheitsverbesserung für behandelte Patient:innen.</p><p>Um Patientendaten und deren Datenstruktur einer Gesundheitseinrichtung beispielhaft generieren zu können, greift dieses Projekt auf synthetischen Daten zurück. Über den Lauf des Projektes werden diese wie echte Patientendaten behandelt. Patientendaten dienen neben der Dokumentation des Behandlungsverlaufes und der Kommunikation zwischen verschiedenen Leistungsträger, auch zur Abstimmung zwischen Krankenkassen und Versorgungseinrichtungen, um entstandene Behandlungskosten betrachten zu können. Das hier zusammengestellte [Data Warehouse](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dokumentation-der-Quelldaten#rehealthco-data-warehouse) beinhaltet exemplarisch Daten über Patient:innen mit COVID 19, Asthma und Metabolic Syndrom Disease. Die anvisierten medizinischen Fragestellungen können so durch Zugriffsberechtigte beantwortet werden, ohne eine Datenerhebung voranzustellen.
 
 ### Projektbeteiligte
 |Bereich|Name|
@@ -65,7 +65,7 @@ Das Projekt ReHealthCo fokussiert sich auf **mögliche Zusammenhänge zwischen e
 ## **2. Verantwortlichkeiten (Kontaktdaten)**
 
 
-|Rolle|Name / Kontaktdaten|Kommentar|
+|Funktion|Name / Kontaktdaten|Kommentar|
 | :- | :- | :- |
 |Projektmanagement|Dr. med. Sabine Sayegh-Jodehl|Ärztin, Studentin im Online-Master-Studiengang „Biomedizinische Informatik und Data Science“<br>sabine.sayegh-jodehl@master-bids.de
 |main responsible Code Engineer |Tatjana Groß|Ärztin, Studentin im Online-Master-Studiengang „Biomedizinische Informatik und Data Science“<br>tatjana.gross@master-bids.de|
@@ -95,7 +95,7 @@ Datenspeicherung (Drive) und Datenverfügbarkeit
 
 * Im Projekt wird sich auf die Daten in den Quelldatenbanken: 'Asthma', 'Covid19' und 'Metabolic_Syndrom_Disease' bezogen. In den Datenbanken wird sich wiederum auf die Relationen 'patients', 'conditions', 'observations', 'medication' und 'procedures' bezogen. 
 
-* Quelldaetnbanken:
+* Quelldatenbanken:
 >> [COVID19](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Daten-im-Modul-COVID-19) <br>
 >> [Asthma](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Daten-im-Modul-Asthma) <br>
 >> [Metabolic_Syndrom_Disease](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Daten-im-Modul-metabolic_syndrome_disease) 
@@ -111,7 +111,7 @@ Datenspeicherung (Drive) und Datenverfügbarkeit
 
 #### **3.1.3 ???MAßNAHMEN DER QUALITÄTSSICHERUNG???**
 
-* Die Qualität der Daten wird überprüft auf … mittels …
+* Die Qualität der Daten wird überprüft auf … mittels … - Wie haben wir unsere Daten geprüft @Tatjana
 
 ### **3.2 Datenspeicherung und Datenzugriff**
 
@@ -157,9 +157,11 @@ Datenspeicherung (Drive) und Datenverfügbarkeit
       * medications
       * procedures
     * Auflistung aller relevanten Methoden, Programme, log-files
-      * Google Colaboratory
-      * GitHub
-      * SQLite
+      * [Google Colaboratory](https://colab.research.google.com/)
+      * [Python](https://www.python.org/downloads/)
+      * [GitHub](https://github.com/)
+      * [SQLite online](https://sqliteonline.com/)
+      * [Mermaid](https://mermaid.js.org/intro/)
     * Auflistung der Ergebnisdateien
 
 * Metadaten werden in einem XML Schema zur Verfügung gestellt.
