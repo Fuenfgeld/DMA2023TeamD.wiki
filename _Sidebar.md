@@ -14,7 +14,7 @@
 * [Datenbankschema](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dokumentation-der-Quelldaten#rehaelthco-data-warehouses)
 * [Stammdaten im ReHealthCo Data Warehouse](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Stammdaten-im-ReHealth-Data-Warehouse)
   * [patients](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/patients)
-  * [observations](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/observations)
+  * [observations](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/observations-(klinische-Beobachtungen))
   * [medication](---)
   * [procedures](---)
   * [conditions](---)
