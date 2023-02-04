@@ -29,6 +29,56 @@ Zunächst wird eine leere **ReHealthCo-Projektdatenbank** angelegt, im Weiteren 
 Zur Herstellung eines **Stammdatensatz** im Data Warehouse werden daraufhin Daten der Tabellen gleicher Relationsschemata (patients, medications, procedures, observations, conditions) aus den Synthea-Modulen **COVID19**, **Asthma** und  **metabolic_syndrome_disease**    zusammengeführt in der ReHealthCo-Projektdatenbank.
 
 ![Kombination der Module](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/Diagramme/DW_Schema.png)
+ 
+```mermaid
+---
+title: Sternmodel ReHealthCo
+---
+classDiagram
+  ReHealthCo <|-- Asthma
+  ReHealthCo <|-- Covid19
+  ReHealthCo <|-- Metabolic_Syndrom_Disease
+
+  note for ReHealthCo "Sammlung ausgewählter .csv files\naus Asthma, Covid19 und\nMetabolic_Syndrom_Disease"
+
+  ReHealthCo : Relationen
+  ReHealthCo : astpat_df()
+  ReHealthCo : astcon_df()
+  ReHealthCo : astobs_df()
+  ReHealthCo : astmed_df()
+  ReHealthCo : astpro_df()
+  ReHealthCo : covpat_df()
+  ReHealthCo : covcon_df()
+  ReHealthCo : covobs_df()
+  ReHealthCo : covmed_df()
+  ReHealthCo : covpro_df()
+  ReHealthCo : metpat_df()
+  ReHealthCo : metcon_df()
+  ReHealthCo : metobs_df()
+  ReHealthCo : metmed_df()
+  ReHealthCo : metpro_df()
+
+  Asthma : Relationen
+  Asthma : patients.csv as astpat_df()
+  Asthma : conditions.csv as astcon_df()
+  Asthma : observations.csv as astobs_df()
+  Asthma : medication.csv as astmed_df()
+  Asthma : procedures.csv as astpro_df()
+
+  Covid19 : Relationen 
+  Covid19 : patients.csv covpat_df()
+  Covid19 : conditions.csv as covcon_df()
+  Covid19 : observations.csv as covobs_df()
+  Covid19 : medication.csv as covmed_df()
+  Covid19 : procedures.csv as covpro_df()
+
+  Metabolic_Syndrom_Disease : Relationen 
+  Metabolic_Syndrom_Disease : patients.csv as metpat_df()
+  Metabolic_Syndrom_Disease : conditions.csv as metcon_df()
+  Metabolic_Syndrom_Disease : observations.csv as metobs_df()
+  Metabolic_Syndrom_Disease : medication.csv as metmed_df()
+  Metabolic_Syndrom_Disease : procedures.csv as metpro_df()
+```
 
 Auf Ebene der Tabellen wird dies durch Kopieren der Datensets pro gewähltem Modul und Einfügen in das **ReHaelthCo Data Warehouse** erreicht:
 
