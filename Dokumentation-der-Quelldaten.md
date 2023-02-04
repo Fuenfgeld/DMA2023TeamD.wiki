@@ -1,6 +1,6 @@
 #6 [Datenmodell](https://github.com/Fuenfgeld/DMA2023TeamD/issues/6)
 
-# ReHealthCo Data Warehouse
+# ReHealthCo verwendete Rohdaten
 
 
 ReHealthCo ist ein Data Management Projekt zu Studienzwecken basierend auf synthetischen Patientendaten, die mit Hilfe von [Synthea](https://synthetichealth.github.io/synthea/) erzeugt wurden (Walonoski et al. 2017).
@@ -148,5 +148,5 @@ erDiagram
   }
 ```
 
-# Beschreibung der Stammdaten 
-unter [Stammdaten im ReHealthCo Data Warehouse](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Stammdaten-im-ReHealth-Data-Warehouse)
+# Eine ausführliche Beschreibung der Stammdaten findet sich unter folgendem Link
+[Stammdaten im ReHealthCo Data Warehouse](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Stammdaten-im-ReHealth-Data-Warehouse)
