@@ -1,12 +1,26 @@
 ### SQL-Statments
-_dictionary key: name of table, values: sql query to create table_
-```
-sql_table = {}
+<del>_dictionary key: name of table, values: sql query to create table_</del>
+
+### _Zunächst vorhandene Tabellen löschen_
 
 ```
-_sql query to create observations table_
+DROP TABLE IF EXISTS patients; 
+
+DROP TABLE IF EXISTS conditions; 
+
+DROP TABLE IF EXISTS medications; 
+
+DROP TABLE IF EXISTS procedures; 
+
+DROP TABLE IF EXISTS observations;
 ```
-sql_table["observations"] = """CREATE TABLE IF NOT EXISTS observations (
+
+<del>sql_table = {}<del>
+
+
+### _sql query to create observations table_
+```
+CREATE TABLE IF NOT EXISTS observations (
                            DATE DATE,
                            PATIENT STRING,
                            ENCOUNTER STRING,
@@ -17,10 +31,9 @@ sql_table["observations"] = """CREATE TABLE IF NOT EXISTS observations (
                            TYPE STRING,
                            FOREIGN KEY (PATIENT)
                               REFERENCES patients (Id) 
-
-                       );"""
+                       );
 ```
-[Link to Code](fehlt zu sql text file)
+[Link zum Textfile](https://drive.google.com/drive/folders/1tJWdd-nsDHzCD2q87734VLgJ7ZX5l5We)
 
 ### Spalten
 Die Tabelle enthält die folgenden Spalten:
@@ -28,8 +41,8 @@ Die Tabelle enthält die folgenden Spalten:
 |   | Bezeichnung  | Datentyp | Inhaltsbeschreibung | Index | Index Name | Index Typ | Foreign Key constraint | Link zur verbundenen Tabellen |
 |---| ------------ | -------- | ------------------- | ----- |------------| --------- |----------------------- |------------------------------ |
 | | Date | iso8601 UTC Date (`yyyy-MM-dd'T'HH:mm'Z'`) | The date and time the observation was performed. |
-| :old_key: | Patient | UUID | Fremdschlüssel zu patients | x | idx_patname_observations| x | x | [Link zur Tabelle patients](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/patients)|
-| :old_key: | Encounter | UUID | Fremdschlüssel Begegnung zu denen die Beobachtung gemacht wurde |
+| :old_key: | Patient | UUID | Fremdschlüssel zu patients | x | idx_patname_observations| string | was ist das? | [Link zur Tabelle patients](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/patients)|
+| | Encounter | UUID | Begegnung zu denen die Beobachtung gemacht wurde |
 | | Category | String | Beobachtungskategorie |
 | | Code | String | Beobachtungs- oder Labor Code (Loinc)|
 | | Description | String | Beschreibung der Beobachtung oder des Labortests |
