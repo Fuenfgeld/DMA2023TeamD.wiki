@@ -49,8 +49,8 @@ Die Tabelle enthält die folgenden Spalten:
 ||DRIVERS |STRING|Führerscheinnummer|||||
 ||PASSPORT |STRING| Passnummer|||||
 ||PREFIX |STRING| Namenspräfix, z. B. "Herr", "Frau", "Dr." usw.|||||
-||FIRST |STRING| Vorname|||||
-||LAST |STRING| Nachname|||||
+||FIRST |STRING| Vorname|x| idx_contacts_name | ? ||
+||LAST |STRING| Nachname|x| idx_contacts_name | ? ||
 ||SUFFIX |STRING| Namenszusatz, z. B. PhD, MD, JD, usw.|||||
 ||MAIDEN |STRING| Mädchenname der Patientin|||||
 ||MARITAL |STRING| Familienstand. M" ist verheiratet, "S" ist ledig. Derzeit keine Unterstützung für Scheidung (`D`) oder Verwitwung (`W`)||||
@@ -67,13 +67,3 @@ Die Tabelle enthält die folgenden Spalten:
 ||LON |INTEGER| Längengrad der Adresse des Patienten|||||
 ||HEALTHCARE_EXPENSES| INTEGER| Die gesamten Lebenszeitkosten der Gesundheitsfürsorge für den Patienten (d. h. was der Patient bezahlt hat) |||||
 ||HEALTHCARE_COVERAGE| INTEGER| Die gesamten Lebenszeitkosten für Gesundheitsleistungen, die von den Kostenträgern übernommen wurden (d. h. was die Versicherungsgesellschaft bezahlt hat) ||||||
-
-
-
-
-***
-
-## Indexe (noch in Bearbeitung):
-
-**COVID19**: patients - FIRST, LAST - Indexname (für beide Spalten) "idx_contacts_name" ; medications - PATIENT - Indexname "idx_patname_medications"; procedures - PATIENT - Indexname "idx_patname_procedures"; observations - PATIENT - Indexname "idx_patname_observations"; conditions - PATIENT - Indexname "idx_patname_conditions"
-
