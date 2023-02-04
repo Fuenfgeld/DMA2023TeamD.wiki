@@ -28,19 +28,11 @@ Die Tabelle enthält die folgenden Spalten:
 |   | Bezeichnung  | Datentyp | Inhaltsbeschreibung | Index | Index Name | Index Typ | Foreign Key constraint | Link zur verbundenen Tabellen |
 |---| ------------ | -------- | ------------------- | ----- |------------| --------- |----------------------- |------------------------------ |
 | | Date | iso8601 UTC Date (`yyyy-MM-dd'T'HH:mm'Z'`) | The date and time the observation was performed. |
-| :old_key: | Patient | UUID | Fremdschlüssel zu patients |
+| :old_key: | Patient | UUID | Fremdschlüssel zu patients | x | idx_patname_observations| x | x | [Link zur Tabelle patients](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/patients)|
 | :old_key: | Encounter | UUID | Fremdschlüssel Begegnung zu denen die Beobachtung gemacht wurde |
-| | Category | String | Observation category. |
-| | Code | String | Observation or Lab code from LOINC |
-| | Description | String | Description of the observation or lab. |
-| | Value | String | The recorded value of the observation. |
-| | Units | String | The units of measure for the value. |
-| | Type | String | The datatype of `Value`: `text` or `numeric` |
-
-
-***
-
-## Indexe (noch in Bearbeitung):
-
-**COVID19**: patients - FIRST, LAST - Indexname (für beide Spalten) "idx_contacts_name" ; medications - PATIENT - Indexname "idx_patname_medications"; procedures - PATIENT - Indexname "idx_patname_procedures"; observations - PATIENT - Indexname "idx_patname_observations"; conditions - PATIENT - Indexname "idx_patname_conditions"
-
+| | Category | String | Beobachtungskategorie |
+| | Code | String | Beobachtungs- oder Labor Code (Loinc)|
+| | Description | String | Beschreibung der Beobachtung oder des Labortests |
+| | Value | String | Wert der Beobachtung |
+| | Units | String | Messeinheit des Beobachtungswertes |
+| | Type | String | Datentyp des Messwertes: 'textuell`' oder 'numerisch'|
