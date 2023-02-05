@@ -35,7 +35,7 @@ sql_table["patients"] = """CREATE TABLE IF NOT EXISTS patients (
                        );"""
 
 ```
-[Link to Code](fehlt zu sql text file)
+[Link to Code](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/Dateien/sql_create.txt)
 
 ### Spalten
 Die Tabelle enthält die folgenden Spalten:
@@ -49,8 +49,8 @@ Die Tabelle enthält die folgenden Spalten:
 ||DRIVERS |STRING|Führerscheinnummer|||||
 ||PASSPORT |STRING| Passnummer|||||
 ||PREFIX |STRING| Namenspräfix, z. B. "Herr", "Frau", "Dr." usw.|||||
-||FIRST |STRING| Vorname|x| idx_contacts_name | ? ||
-||LAST |STRING| Nachname|x| idx_contacts_name | ? ||
+||FIRST |STRING| Vorname|x| idx_contacts_name | string ||
+||LAST |STRING| Nachname|x| idx_contacts_name | string ||
 ||SUFFIX |STRING| Namenszusatz, z. B. PhD, MD, JD, usw.|||||
 ||MAIDEN |STRING| Mädchenname der Patientin|||||
 ||MARITAL |STRING| Familienstand. M" ist verheiratet, "S" ist ledig. Derzeit keine Unterstützung für Scheidung (`D`) oder Verwitwung (`W`)||||
