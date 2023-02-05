@@ -32,7 +32,7 @@ Zur Herstellung eines **Stammdatensatz** im Data Warehouse werden daraufhin Date
  
 ```mermaid
 ---
-title: Sternmodel ReHealthCo
+title: ReHealthCo
 ---
 classDiagram
   ReHealthCo <|-- Asthma
