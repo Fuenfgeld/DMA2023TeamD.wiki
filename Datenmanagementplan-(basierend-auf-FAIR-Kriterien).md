@@ -37,7 +37,7 @@
 
 ## **1. Administrative Daten**
 
-|Projekt ID|WS_2022_23_DTeam|
+|Projekt ID|[WS_2022_23_DTeam](https://github.com/Fuenfgeld/DMA2023TeamD)|
 | :- | :- |
 |Projektname|ReHealthCo|
 |Projekttitel|Relation between Health and Cost|
@@ -71,24 +71,24 @@ Das Projekt ReHealthCo fokussiert sich auf mögliche Zusammenhänge zwischen ent
 |main responsible Code Engineer |Tatjana Groß|Ärztin, Studentin im Online-Master-Studiengang „Biomedizinische Informatik und Data Science“<br>tatjana.gross@master-bids.de|
 |main responsible Datamanager |Jan Eric Schoberer| Forscher, Student im Online-Master-Studiengang „Biomedizinische Informatik und Data Science“<br>jan.eric.schoberer@master-bids.de|
 
-
-
-
 ## **3. Datenmanagement**
 
 ### **3.1 Datenerhebung (Daten generieren und bearbeiten)**
 
 #### **3.1.1 Beschreibung der zu erhebenden Forschungsdaten**
 
-* Folgende Variablen werden erhoben: ???GESAMTE KOSTEN, KOSTEN KRANKENKASSE, KOSTEN EIGENBETEILIGUNG; ALTER DER PATIENTEN, ANZAHL AN DIAGNOSEN ÜBER DIE LEBENSSPANNE, ANZAHL DER MEDIKAMENTE/ PROZEDUREN???
+Den Ursprung der Daten, anhand welcher die Fragestellung analysiert werden soll, bilden synthetische Patientendaten. Diese werden vom Synthea<sup>TM</sup> bezogen. In Synthea<sup>TM</sup> werden synthetische Patientendaten generiert. welche die vollständige Anamnese der Patienten darstellen soll. Eine genaue Beschreibung der Stammdaten kann im Wiki von [Synthea<sup>TM</sup>](https://github.com/synthetichealth/synthea/wiki) eingesehen werden.
+
+Die Datenanalyse im ReHealthCo-Projekt beruht auf einem Archiv aus Patientendaten aus verschiedenen Krankenhäusern. Um die Hypothese des Projekts zu belegen werden geeignete Daten aus dem Archiv extrahiert.
+
+(Da es sich um synthetische Patientendaten handelt, ist es nicht notwendig, dass Einverständniserklärungen der Patienten eingeholt werden.) Bei realen Patienten muss sonst darauf geachtet werden, dass ???DIE DATEN ANONYMISIERT VORLIEGEN UND SICH AN DIE DSGVO GEHALTEN WIRD??? - WIRD NOCH BEARBEITET.
 
 * Die Forschungsdaten werden erfasst über ???GOOGLE COLAB???
 
-* Oder: Eine Sekundäranalyse erfolgt auf existierenden Datenbeständen …
+* Eine Sekundäranalyse erfolgt auf existierenden Datenbeständen die in [Stammdaten im ReHealthCo Data Warehouse](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Stammdaten-im-ReHealthCo-Data-Warehouse) dargestellt werden. 
 
-Den Ursprung der Daten, anhand welcher die Fragestellung analysiert werden soll, bilden synthetische Patientendaten. Diese werden vom Synthea<sup>TM</sup> bezogen. In Synthea<sup>TM</sup> werden synthetische Patientendaten generiert, welche die vollständige Anamnese der Patienten darstellen soll. (Da es sich um synthetische Patientendaten handelt, ist es nicht notwendig, dass Einverständniserklärungen der Patienten eingeholt werden.) Bei realen Patienten muss sonst darauf geachtet werden, dass ???DIE DATEN ANONYMISIERT VORLIEGEN UND SICH AN DIE DSGVO GEHALTEN WIRD??? - WIRD NOCH BEARBEITET.
+Verweis auf [Dokumentation der Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dokumentation-der-Quelldaten) und auf  
 
-Verweis auf [Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dokumentation-der-Quelldaten) und auf [Synthea<sup>TM</sup>](https://github.com/synthetichealth/synthea/wiki) 
 Datenspeicherung (Drive) und Datenverfügbarkeit
 
 #### **3.1.2 Verarbeitungsschritte der Quelldaten und Datenanalyse**
@@ -102,8 +102,10 @@ Datenspeicherung (Drive) und Datenverfügbarkeit
 
 * Verknüpfung zu [Datenbankschema](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dokumentation-der-Quelldaten#datenbankschema)
 
-* Datenverarbeitung .csv Quelldaten (SQL Panada?)
-
+Datenverarbeitung: 
+* Stammdaten .csv (SQL Panada?)
+* ETL-Prozess
+* Datawarehouse
 * Transkription, Bereinigung, Anonymisierung
 
 * Die statistische Analyse erfolgt mit …
@@ -114,6 +116,16 @@ Datenspeicherung (Drive) und Datenverfügbarkeit
 * Die Qualität der Daten wird überprüft auf … mittels … - Wie haben wir unsere Daten geprüft @Tatjana
 
 ### **3.2 Datenspeicherung und Datenzugriff**
+
+#### Zugriff
+Die Stammdaten sind nicht öffentlich zugänglich, da es sich hierbei auch um vertrauliche Patientendaten handelt. Zugriff haben lediglich der Projektleiter und die [Verantwortlichen](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Datenmanagementplan-%28basierend-auf-FAIR-Kriterien%29#2-verantwortlichkeiten-kontaktdaten) für das Projekt.
+Der Zugriff auf den Master-Code ???und das Data Warehouse??? sind öffentlich zugänglich.
+
+#### Speicherung
+Die Stammdaten (.csv files), sowie erste Veränderungen dieser werden in einem privaten Google-Drive gespeichert. 
+???Speicherung des Data Warehouses Google-Drive:???
+Ablage des Master-Codes in GitHub: 
+* [Code](https://github.com/Fuenfgeld/DMA2023TeamD) 
 
 #### **3.2.1 Datenorganisation inklusive Versionierung**
 
