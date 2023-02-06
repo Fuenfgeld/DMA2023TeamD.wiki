@@ -198,5 +198,74 @@ erDiagram
   }
 ```
 
+```mermaid
+---
+title: Warehouse ReHealthCo
+---
+
+erDiagram
+  patients |o--o{ conditions : has
+  patients |o--o{ procedures : has
+  patients |o--o{ medication : has
+  patients |o--o{ observations : has
+
+
+  patients {
+    string ID-KEY
+    date Birthdate
+    date Deathdate
+    int HEALTHCARE_EXPANSES
+    int HEALTHCARE_COVERAGE
+  }
+
+  conditions {
+    date START
+    date STOP
+    string PATIENT-FOREIGN-KEY 
+    string PAYER
+    string ENCOUNTER
+    string CODE
+    string DESCRIPTION
+  }
+  
+  observations {
+    date DATE
+    string PATIENT-FOREIGN-KEY
+    string ENCOUNTER
+    string CODE
+    string DESCRIPTION
+    int VALUE
+    string UNITS
+    string TYPE
+  }
+
+  medication {
+    date START
+    date STOP
+    string PATIENT-FOREIGN-KEY 
+    string PAYER
+    string ENCOUNTER
+    string CODE
+    string DESCRIPTION
+    int BASE_COST
+    int PAYER_COVERAGE
+    int DISPENSES
+    int TOTALCOST
+    string REASONCODE
+    string REASONDESCRIPTION
+  }
+
+  procedures {
+    date DATE
+    string PATIENT-FOREIGN-KEY
+    string ENCOUNTER
+    string CODE
+    string DESCRIPTION
+    int BASE_COST
+    string REASONCODE
+    string REASONDESCRIPTION
+  }
+```
+
 # Eine ausführliche Beschreibung der Stammdaten findet sich unter folgendem Link
 [Stammdaten im ReHealthCo Data Warehouse](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Stammdaten-im-ReHealth-Data-Warehouse)
