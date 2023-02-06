@@ -1,0 +1,24 @@
+### Spalten
+Die **Tabelle Encounters** enthält Informationen über Begegnungen der Patient:innen mit der Gesundheitseinrichtung. Die folgenden Spalten beschreiben die erhobenen Werte:
+
+|   | Bezeichnung  | Datentyp | Inhaltsbeschreibung | Link zur verbundenen Tabellen |Index | Index Name | Index Typ | 
+|---| ------------ | -------- | ------------------- | ------------------- |------| --------- |------------ |
+| :key: | Id | UUID | Primärschlüssel. Eindeutiger Identifikator der Begegnung |
+| | Start | iso8601 UTC Date (`yyyy-MM-dd'T'HH:mm'Z'`) | Das Datum und die Uhrzeit des Beginns der Begegnung |
+| | Stop | iso8601 UTC Date (`yyyy-MM-dd'T'HH:mm'Z'`) | Datum und Uhrzeit des Abschlusses der Begegnung |
+| :old_key: | Patient | UUID | Fremdschlüssel zum Patienten |
+| :old_key: | Organization | UUID | Fremdschlüssel zur Organisation |
+| :old_key: | Provider | UUID | Fremdschlüssel zum Provider |
+| :old_key: | Payer | UUID | Fremdschlüssel zum Bezahler |
+| | EncounterClass | String | Die Kategorie der Begegnung, z. B. "ambulant", "Notfall", "stationär", "Krankheit" oder "dringende Behandlung". |
+| | Code | String | Code der Begegnung aus SNOMED-CT |
+| | Description | String | Beschreibung der Art der Begegnung |
+| | Base_Encounter_Cost | Numeric | Die Grundkosten der Behandlung, **ohne** Kosten für Medikamente, Impfungen, Verfahren oder andere Dienstleistungen |
+| | Total_Claim_Cost | Numeric | Die Gesamtkosten der Begegnung, einschließlich aller Einzelposten|
+| | Payer_Coverage | Numeric | Die Höhe der Kosten, die vom Bezahler übernommen werden|
+| | ReasonCode | String | Diagnosen Code from SNOMED-CT, **nur** wenn diese Begegnung auf einen bestimmten Zustand abzielte|
+| | ReasonDescription | String |Beschreibung des Codes des Grundes der Begegnung|
+
+
+### SQL-Statements zur Herstellung der Tabelle Encounters in der Rohdatenbank
+[Link zum Code](---)
