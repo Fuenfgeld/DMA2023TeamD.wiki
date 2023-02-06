@@ -6,10 +6,10 @@ Die **Tabelle Encounters** enthält Informationen über Begegnungen der Patient:
 | :key: | Id | UUID | Primärschlüssel. Eindeutiger Identifikator der Begegnung |
 | | Start | iso8601 UTC Date (`yyyy-MM-dd'T'HH:mm'Z'`) | Das Datum und die Uhrzeit des Beginns der Begegnung |
 | | Stop | iso8601 UTC Date (`yyyy-MM-dd'T'HH:mm'Z'`) | Datum und Uhrzeit des Abschlusses der Begegnung |
-| :old_key: | Patient | UUID | Fremdschlüssel zum Patienten |
-| :old_key: | Organization | UUID | Fremdschlüssel zur Organisation |
-| :old_key: | Provider | UUID | Fremdschlüssel zum Provider |
-| :old_key: | Payer | UUID | Fremdschlüssel zum Bezahler |
+| :old_key: | Patient | UUID | Fremdschlüssel zum Patienten | [Tabelle Patients](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Tabelle-Patients)|
+| :old_key: | Organization | UUID | Fremdschlüssel zur Organisation | Tabelle nicht aufgenommen|
+| :old_key: | Provider | UUID | Fremdschlüssel zum Provider |Tabelle nicht aufgenommen|
+| :old_key: | Payer | UUID | Fremdschlüssel zum Bezahler |Tabelle nicht aufgenommen|
 | | EncounterClass | String | Die Kategorie der Begegnung, z. B. "ambulant", "Notfall", "stationär", "Krankheit" oder "dringende Behandlung". |
 | | Code | String | Code der Begegnung aus SNOMED-CT |
 | | Description | String | Beschreibung der Art der Begegnung |
