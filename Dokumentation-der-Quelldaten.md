@@ -5,15 +5,14 @@
 
 ReHealthCo ist ein Data Management Projekt zu Studienzwecken. Es wird auszugsweise die Datenumgebung eines Behandlungszentrums ("Gesundheitszentrum") simuliert mit Hilfe synthetischer Patientendaten , die unter der Verwendung von [Synthea](https://synthetichealth.github.io/synthea/) erzeugt wurden (Walonoski et al. 2017).
 
-Zur Herstellung eines **Stammdatensatz** in einer Rohdatenbank werden Daten der Tabellen gleicher Relationsschemata ([[Patients]], [[Conditions]], [[Medications]], [[Encounters]]) aus den Synthea-Modulen **COVID19**, **Asthma** und  **metabolic_syndrome_disease** aufgenommen. 
+Zur Herstellung eines **Stammdatensatz** in einer Rohdatenbank werden Daten der Tabellen gleicher Relationsschemata ([[Tabelle Patients]], [[Tabelle Conditions]], [[Tabelle Medications]], [[Tabelle Encounters]]) aus den Synthea-Modulen **COVID19**, **Asthma** und  **metabolic_syndrome_disease** aufgenommen. 
 
 ![Kombination der Module](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/Diagramme/DW_Schema.png)
 
 ## Datenbankschema
 Exemplarisch wird hier das Relationsschema für die COVID 19 Datenbank gezeigt:
  
-@Sabine muss korrigiert werden
-![Datenbankschema ReHealthCo-Projektdatenbank](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/Diagramme/Datenbankschema_ReHealthCo.jpg)
+![Datenbankschema COVID 19](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/Diagramme/Datenbankschema_Rohdatenbank.drawio.svg)
 
 ## Code zur Herstellung der Rohdatenbank hier verlinken @Sabine
 ## Eine ausführliche Beschreibung der Stammdaten findet sich unter folgendem Link:
