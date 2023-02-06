@@ -3,7 +3,25 @@
 # ReHealthCo verwendete Rohdaten
 
 
-ReHealthCo ist ein Data Management Projekt zu Studienzwecken basierend auf synthetischen Patientendaten, die mit Hilfe von [Synthea](https://synthetichealth.github.io/synthea/) erzeugt wurden (Walonoski et al. 2017).
+ReHealthCo ist ein Data Management Projekt zu Studienzwecken, es wird auszugsweise die Datenumgebung eines Behandlungszentrums ("Gesundheitszentrum") simuliert mit Hilfe synthetischer Patientendaten , die mit Hilfe von [Synthea](https://synthetichealth.github.io/synthea/) erzeugt wurden (Walonoski et al. 2017).
+
+Zur Herstellung eines **Stammdatensatz** in einer Rohdatenbank werden Daten der Tabellen gleicher Relationsschemata (Patients, Observations, Medications, Encounters) aus den Synthea-Modulen **COVID19**, **Asthma** und  **metabolic_syndrome_disease** aufgenommen. 
+
+![Kombination der Module](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/Diagramme/DW_Schema.png)
+
+## Datenbankschema
+Exemplarisch wird hier das Relationsschema für die COVID 19 Datenbank gezeigt:
+ 
+@Sabine muss korrigiert werden
+![Datenbankschema ReHealthCo-Projektdatenbank](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/Diagramme/Datenbankschema_ReHealthCo.jpg)
+
+## Code zur Herstellung der Rohdatenbank hier verlinken @Sabine
+## Eine ausführliche Beschreibung der Stammdaten findet sich unter folgendem Link:
+[Stammdaten im ReHealthCo Data Warehouse](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Stammdaten-im-ReHealth-Data-Warehouse)
+
+***
+ab hier entweder löschen oder auf andere Seiten verschieben
+***
 
 Zunächst wird eine leere **ReHealthCo-Projektdatenbank** angelegt, im Weiteren als Data Warehouse bezeichnet. 
 ```
@@ -26,9 +44,7 @@ Zunächst wird eine leere **ReHealthCo-Projektdatenbank** angelegt, im Weiteren 
 [Link to Code](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/dev_branch_EDA_Prediction/ReHealthCo.ipynb#scrollTo=Etsz1N7Qp7zz&line=1&uniqifier=1)
 
 
-Zur Herstellung eines **Stammdatensatz** im Data Warehouse werden daraufhin Daten der Tabellen gleicher Relationsschemata (patients, medications, procedures, observations, conditions) aus den Synthea-Modulen **COVID19**, **Asthma** und  **metabolic_syndrome_disease**    zusammengeführt in der ReHealthCo-Projektdatenbank.
 
-![Kombination der Module](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/Diagramme/DW_Schema.png)
  
 ```mermaid
 ---
@@ -103,10 +119,7 @@ def copy_table(rhc_conn, ast_cur, rhc_cur, table_name):
 
 [Link to Code](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/dev_branch_EDA_Prediction/ReHealthCo.ipynb#scrollTo=MRvMREOeW4tb&line=1&uniqifier=1)
 
-# Datenbankschema
-Schematische Darstellung des **ReHaelthCo Data Warehouse**:
 
-![Datenbankschema ReHealthCo-Projektdatenbank](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/Diagramme/Datenbankschema_ReHealthCo.jpg)
 
 ```mermaid
 ---
@@ -283,5 +296,3 @@ encounters:
 *    Payer_Coverage
 *    string ReasonCode
 *    string ReasonDescription <br>
-# Eine ausführliche Beschreibung der Stammdaten findet sich unter folgendem Link
-[Stammdaten im ReHealthCo Data Warehouse](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Stammdaten-im-ReHealth-Data-Warehouse)
