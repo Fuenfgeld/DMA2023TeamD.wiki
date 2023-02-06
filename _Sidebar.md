@@ -4,7 +4,7 @@
   * [Projektmanagment](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Projektmanagment)
      * [Projektplan](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Projektmanagment#projektplan)
      * [Workflow](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Workflow)
-  *[Systemumgebung und verwendete Tool](---)
+  * [Systemumgebung und verwendete Tool](---)
 # [[Datenmanagementplan (basierend auf FAIR Kriterien)]]
   * [Administrative Daten](#1-administrative-daten)
   * [Verantwortlichkeiten (Kontaktdaten)](#2-verantwortlichkeiten-kontaktdaten)
