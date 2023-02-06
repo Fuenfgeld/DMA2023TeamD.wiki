@@ -247,10 +247,10 @@ medication:
 *    string ENCOUNTER
 *    int BASE_COST
 *    int PAYER_COVERAGE
-*    int DISPENSES
+*    int DISPENSES <br>
 conditions:
 *    string ENCOUNTER
-*    string PAYER
+*    string PAYER <br>
 observations wird entfernt:
 *    string PATIENT-FOREIGN-KEY-psy
 *    string CODE(LOINC)
@@ -259,7 +259,7 @@ observations wird entfernt:
 *    string ENCOUNTER
 *    string VALUE
 *    string UNITS
-*    string TYPE
+*    string TYPE <br>
 procedures wird entfernt:
 *    date DATE
 *    string PATIENT-FOREIGN-KEY-psy
@@ -268,7 +268,7 @@ procedures wird entfernt:
 *    string DESCRIPTION
 *    int BASE_COST
 *    string REASONCODE
-*    string REASONDESCRIPTION
+*    string REASONDESCRIPTION <br>
 encounters:
 *    UUID ID    
 *    date Start
@@ -282,6 +282,6 @@ encounters:
 *    numeric Total_Claim_Cost
 *    Payer_Coverage
 *    string ReasonCode
-*    string ReasonDescription
+*    string ReasonDescription <br>
 # Eine ausführliche Beschreibung der Stammdaten findet sich unter folgendem Link
 [Stammdaten im ReHealthCo Data Warehouse](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Stammdaten-im-ReHealth-Data-Warehouse)
