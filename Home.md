@@ -3,9 +3,9 @@
 Herzlich Willkommen!
 ## Einführung
 ReHealthCo ist ein Data Management Projekt zu Studienzwecken basierend auf synthetischen Patientendaten, die mit [Synthea](https://synthetichealth.github.io/synthea/) erzeugt wurden (Walonoski et al. 2017).
+
 Bezug auf Hochschule?
 
-# [Home](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Home-%7C-Projekt-ReHealthCo) <br>Projekt "ReHealthCo"
   * [Einführung](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Home-%7C-Projekt-ReHealthCo#einf%C3%BChrung)
   * [Fragestellung-Erstellung der Hypothese](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Fragestellung-und-Hypothesen)
   * [Projektmanagment](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Projektmanagment)
