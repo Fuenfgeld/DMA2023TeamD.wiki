@@ -12,10 +12,10 @@
 
 # [[Dokumentation der Quelldaten]]
   * [patients](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/patients)
-  * [observations](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/observations-(klinische-Beobachtungen))
   * [medication](---)
   * [procedures](---)
   * [conditions](---)
+  * [encounter](---)
 
 # [RehealthCo Datawarehouse](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ReHealthCo-Data-Warehouse)
  * [ETL-Prozess](---) 
