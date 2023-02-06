@@ -11,11 +11,12 @@
   * [Datenmanagement](#3-datenmanagement)
 
 # [[Dokumentation der Quelldaten]]
-  * [patients](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/patients)
-  * [medication](---)
-  * [procedures](---)
-  * [conditions](---)
-  * [encounter](---)
+  * [[ReHealthCo verwendete Rohdaten]]
+  * [[Datenbankschema]]
+    * [[Tabelle Patients]]
+    * [[Tabelle Conditions]]
+    * [[Tabelle Medications]]
+    * [[Tabelle Encounters]]
 
 # [RehealthCo Datawarehouse](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ReHealthCo-Data-Warehouse)
  * [ETL-Prozess](---) 
