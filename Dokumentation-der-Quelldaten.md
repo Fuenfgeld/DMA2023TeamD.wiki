@@ -5,7 +5,7 @@
 
 ReHealthCo ist ein Data Management Projekt zu Studienzwecken, es wird auszugsweise die Datenumgebung eines Behandlungszentrums ("Gesundheitszentrum") simuliert mit Hilfe synthetischer Patientendaten , die mit Hilfe von [Synthea](https://synthetichealth.github.io/synthea/) erzeugt wurden (Walonoski et al. 2017).
 
-Zur Herstellung eines **Stammdatensatz** in einer Rohdatenbank werden Daten der Tabellen gleicher Relationsschemata (Patients, Observations, Medications, Encounters) aus den Synthea-Modulen **COVID19**, **Asthma** und  **metabolic_syndrome_disease** aufgenommen. 
+Zur Herstellung eines **Stammdatensatz** in einer Rohdatenbank werden Daten der Tabellen gleicher Relationsschemata ([[Patients]], [[Conditions]], [[Medications]], [[Encounters]]) aus den Synthea-Modulen **COVID19**, **Asthma** und  **metabolic_syndrome_disease** aufgenommen. 
 
 ![Kombination der Module](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/Diagramme/DW_Schema.png)
 
