@@ -5,10 +5,13 @@
      * [Projektplan](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Projektmanagment#projektplan)
      * [Workflow](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Workflow)
   * [Systemumgebung und verwendete Tool](---)
+
 # [[Datenmanagementplan (basierend auf FAIR Kriterien)]]
   * [Administrative Daten](#1-administrative-daten)
   * [Verantwortlichkeiten (Kontaktdaten)](#2-verantwortlichkeiten-kontaktdaten)
   * [Datenmanagement](#3-datenmanagement)
+
+# [Datenschutzfolgenabschätzung DSFA](---)
 
 # [[Dokumentation der Quelldaten]]
   * [ReHealthCo verwendete Rohdaten](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dokumentation-der-Quelldaten#rehealthco-verwendete-rohdaten)
@@ -18,10 +21,11 @@
     * [[Tabelle Medications]]
     * [[Tabelle Encounters]]
 
-# [RehealthCo Datawarehouse](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ReHealthCo-Data-Warehouse)
- * [ETL-Prozess](---) 
+# [ETL-Prozess](---) 
  * [Pseudonymisierung](---)
  * [Schlüsseltabelle](---)
+
+# [RehealthCo Datawarehouse](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ReHealthCo-Data-Warehouse)
  * [Starschema](---)
  * [Faktentabellen](---)
  * [Dimensionstabellen](---)
