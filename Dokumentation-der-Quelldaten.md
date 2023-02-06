@@ -14,9 +14,13 @@ Exemplarisch wird hier das Relationsschema für die COVID 19 Datenbank gezeigt:
  
 ![Datenbankschema COVID 19](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/Diagramme/Datenbankschema_Rohdatenbank.drawio.svg)
 
-## Code zur Herstellung der Rohdatenbank hier verlinken @Sabine
-## Eine ausführliche Beschreibung der Stammdaten findet sich unter folgendem Link:
-[Stammdaten im ReHealthCo Data Warehouse](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Stammdaten-im-ReHealth-Data-Warehouse)
+Eine ausführliche **Beschreibung der Stammdaten** findet sich unter folgenden Links:
+[[Tabelle Patients]], [[Tabelle Conditions]], [[Tabelle Medications]], [[Tabelle Encounters]]
+
+## Code zur Herstellung der Rohdatenbank 
+hier verlinken @Sabine
+
+
 
 ***
 ab hier entweder löschen oder auf andere Seiten verschieben
