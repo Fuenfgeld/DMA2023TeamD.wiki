@@ -165,7 +165,7 @@ erDiagram
     string ENCOUNTER
     string CODE
     string DESCRIPTION
-    int VALUE
+    string VALUE
     string UNITS
     string TYPE
   }
@@ -205,15 +205,14 @@ title: Warehouse ReHealthCo
 
 erDiagram
   patients |o--o{ conditions : has
-  patients |o--o{ procedures : has
   patients |o--o{ medication : has
-  patients |o--o{ observations : has
-
-
+  patients |o--o{ encounters : has
+ 
   patients {
-    string ID-KEY
-    date Birthdate
-    date Deathdate
+    string ID-KEY-psy
+    date Birthdate-psy
+    date Deathdate-psy
+    string GENDER
     int HEALTHCARE_EXPANSES
     int HEALTHCARE_COVERAGE
   }
@@ -221,51 +220,68 @@ erDiagram
   conditions {
     date START
     date STOP
-    string PATIENT-FOREIGN-KEY 
-    string PAYER
-    string ENCOUNTER
+    string PATIENT-FOREIGN-KEY-psy
     string CODE
     string DESCRIPTION
   }
   
-  observations {
-    date DATE
-    string PATIENT-FOREIGN-KEY
-    string ENCOUNTER
-    string CODE
-    string DESCRIPTION
-    int VALUE
-    string UNITS
-    string TYPE
-  }
-
   medication {
-    date START
-    date STOP
-    string PATIENT-FOREIGN-KEY 
-    string PAYER
-    string ENCOUNTER
+    string PATIENT-FOREIGN-KEY-psy
     string CODE
     string DESCRIPTION
-    int BASE_COST
-    int PAYER_COVERAGE
-    int DISPENSES
     int TOTALCOST
     string REASONCODE
     string REASONDESCRIPTION
   }
 
-  procedures {
-    date DATE
-    string PATIENT-FOREIGN-KEY
-    string ENCOUNTER
-    string CODE
-    string DESCRIPTION
-    int BASE_COST
-    string REASONCODE
-    string REASONDESCRIPTION
+encounters {
+    string Patient
+    string Encounterclass
   }
 ```
-
+Rausgenommen: <br>
+medication:
+*    date START
+*    date STOP
+*    string PAYER
+*    string ENCOUNTER
+*    int BASE_COST
+*    int PAYER_COVERAGE
+*    int DISPENSES
+conditions:
+*    string ENCOUNTER
+*    string PAYER
+observations wird entfernt:
+*    string PATIENT-FOREIGN-KEY-psy
+*    string CODE(LOINC)
+*    string DESCRIPTION
+*    date DATE
+*    string ENCOUNTER
+*    string VALUE
+*    string UNITS
+*    string TYPE
+procedures wird entfernt:
+*    date DATE
+*    string PATIENT-FOREIGN-KEY-psy
+*    string ENCOUNTER
+*    string CODE
+*    string DESCRIPTION
+*    int BASE_COST
+*    string REASONCODE
+*    string REASONDESCRIPTION
+encounters:
+*    UUID ID    
+*    date Start
+*    date Stop  
+*    UUID organization
+*    UUID provider
+*    UUID payer
+*    string Code
+*    string Description
+*    numeric Base_Encounter_Cost
+*    numeric Total_Claim_Cost
+*    Payer_Coverage
+*    string ReasonCode
+*    string ReasonDescription
 # Eine ausführliche Beschreibung der Stammdaten findet sich unter folgendem Link
 [Stammdaten im ReHealthCo Data Warehouse](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Stammdaten-im-ReHealth-Data-Warehouse)
