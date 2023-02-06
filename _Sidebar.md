@@ -11,9 +11,9 @@
   * [Datenmanagement](#3-datenmanagement)
 
 # [[Dokumentation der Quelldaten]]
-  * [[ReHealthCo verwendete Rohdaten]]
-  * [[Datenbankschema]]
-    * [[Tabelle Patients]]
+  * [ReHealthCo verwendete Rohdaten](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dokumentation-der-Quelldaten#rehealthco-verwendete-rohdaten)
+  * [Datenbankschema](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dokumentation-der-Quelldaten#datenbankschema)
+    * [Tabelle Patients](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Tabelle-Patients)
     * [[Tabelle Conditions]]
     * [[Tabelle Medications]]
     * [[Tabelle Encounters]]
