@@ -1,10 +1,37 @@
-### SQL-Statments
-_dictionary key: name of table, values: sql query to create table_
-```
-sql_table = {}
+<br></br>
+Die **Tabelle Patients** enthält die Stammdaten zu den im Behandlungszentrum behandelten Patient:innen. Im einzelnen wurden die folgenden Werte zusammengestellt:
 
-```
-_sql query to create patients table_
+### Spalten
+|   | Bezeichnung  | Datentyp | Inhaltsbeschreibung |  Link zur verbundenen Tabellen |Index | Index Name | Index Typ |
+|---| ------------ | -------- | ------------------- | ----- |------------| --------- |----------------------- |
+|🔑| Id |STRING| Primärschlüssel. Unique Identifier des Patienten| ||| ||
+|| BIRTHDATE| DATE| Geburtstag des Patienten|||||
+||DEATHDATE| DATE| Todestag des Patienten|||||
+||SSN |STRING| Social security Nummer |||||
+||DRIVERS |STRING| Führerscheinnummer|||||
+||PASSPORT |STRING| Passnummer|||||
+||PREFIX |STRING| Namenspräfix, z. B. "Herr", "Frau", "Dr." usw.|||||
+||FIRST |STRING| Vorname||x| idx_contacts_name | string |
+||LAST |STRING| Nachname||x| idx_contacts_name | string |
+||SUFFIX |STRING| Namenszusatz, z. B. PhD, MD, JD, usw.|||||
+||MAIDEN |STRING| Mädchenname der Patientin|||||
+||MARITAL |STRING| Familienstand. M" ist verheiratet, "S" ist ledig. Derzeit keine Unterstützung für Scheidung (`D`) oder Verwitwung (`W`)||||
+||RACE |STRING| Beschreibung der Hauptrasse des Patienten|||||
+||ETHNICITY |STRING| Beschreibung der primären ethnischen Zugehörigkeit des Patienten
+||GENDER |STRING| Geschlecht. M" ist männlich, "F" ist weiblich. 
+||BIRTHPLACE |STRING| Geburtsort |||||
+||ADDRESS |STRING| Adresse des Patienten ohne Kommas oder Zeilenumbrüche|||||
+||CITY |STRING| Wohnort ||||
+||STATE |STRING| Staat des Wohnortes|||||
+||COUNTRY |STRING| Land des Wohnortes |||||
+||ZIP |STRING| POSTLEITZAHL||||||
+||LAT |INTEGER| Breitengrad der Adresse des Patienten |||||
+||LON |INTEGER| Längengrad der Adresse des Patienten|||||
+||HEALTHCARE_EXPENSES| INTEGER| Die gesamten Lebenszeitkosten der Gesundheitsfürsorge für den Patienten (d. h. was der Patient bezahlt hat) |||||
+||HEALTHCARE_COVERAGE| INTEGER| Die gesamten Lebenszeitkosten für Gesundheitsleistungen, die von den Kostenträgern übernommen wurden (d. h. was die Versicherungsgesellschaft bezahlt hat) ||||||
+
+### SQL-Statments zur Herstellung einer Patients Tabelle
+
 ```
 sql_table["patients"] = """CREATE TABLE IF NOT EXISTS patients (
                            Id STRING PRIMARY KEY,
@@ -37,33 +64,3 @@ sql_table["patients"] = """CREATE TABLE IF NOT EXISTS patients (
 ```
 [Link to Code](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/Dateien/sql_create.txt)
 
-### Spalten
-Die Tabelle enthält die folgenden Spalten:
-
-|   | Bezeichnung  | Datentyp | Inhaltsbeschreibung | Index | Index Name | Index Typ | Foreign Key constraint | Link zur verbundenen Tabellen |
-|---| ------------ | -------- | ------------------- | ----- |------------| --------- |----------------------- |------------------------------ |
-|🔑| Id |STRING|Unique Identifier des Patienten| ||| PRIMARY KEY||
-|| BIRTHDATE| DATE| Geburtstag des Patienten|||||
-||DEATHDATE| DATE| Todestag des Patienten|||||
-||SSN |STRING| Nummer der Social security |||||
-||DRIVERS |STRING|Führerscheinnummer|||||
-||PASSPORT |STRING| Passnummer|||||
-||PREFIX |STRING| Namenspräfix, z. B. "Herr", "Frau", "Dr." usw.|||||
-||FIRST |STRING| Vorname|x| idx_contacts_name | string ||
-||LAST |STRING| Nachname|x| idx_contacts_name | string ||
-||SUFFIX |STRING| Namenszusatz, z. B. PhD, MD, JD, usw.|||||
-||MAIDEN |STRING| Mädchenname der Patientin|||||
-||MARITAL |STRING| Familienstand. M" ist verheiratet, "S" ist ledig. Derzeit keine Unterstützung für Scheidung (`D`) oder Verwitwung (`W`)||||
-||RACE |STRING| Beschreibung der Hauptrasse des Patienten|||||
-||ETHNICITY |STRING| Beschreibung der primären ethnischen Zugehörigkeit des Patienten
-||GENDER |STRING| Geschlecht. M" ist männlich, "F" ist weiblich. 
-||BIRTHPLACE |STRING| Geburtsort |||||
-||ADDRESS |STRING| Adresse des Patienten ohne Kommas oder Zeilenumbrüche|||||
-||CITY |STRING| Wohnort ||||
-||STATE |STRING| Staat des Wohnortes|||||
-||COUNTRY |STRING| Land des Wohnortes |||||
-||ZIP |STRING| POSTLEITZAHL||||||
-||LAT |INTEGER| Breitengrad der Adresse des Patienten |||||
-||LON |INTEGER| Längengrad der Adresse des Patienten|||||
-||HEALTHCARE_EXPENSES| INTEGER| Die gesamten Lebenszeitkosten der Gesundheitsfürsorge für den Patienten (d. h. was der Patient bezahlt hat) |||||
-||HEALTHCARE_COVERAGE| INTEGER| Die gesamten Lebenszeitkosten für Gesundheitsleistungen, die von den Kostenträgern übernommen wurden (d. h. was die Versicherungsgesellschaft bezahlt hat) ||||||
