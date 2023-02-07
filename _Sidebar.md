@@ -27,7 +27,7 @@
 
 # [RehealthCo Datawarehouse](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ReHealthCo-Data-Warehouse)
  * [Stern(vllt Snowflake)-Schema](---)
- * [Faktentabellen](---)
+ * [Faktentabellen](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ReHealthCo-Data-Warehouse#faktentabelle-relationsschemata-im-data-warehouse)
  * [Dimensionstabellen](---)
 
 # [Analysen und Ergebnisse](---)
