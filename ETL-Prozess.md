@@ -8,7 +8,7 @@ Im folgenden werden alle Attribute aus den Relationen:
 * [conditions](---)
 * [medication](---)
 * [encounters](---) 
-<p> die aus ausgeschlossen oder pseudonymisiert werden. </p>
+<p> die aus ausgeschlossen oder pseudonymisiert werden aufgelistet. </p>
 
 ## Anonymisiert
 |**Relation**|**Attribut**|
