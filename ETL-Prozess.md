@@ -1,3 +1,5 @@
+[#50](https://github.com/Fuenfgeld/DMA2023TeamD/issues/50)
+
 Anhand des ETL-Prozesses werden die Quelldaten in einer Datenbank zusammengeführt. Innerhalb der ausgewählten Relationen werden Attribute ausgewählt, die für die Beantwortung der Fragestellung benötigt werden. Dabei werden alle Attribute pseudonymisiert, die benötigt werden und auf private Patientendaten schließen lassen. Außerdem werden alle Daten ausgeschlossen (anonymisiert), die die Anonymität der Patienten gefährden und nicht für die Beantwortung der Hypothese benötigt werden.
 
 # Pseudonymisierung
@@ -62,3 +64,6 @@ Im folgenden werden alle Attribute aus den Relationen:
 |conditions|PATIENT|?|
 |medication|PATIENT|?|
 |encounters|PATIENT|?|
+
+# Schlüsseltabelle
+Aus den vier Relationen wird der jeweilige Schlüssel aufgeführt. Der Fremdschlüssel auf die Relation patients in den Relationen conditions, medication und encounters entspricht jeweils dem Schlüssel.
