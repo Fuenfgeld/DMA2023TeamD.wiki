@@ -1,0 +1,26 @@
+```mermaid
+---
+title: ER-Modell Data Warehouse ReHealthCo
+---
+
+erDiagram
+  patients |o--o{ conditions : has
+  patients |o--o{ medication : has
+  patients |o--o{ encounters : has
+ 
+  patients {
+    string ID-KEY-psy
+    date Birthdate-psy
+    date Deathdate-psy
+    string GENDER
+    int HEALTHCARE_EXPANSES
+    int HEALTHCARE_COVERAGE
+  }
+
+  conditions {
+    date START
+    date STOP
+    string PATIENT-FOREIGN-KEY-psy
+    string CODE
+    string DESCRIPTION
+  }
