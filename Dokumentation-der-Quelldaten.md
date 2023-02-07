@@ -148,7 +148,6 @@ erDiagram
     string LAST
     string SUFFIX
     string MAIDEN
-    string SSN
     string MARITAL
     string RACE
     string ETHNICITY
