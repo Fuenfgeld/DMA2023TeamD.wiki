@@ -1,7 +1,7 @@
 ### medication
 
-|   | Bezeichnung  | Datentyp | Inhaltsbeschreibung | Quelldatenbank | Ursprüngliche Bezeichnung | Link zur Quelldatenbank|
-|---| ------------ | -------- | ------------------- | ----- |------------| --------- |----------------------- |------------------------------ |
+|   | Bezeichnung  | Datentyp | Inhaltsbeschreibung |  Quelldatenbank | Ursprüngliche Bezeichnung | Link zur Quelldatenbank|
+|---|---|---|---|---|---|---|
 | :old_key: | ? | ? |Fremdschlüssel zum Patienten |
 | | Code | String | Medikationscode von RxNorm. |
 | | Description | String |Beschreibung der Medikation |
