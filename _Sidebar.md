@@ -31,7 +31,7 @@
     * [Faktentabelle patients](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-WH_patients)
     * [Faktentabelle conditions](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-conditions)
     * [Faktentabelle medication](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-medication)
-    * [Faktentabelle encounters](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-encounters)
+    * [Faktentabelle encounters](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-WH_encounters)
  * [Dimensionstabellen](---)
 
 # [Analysen und Ergebnisse](---)
