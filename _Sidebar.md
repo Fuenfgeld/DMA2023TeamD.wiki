@@ -30,7 +30,7 @@
  * [Faktentabellen](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ReHealthCo-Data-Warehouse#faktentabelle-relationsschemata-im-data-warehouse)
     * [Faktentabelle WH_patients](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-WH_patients)
     * [Faktentabelle WH_conditions](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-WH_conditions)
-    * [Faktentabelle WH_medication](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-medication)
+    * [Faktentabelle WH_medication](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-WH_medication)
     * [Faktentabelle WH_encounters](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-WH_encounters)
  * [Dimensionstabellen](---)
 
