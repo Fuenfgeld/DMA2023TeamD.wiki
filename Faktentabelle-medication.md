@@ -1,6 +1,6 @@
 ### medication
 
-|   | Bezeichnung  | Datentyp | Inhaltsbeschreibung | Index | Index Name | Index Typ | Foreign Key constraint | Link zur verbundenen Tabellen |
+|   | Bezeichnung  | Datentyp | Inhaltsbeschreibung | Quelldatenbank | Ursprüngliche Bezeichnung | Link zur Quelldatenbank|
 |---| ------------ | -------- | ------------------- | ----- |------------| --------- |----------------------- |------------------------------ |
 | :old_key: | ? | ? |Fremdschlüssel zum Patienten |
 | | Code | String | Medikationscode von RxNorm. |
