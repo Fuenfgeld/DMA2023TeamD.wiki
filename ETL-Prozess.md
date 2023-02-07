@@ -54,7 +54,8 @@ Im folgenden werden alle Attribute aus den Relationen:
 |encounters|REASONDESCRIPTION|
 
 ## Pseudonymisiert
-|Relation|Attribut|Pseudonym|
+|**Relation**|**Attribut**|**Pseudonym**|
+|---|---|---|
 |patients|ID|?|
 |patients|BIRTHDATE|AGE|
 |patients|DEATHDATE|AGE_DEATHDATE|
