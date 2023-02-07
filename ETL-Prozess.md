@@ -7,3 +7,12 @@ Im folgenden werden alle Attribute aus den Relationen:
 * [medication](---)
 * [encounters](---) 
 <p> die aus ausgeschlossen oder pseudonymisiert werden. </p>
+
+## Anonymisiert
+|Relation|Attribut|
+|---|---|
+|patients||
+|patients||
+|patients||
+|patients||
+|patients||
