@@ -21,7 +21,7 @@
     * [[Tabelle Medications]]
     * [[Tabelle Encounters]]
 
-# [ETL-Prozess](---) 
+# [ETL-Prozess](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ETL-Prozess) 
  * [Pseudonymisierung](---)
  * [Schlüsseltabelle](---)
 
