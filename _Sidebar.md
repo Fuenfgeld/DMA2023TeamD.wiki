@@ -28,6 +28,10 @@
 # [RehealthCo Datawarehouse](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ReHealthCo-Data-Warehouse)
  * [Stern(vllt Snowflake)-Schema](---)
  * [Faktentabellen](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ReHealthCo-Data-Warehouse#faktentabelle-relationsschemata-im-data-warehouse)
+    * [Faktentabelle patients](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-patients)
+    * [Faktentabelle conditions](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-conditions)
+    * [Faktentabelle medication](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-medication)
+    * [Faktentabelle encounters](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-encounters)
  * [Dimensionstabellen](---)
 
 # [Analysen und Ergebnisse](---)
