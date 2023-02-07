@@ -23,7 +23,7 @@
 
 # [ETL-Prozess](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ETL-Prozess) 
  * [Pseudonymisierung](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ETL-Prozess#pseudonymisierung)
- * [Schlüsseltabelle](---)
+ * [Schlüsseltabelle](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ETL-Prozess#schl%C3%BCsseltabelle)
 
 # [RehealthCo Datawarehouse](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ReHealthCo-Data-Warehouse)
  * [Stern(vllt Snowflake)-Schema](---)
