@@ -1,5 +1,5 @@
 ### patients
-|   | Bezeichnung  | Datentyp | Inhaltsbeschreibung | Quelldatenbank + Link | Ursprüngliche Bezeichnung |
+|   | Bezeichnung  | Datentyp | Inhaltsbeschreibung | Quellrelation + Link | Ursprüngliche Bezeichnung |
 |---|---|---|---|---|---|
 |🔑| ? | ? | Primärschlüssel. Unique Identifier des Patienten|[patients](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Tabelle-Patients)|Id|
 || ? | ? | Geburtstag des Patienten|[patients](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Tabelle-Patients)|BIRTHDATE|
