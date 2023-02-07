@@ -89,3 +89,10 @@ encounters {
     string Encounterclass
   }
 ```
+
+# Faktentabelle: Relationsschemata im Data Warehouse
+
+* [patients](---)
+* [conditions](---)
+* [medication](---)
+* [encounters](---) 
