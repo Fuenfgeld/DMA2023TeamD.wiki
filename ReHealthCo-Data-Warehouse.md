@@ -92,7 +92,7 @@ encounters {
 
 # Faktentabelle: Relationsschemata im Data Warehouse
 
-* [patients](---)
-* [conditions](---)
-* [medication](---)
-* [encounters](---) 
+* [Faktentabelle patients](---)
+* [Faktentabelle conditions](---)
+* [Faktentabelle medication](---)
+* [Faktentabelle encounters](---) 
