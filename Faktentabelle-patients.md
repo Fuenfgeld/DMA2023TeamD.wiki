@@ -1,6 +1,6 @@
 ### patients
-|   | Bezeichnung  | Datentyp | Inhaltsbeschreibung |  Link zur verbundenen Tabellen |Index | Index Name | Index Typ |
-|---| ------------ | -------- | ------------------- | ----- |------------| --------- |----------------------- |
+|   | Bezeichnung  | Datentyp | Inhaltsbeschreibung | Quelldatenbank | Ursprüngliche Bezeichnung | Link zur Quelldatenbank|
+|---|---|---|---|---|---|---|
 |🔑| Id |STRING| Primärschlüssel. Unique Identifier des Patienten| ||| ||
 || BIRTHDATE| DATE| Geburtstag des Patienten|||||
 ||DEATHDATE| DATE| Todestag des Patienten|||||
