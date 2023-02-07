@@ -92,7 +92,7 @@ encounters {
 
 # Faktentabelle: Relationsschemata im Data Warehouse
 
-* [Faktentabelle patients](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-patients)
-* [Faktentabelle conditions](---)
-* [Faktentabelle medication](---)
-* [Faktentabelle encounters](---) 
+* [Faktentabelle WH_patients](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-WH_patients)
+* [Faktentabelle WH_conditions](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-WH_conditions)
+* [Faktentabelle WH_medication](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-WH_medication)
+* [Faktentabelle WH_encounters](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-WH_encounters)
