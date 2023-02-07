@@ -18,7 +18,7 @@
   * [Datenbankschema](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dokumentation-der-Quelldaten#datenbankschema)
     * [Tabelle Patients](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Tabelle-Patients)
     * [[Tabelle Conditions]]
-    * [[Tabelle Medication]]
+    * [[Tabelle Medications]]
     * [[Tabelle Encounters]]
 
 # [ETL-Prozess](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ETL-Prozess) 
