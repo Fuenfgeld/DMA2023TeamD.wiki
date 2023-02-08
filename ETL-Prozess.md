@@ -21,9 +21,8 @@ Im folgenden werden alle Attribute aus den Relationen der Quelldaten:
 * [conditions](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Tabelle-Conditions)
 * [medication](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Tabelle-Medications)
 * [encounters](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Tabelle-Encounters) 
-<p> die aus ausgeschlossen oder pseudonymisiert werden aufgelistet. </p>
-
-## Anonymisiert
+<p> die aus anonymisiert oder pseudonymisiert werden aufgelistet. </p>
+* Anonymisiert
 |**Relation**|**Attribut**|
 |---|---|
 |_patients_|SSN|
