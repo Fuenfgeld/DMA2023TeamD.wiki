@@ -73,9 +73,9 @@ Die Faktentabelle ist die Zusammenführung der Dimensionstabellen in einer Tabel
 
 * [Faktentabelle ReHealthCo](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-ReHealthCo)
 
-# Dimensionstabellen: Relationsschemata im Data Warehouse
+# Dimensionstabellen: 
 
-In den Dimensionstabellen werden die Daten aus den Relationen aufgeführt, die in die Faktentabelle einfließen.
+In den Dimensionstabellen werden die Daten aus den Relationen aufgeführt, die in die Faktentabelle einfließen. Sie basieren auf einer Auswahl der Relationsschemata der Quelldaten, die benötigt werden um die [Fragestellung](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Fragestellung-und-Hypothesen) zu beantworten.
 
 * [Dimensionstabelle WH_patients](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-WH_patients)
 * [Dimensionstabelle WH_conditions](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-WH_conditions)
