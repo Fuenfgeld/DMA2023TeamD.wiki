@@ -10,14 +10,16 @@ Anhand des ETL-Prozesses werden die Quelldaten in einer Datenbank zusammengefüh
 
 <p>Die Relationen nach der Pseudonymisierung sind hier aufgelistet:</p>
 
-* [WH_patients](---)
-* [WH_conditions](---)
-* [WH_medication](---)
-* [WH_encounters](---) 
+* [WH_patients](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-WH_patients)
+* [WH_conditions](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-WH_conditions)
+* [WH_medication](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-WH_medication)
+* [WH_encounters](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-WH_encounters) 
 
 # Pseudonymisierung
-Im folgenden werden alle Attribute aus den Relationen der Quelldaten: 'patients', 'conditions', 'medication' und 'encounters'
+In den folgenden Tabellen werden alle Attribute aus den Relationen der Quelldaten: 'patients', 'conditions', 'medication' und 'encounters'
 die anonymisiert oder pseudonymisiert werden aufgelistet. 
+<p> Hier die Links zu den Tabellen: </p>
+
 * [Anonymisiert](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Anonymisiert)
 * [Pseudonymisiert](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Pseudonymisiert) 
 
@@ -39,5 +41,5 @@ In der Dimensionstabelle [WH_medication](https://github.com/Fuenfgeld/DMA2023Tea
 und 'ReasonDescription' von 'ReasonCode' transitiv abhängig. <br>
 
 # Transformation
-Geburtsdatum zu Alter
+Geburtsdatum zu Alter <br>
 Todestag zu Alter zum Zeitpunkt des Todes
