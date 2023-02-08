@@ -59,9 +59,9 @@ erDiagram
   patients |o--o{ encounters : has
  
   patients {
-    ? ?
-    ? ?
-    ? ?
+    offen offen
+    offen offen
+    offen offen
     string GENDER
     integer HEALTHCARE_EXPANSES
     integer HEALTHCARE_COVERAGE
@@ -70,13 +70,13 @@ erDiagram
   conditions {
     date START
     date STOP
-    ? ?
+    offen offen
     string CODE
     string DESCRIPTION
   }
   
   medication {
-    ? ?
+    offen offen
     string CODE
     string DESCRIPTION
     numeric TOTALCOST
@@ -85,7 +85,7 @@ erDiagram
   }
 
 encounters {
-    ? ?
+    offen offen
     string Encounterclass
   }
 ```
