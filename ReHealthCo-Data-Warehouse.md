@@ -1,48 +1,23 @@
 [#54](https://github.com/Fuenfgeld/DMA2023TeamD/issues/54) 
 
-# Schneeflocken-Schema
+# Stern-Schema
 
 ```mermaid
 ---
-title: Schneeflocken-Schema ReHealthCo
+title: Stern-Schema ReHealthCo
 ---
 flowchart TD;
+
+subgraph Faktentabelle
   A[(ReHealthCo.db)]
+end
   
-subgraph Relationen in ReHealthCo
+subgraph Dimensionstabellen
   B(patients);
   C(conditions)
   D(medication)
   E(encounters)
 end 
-
-subgraph Quelldaten
-  F([Asthma])
-  G([Covid19])
-  H([MSD])
-  I([Asthma])
-  J([Covid19])
-  K([MSD])
-  L([Asthma])
-  M([Covid19])
-  N([MSD])
-  O([Asthma])
-  P([Covid19])
-  Q([MSD])
-end
-
-  F-.->B
-  G-.->B
-  H-.->B
-  I-.->C
-  J-.->C
-  K-.->C
-  L-.->D
-  M-.->D
-  N-.->D
-  O-.->E
-  P-.->E
-  Q-.->E
   
   B-->A
   C-->A
