@@ -10,10 +10,10 @@ Anhand des ETL-Prozesses werden die Quelldaten in einer Datenbank zusammengefüh
 
 <p>Die Relationen nach der Pseudonymisierung sind hier aufgelistet:</p>
 
-* [patients](---)
-* [conditions](---)
-* [medication](---)
-* [encounters](---) 
+* [WH_patients](---)
+* [WH_conditions](---)
+* [WH_medication](---)
+* [WH_encounters](---) 
 
 # Pseudonymisierung
 Im folgenden werden alle Attribute aus den Relationen der Quelldaten:
