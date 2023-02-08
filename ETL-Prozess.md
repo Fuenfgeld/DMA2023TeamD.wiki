@@ -16,13 +16,10 @@ Anhand des ETL-Prozesses werden die Quelldaten in einer Datenbank zusammengefüh
 * [WH_encounters](---) 
 
 # Pseudonymisierung
-Im folgenden werden alle Attribute aus den Relationen der Quelldaten:
-* [patients](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Tabelle-Patients)
-* [conditions](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Tabelle-Conditions)
-* [medication](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Tabelle-Medications)
-* [encounters](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Tabelle-Encounters) 
-<p> die aus anonymisiert oder pseudonymisiert werden aufgelistet. </p>
-* Anonymisiert
+Im folgenden werden alle Attribute aus den Relationen der Quelldaten:[patients]n[conditions] [medication] [encounters]
+die aus anonymisiert oder pseudonymisiert werden aufgelistet. 
+* [Anonymisiert] 
+* [Pseudonymisiert] <br>
 |**Relation**|**Attribut**|
 |---|---|
 |_patients_|SSN|
