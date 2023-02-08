@@ -87,3 +87,13 @@ Aus den vier Relationen wird der jeweilige Schlüssel aufgeführt. Der Fremdschl
 |conditions|?|
 |medication|?|
 |encounters|?|
+
+# Transitive Abhängigkeiten
+
+In der Dimensionstabelle [WH_conditions](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-WH_conditions) ist 'Description' von 'Code' transitiv abhängig. <br>
+In der Dimensionstabelle [WH_medication](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-WH_medication) ist 'Description' von 'Code' 
+und 'ReasonDescription' von 'ReasonCode' transitiv abhängig. <br>
+
+# Transformation
+Geburtsdatum zu Alter
+Todestag zu Alter zum Zeitpunkt des Todes
