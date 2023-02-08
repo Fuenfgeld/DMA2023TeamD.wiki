@@ -13,10 +13,10 @@ subgraph Faktentabelle
 end
   
 subgraph Dimensionstabellen
-  B(patients);
-  C(conditions)
-  D(medication)
-  E(encounters)
+  B(WH_patients);
+  C(WH_conditions)
+  D(WH_medication)
+  E(WH_encounters)
 end 
   
   B-->A
