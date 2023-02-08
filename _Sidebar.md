@@ -27,12 +27,12 @@
 
 # [RehealthCo Datawarehouse](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ReHealthCo-Data-Warehouse)
  * [Stern(vllt Snowflake)-Schema](---)
- * [Faktentabellen](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ReHealthCo-Data-Warehouse#faktentabelle-relationsschemata-im-data-warehouse)
-    * [Faktentabelle WH_patients](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-WH_patients)
-    * [Faktentabelle WH_conditions](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-WH_conditions)
-    * [Faktentabelle WH_medication](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-WH_medication)
-    * [Faktentabelle WH_encounters](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-WH_encounters)
+ * [Faktentabelle](---)
  * [Dimensionstabellen](---)
+    * [Dimensionstabelle WH_patients](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-WH_patients)
+    * [Dimensionstabelle WH_conditions](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-WH_conditions)
+    * [Dimensionstabelle WH_medication](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-WH_medication)
+    * [Dimensionstabelle WH_encounters](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-WH_encounters)
 
 # [Analysen und Ergebnisse](---)
  * [](--) 
