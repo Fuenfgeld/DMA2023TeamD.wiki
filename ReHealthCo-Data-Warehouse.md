@@ -67,7 +67,15 @@ encounters {
   }
 ```
 
-# Faktentabelle: Relationsschemata im Data Warehouse
+# Faktentabelle: 
+
+Die Faktentabelle ist die Zusammenführung der Dimensionstabellen in einer Tabelle. Dabei wird die Normalisierung vernachlässigt, um die Lesbarkeit der Daten zu optimieren. Dies vereinfacht die Auswertung der Daten.
+
+* [Faktentabelle ReHealthCo](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-ReHealthCo)
+
+# Dimensionstabellen: Relationsschemata im Data Warehouse
+
+In den Dimensionstabellen werden die Daten aus den Relationen aufgeführt, die in die Faktentabelle einfließen.
 
 * [Dimensionstabelle WH_patients](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-WH_patients)
 * [Dimensionstabelle WH_conditions](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-WH_conditions)
