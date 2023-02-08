@@ -9,7 +9,7 @@ title: Stern-Schema ReHealthCo
 flowchart TD;
 
 subgraph Faktentabelle
-  A[(ReHealthCo.db)]
+  A[(ReHealthCo)]
 end
   
 subgraph Dimensionstabellen
@@ -69,7 +69,7 @@ encounters {
 
 # Faktentabelle: Relationsschemata im Data Warehouse
 
-* [Faktentabelle WH_patients](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-WH_patients)
-* [Faktentabelle WH_conditions](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-WH_conditions)
-* [Faktentabelle WH_medication](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-WH_medication)
-* [Faktentabelle WH_encounters](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-WH_encounters)
+* [Dimensionstabelle WH_patients](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-WH_patients)
+* [Dimensionstabelle WH_conditions](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-WH_conditions)
+* [Dimensionstabelle WH_medication](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-WH_medication)
+* [Dimensionstabelle WH_encounters](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-WH_encounters)
