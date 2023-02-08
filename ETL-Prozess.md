@@ -81,3 +81,9 @@ Im folgenden werden alle Attribute aus den Relationen der Quelldaten:
 # Schlüsseltabelle
 Aus den vier Relationen wird der jeweilige Schlüssel aufgeführt. Der Fremdschlüssel auf die Relation patients in den Relationen conditions, medication und encounters entspricht jeweils dem Schlüssel.
 
+|Relation|Schlüsselattribut| 
+|---|---|
+|patients|?|
+|conditions|?|
+|medication|?|
+|encounters|?|
