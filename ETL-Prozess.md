@@ -81,4 +81,5 @@ und 'ReasonDescription' von 'ReasonCode' transitiv abhängig. <br>
 
 # Transformation
 Geburtsdatum zu Alter <br>
-Todestag zu Alter zum Zeitpunkt des Todes
+Todestag zu Alter zum Zeitpunkt des Todes <br>
+Start Stop zusammengefasst
