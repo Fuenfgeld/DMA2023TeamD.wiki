@@ -77,17 +77,23 @@ Das Projekt ReHealthCo fokussiert sich auf mögliche Zusammenhänge zwischen ent
 
 #### **3.1.1 Beschreibung der zu erhebenden Forschungsdaten**
 
+#### **3.1.1 Beschreibung der zu erhebenden Forschungsdaten**
+
 Den Ursprung der Daten, anhand welcher die Fragestellung analysiert werden soll, bilden synthetische Patientendaten. Diese werden vom Synthea<sup>TM</sup> bezogen. In Synthea<sup>TM</sup> werden synthetische Patientendaten generiert. welche die vollständige Anamnese der Patienten darstellen soll. Eine genaue Beschreibung der Stammdaten kann im Wiki von [Synthea<sup>TM</sup>](https://github.com/synthetichealth/synthea/wiki) eingesehen werden.
 
-Die Datenanalyse im ReHealthCo-Projekt beruht auf einem Archiv aus Patientendaten aus verschiedenen Krankenhäusern. Um die Hypothese des Projekts zu belegen werden geeignete Daten aus dem Archiv extrahiert.
+Die Datenanalyse im ReHealthCo-Projekt beruht auf einem Archiv aus Patientendaten aus verschiedenen Krankenhäusern. Um die [Hypothese](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Fragestellung-und-Hypothesen) des Projekts zu belegen werden geeignete Daten aus diesem Archiv extrahiert.
+<p> Die Quelldaten, anhand welcher das ReHealthCo-Projekt bearbeitet wird, sind hier zu finden: </p>
+
+* [Dokumentation der Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dokumentation-der-Quelldaten)
+
+<p> Die Dokumentation der Datenbestände im Data Warehouse, aufgrundwelcher die Sekundäranalyse stattfindet, ist hier: </p>
+ 
+* [Dimensionstabellen](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ReHealthCo-Data-Warehouse#dimensionstabellen)
+
 
 (Da es sich um synthetische Patientendaten handelt, ist es nicht notwendig, dass Einverständniserklärungen der Patienten eingeholt werden.) Bei realen Patienten muss sonst darauf geachtet werden, dass ???DIE DATEN ANONYMISIERT VORLIEGEN UND SICH AN DIE DSGVO GEHALTEN WIRD??? - WIRD NOCH BEARBEITET.
 
 * Die Forschungsdaten werden erfasst über ???GOOGLE COLAB???
-
-* Eine Sekundäranalyse erfolgt auf existierenden Datenbeständen die in [Stammdaten im ReHealthCo Data Warehouse](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Stammdaten-im-ReHealthCo-Data-Warehouse) dargestellt werden. 
-
-Verweis auf [Dokumentation der Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dokumentation-der-Quelldaten) und auf  
 
 Datenspeicherung (Drive) und Datenverfügbarkeit
 
