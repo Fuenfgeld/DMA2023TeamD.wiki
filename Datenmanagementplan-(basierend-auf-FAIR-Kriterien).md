@@ -77,16 +77,19 @@ Das Projekt ReHealthCo fokussiert sich auf mögliche Zusammenhänge zwischen ent
 
 #### **3.1.1 Beschreibung der zu erhebenden Forschungsdaten**
 
-#### **3.1.1 Beschreibung der zu erhebenden Forschungsdaten**
-
 Den Ursprung der Daten, anhand welcher die Fragestellung analysiert werden soll, bilden synthetische Patientendaten. Diese werden vom Synthea<sup>TM</sup> bezogen. In Synthea<sup>TM</sup> werden synthetische Patientendaten generiert. welche die vollständige Anamnese der Patienten darstellen soll. Eine genaue Beschreibung der Stammdaten kann im Wiki von [Synthea<sup>TM</sup>](https://github.com/synthetichealth/synthea/wiki) eingesehen werden.
 
-Die Datenanalyse im ReHealthCo-Projekt beruht auf einem Archiv aus Patientendaten aus verschiedenen Krankenhäusern. Um die [Hypothese](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Fragestellung-und-Hypothesen) des Projekts zu belegen werden geeignete Daten aus diesem Archiv extrahiert.
-<p> Die Quelldaten, anhand welcher das ReHealthCo-Projekt bearbeitet wird, sind hier zu finden: </p>
+Die Datenanalyse im ReHealthCo-Projekt beruht auf einem Archiv aus Patientendaten aus verschiedenen Krankenhäusern. Um die [Hypothese](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Fragestellung-und-Hypothesen) des Projekts zu belegen werden geeignete Daten aus diesem Archiv extrahiert. Um die Zahl der Patienten einzuschränken wird dabei nur auf Patienten eingegangen die mit den Krankheiten Asthma, Covid19 oder dem metabolischen Syndrom (Metabolic_Syndrom_Disease) assoziiert werden. Die Quelldaten bestehen aus den Relationen 'patients', 'conditions', 'medication' und 'encounters'. Für die Analyse der Daten findet eine Auswahl der Attribute in den Relationen, welche im Data Warehouse dargestellt werden. <br>
+
+Die Quelldaten, anhand welcher das ReHealthCo-Projekt bearbeitet wird, sind hier zu finden: <br>
 
 * [Dokumentation der Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dokumentation-der-Quelldaten)
 
-<p> Die Dokumentation der Datenbestände im Data Warehouse, aufgrundwelcher die Sekundäranalyse stattfindet, ist hier: </p>
+Das Data Warehouse ist hier zu finden: <br>
+
+* [ReHealthCo Data Warehouse](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ReHealthCo-Data-Warehouse)
+
+Die Dokumentation der Datenbestände im Data Warehouse, aufgrund welcher die Sekundäranalyse stattfindet, ist hier zu finden: <br>
  
 * [Dimensionstabellen](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ReHealthCo-Data-Warehouse#dimensionstabellen)
 
