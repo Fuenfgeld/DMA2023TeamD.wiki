@@ -46,45 +46,6 @@ Zunächst wird eine leere **ReHealthCo-Projektdatenbank** angelegt, im Weiteren 
 ```
 [Link to Code](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/dev_branch_EDA_Prediction/ReHealthCo.ipynb#scrollTo=Etsz1N7Qp7zz&line=1&uniqifier=1)
 
-
-
- 
-```mermaid
----
-title: Zusammenführung der Daten im ETL-Prozess
----
-classDiagram 
-  ReHealthCo <|-- Asthma
-  ReHealthCo <|-- Covid19
-  ReHealthCo <|-- Metabolic_Syndrom_Disease
-
-  note for ReHealthCo "Sammlung ausgewählter .csv files\naus Asthma, Covid19 und\nMetabolic_Syndrom_Disease"
-
-  ReHealthCo : Relationen
-  ReHealthCo : WH_patients()
-  ReHealthCo : WH_conditions()
-  ReHealthCo : WH_medication()
-  ReHealthCo : WH_encounters()
-  
-  Asthma : Relationen
-  Asthma : patients.csv()
-  Asthma : conditions.csv()
-  Asthma : medication.csv()
-  Asthma : encounters.csv()
-
-  Covid19 : Relationen 
-  Covid19 : patients.csv 
-  Covid19 : conditions.csv  
-  Covid19 : medication.csv 
-  Covid19 : encounters.csv 
-
-  Metabolic_Syndrom_Disease : Relationen 
-  Metabolic_Syndrom_Disease : patients.csv 
-  Metabolic_Syndrom_Disease : conditions.csv 
-  Metabolic_Syndrom_Disease : medication.csv 
-  Metabolic_Syndrom_Disease : encounters.csv
-```
-
 Auf Ebene der Tabellen wird dies durch Kopieren der Datensets pro gewähltem Modul und Einfügen in das **ReHaelthCo Data Warehouse** erreicht:
 
 ```# Get connections to the databases 
