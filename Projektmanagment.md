@@ -1,7 +1,5 @@
 ## Projektplanung
-* ### Projektplan ReHealthCo
-
-title Projektplan ReHealthCo
+### Projektplan ReHealthCo
 
 ```mermaid
 gantt
