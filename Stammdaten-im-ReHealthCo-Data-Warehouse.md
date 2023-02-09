@@ -1,5 +1,0 @@
-  * [patients](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/patients)
-  * [observations](---)
-  * [medication](---)
-  * [procedures](---)
-  * [conditions](---)
