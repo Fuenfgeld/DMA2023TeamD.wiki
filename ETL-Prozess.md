@@ -15,6 +15,45 @@ Anhand des ETL-Prozesses werden die Quelldaten in einer Datenbank zusammengefüh
 * [WH_medication](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-WH_medication)
 * [WH_encounters](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-WH_encounters) 
 
+## Darstellung der Zusammenführung von Daten im ETL-Prozess
+
+```mermaid
+---
+title: Zusammenführung der Daten im ETL-Prozess
+---
+classDiagram 
+  ReHealthCo <|-- Asthma
+  ReHealthCo <|-- Covid19
+  ReHealthCo <|-- Metabolic_Syndrom_Disease
+
+  note for ReHealthCo "Sammlung ausgewählter .csv files\naus Asthma, Covid19 und\nMetabolic_Syndrom_Disease"
+
+  ReHealthCo : Relationen
+  ReHealthCo : WH_patients()
+  ReHealthCo : WH_conditions()
+  ReHealthCo : WH_medication()
+  ReHealthCo : WH_encounters()
+  
+  Asthma : Relationen
+  Asthma : patients.csv()
+  Asthma : conditions.csv()
+  Asthma : medication.csv()
+  Asthma : encounters.csv()
+
+  Covid19 : Relationen 
+  Covid19 : patients.csv() 
+  Covid19 : conditions.csv()  
+  Covid19 : medication.csv() 
+  Covid19 : encounters.csv() 
+
+  Metabolic_Syndrom_Disease : Relationen 
+  Metabolic_Syndrom_Disease : patients.csv()
+  Metabolic_Syndrom_Disease : conditions.csv() 
+  Metabolic_Syndrom_Disease : medication.csv()
+  Metabolic_Syndrom_Disease : encounters.csv()
+```
+
+
 # Pseudonymisierung
 In den folgenden Tabellen werden alle Attribute aus den Relationen der Quelldaten: 'patients', 'conditions', 'medication' und 'encounters'
 die anonymisiert oder pseudonymisiert werden aufgelistet. 
