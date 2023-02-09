@@ -51,9 +51,9 @@ Zunächst wird eine leere **ReHealthCo-Projektdatenbank** angelegt, im Weiteren 
  
 ```mermaid
 ---
-title: ReHealthCo
+title: Zusammenführung der Daten im ETL-Prozess
 ---
-classDiagram
+classDiagram 
   ReHealthCo <|-- Asthma
   ReHealthCo <|-- Covid19
   ReHealthCo <|-- Metabolic_Syndrom_Disease
@@ -61,42 +61,28 @@ classDiagram
   note for ReHealthCo "Sammlung ausgewählter .csv files\naus Asthma, Covid19 und\nMetabolic_Syndrom_Disease"
 
   ReHealthCo : Relationen
-  ReHealthCo : astpat_df()
-  ReHealthCo : astcon_df()
-  ReHealthCo : astobs_df()
-  ReHealthCo : astmed_df()
-  ReHealthCo : astpro_df()
-  ReHealthCo : covpat_df()
-  ReHealthCo : covcon_df()
-  ReHealthCo : covobs_df()
-  ReHealthCo : covmed_df()
-  ReHealthCo : covpro_df()
-  ReHealthCo : metpat_df()
-  ReHealthCo : metcon_df()
-  ReHealthCo : metobs_df()
-  ReHealthCo : metmed_df()
-  ReHealthCo : metpro_df()
-
+  ReHealthCo : WH_patients()
+  ReHealthCo : WH_conditions()
+  ReHealthCo : WH_medication()
+  ReHealthCo : WH_encounters()
+  
   Asthma : Relationen
-  Asthma : patients.csv as astpat_df()
-  Asthma : conditions.csv as astcon_df()
-  Asthma : observations.csv as astobs_df()
-  Asthma : medication.csv as astmed_df()
-  Asthma : procedures.csv as astpro_df()
+  Asthma : patients.csv()
+  Asthma : conditions.csv()
+  Asthma : medication.csv()
+  Asthma : encounters.csv()
 
   Covid19 : Relationen 
-  Covid19 : patients.csv covpat_df()
-  Covid19 : conditions.csv as covcon_df()
-  Covid19 : observations.csv as covobs_df()
-  Covid19 : medication.csv as covmed_df()
-  Covid19 : procedures.csv as covpro_df()
+  Covid19 : patients.csv 
+  Covid19 : conditions.csv  
+  Covid19 : medication.csv 
+  Covid19 : encounters.csv 
 
   Metabolic_Syndrom_Disease : Relationen 
-  Metabolic_Syndrom_Disease : patients.csv as metpat_df()
-  Metabolic_Syndrom_Disease : conditions.csv as metcon_df()
-  Metabolic_Syndrom_Disease : observations.csv as metobs_df()
-  Metabolic_Syndrom_Disease : medication.csv as metmed_df()
-  Metabolic_Syndrom_Disease : procedures.csv as metpro_df()
+  Metabolic_Syndrom_Disease : patients.csv 
+  Metabolic_Syndrom_Disease : conditions.csv 
+  Metabolic_Syndrom_Disease : medication.csv 
+  Metabolic_Syndrom_Disease : encounters.csv
 ```
 
 Auf Ebene der Tabellen wird dies durch Kopieren der Datensets pro gewähltem Modul und Einfügen in das **ReHaelthCo Data Warehouse** erreicht:
