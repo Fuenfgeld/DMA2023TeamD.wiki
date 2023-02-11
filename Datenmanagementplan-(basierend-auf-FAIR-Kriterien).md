@@ -76,18 +76,33 @@ Das Projekt ReHealthCo fokussiert sich auf mögliche Zusammenhänge zwischen ent
 ### **3.1 Datenerhebung (Daten generieren und bearbeiten)**
 
 #### **3.1.1 Beschreibung der zu erhebenden Forschungsdaten**
+#### **3.1.2 Verarbeitungsschritte der Quelldaten und Datenanalyse**
 
 Den Ursprung der Daten, anhand welcher die Fragestellung analysiert werden soll, bilden synthetische Patientendaten. Diese werden vom Synthea<sup>TM</sup> bezogen. In Synthea<sup>TM</sup> werden synthetische Patientendaten generiert. welche die vollständige Anamnese der Patienten darstellen soll. Eine genaue Beschreibung der Stammdaten kann im Wiki von [Synthea<sup>TM</sup>](https://github.com/synthetichealth/synthea/wiki) eingesehen werden.
 
-Die Datenanalyse im ReHealthCo-Projekt beruht auf einem Archiv aus Patientendaten aus verschiedenen Krankenhäusern. Um die [Hypothese](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Fragestellung-und-Hypothesen) des Projekts zu belegen werden geeignete Daten aus diesem Archiv extrahiert. Um die Zahl der Patienten einzuschränken wird dabei nur auf Patienten eingegangen die mit den Krankheiten Asthma, Covid19 oder dem metabolischen Syndrom (Metabolic_Syndrom_Disease) assoziiert werden. Die Quelldaten bestehen aus den Relationen 'patients', 'conditions', 'medication' und 'encounters'. Für die Analyse der Daten findet eine Auswahl der Attribute in den Relationen, welche im Data Warehouse dargestellt werden. <br>
+Die Datenanalyse im ReHealthCo-Projekt beruht auf einem Archiv aus Patientendaten aus verschiedenen Krankenhäusern. Um die [Hypothese](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Fragestellung-und-Hypothesen) des Projekts zu belegen werden geeignete Daten aus diesem Archiv extrahiert. Um die Zahl der Patienten einzuschränken wird dabei nur auf Patienten eingegangen die mit den Krankheiten Asthma, Covid19 oder dem metabolischen Syndrom (Metabolic_Syndrom_Disease) assoziiert werden. Die Quelldaten bestehen aus den Relationen 'patients', 'conditions', 'medication' und 'encounters'. 
 
-Die Quelldaten, anhand welcher das ReHealthCo-Projekt bearbeitet wird, sind hier zu finden: <br>
+Die Quelldatendokumentation, anhand welcher das ReHealthCo-Projekt bearbeitet wird, sind hier zu finden: <br>
 
 * [Dokumentation der Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dokumentation-der-Quelldaten)
+* [Datenbankschema](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dokumentation-der-Quelldaten#datenbankschema)
+* Link zu Code der Quelldaten einließt
 
-Das Data Warehouse ist hier zu finden: <br>
+Die Quelldaten werden Anhand des ETL-Prozesses verarbeitet. Dabei werden zuerst die Daten der drei Krankheitsbilder zusammengeführt. Daraufhin wird eine Selektion der Attribute in den vier Relationen durchgeführt, damit die Relationen spezifisch auf die Hypothese zugeschnitten werden. Außerdem findet im selben Schritt die Anonymisierung statt, um Personenbezogene Daten die nicht für die Fragestellung benötigt werden zu entfernen. Zuletzt wird im ETL-Prozess die Pseudonymisierung und die Transformation der Daten durchgeführt.
+
+Die Dokumentation des ETL-Prozesses ist hier zu finden:
+
+* [ETL-Prozess]
+  * Transkription, Bereinigung, Pseudonymisierung/ Anonymisierung
+* [Link Code ETL]
+
+Die finale Auswahl der Daten aus dem ETL-Prozess wird im Data Warehouse dargestellt. <br>
+
+Die Struktur des Data Warehouses ist hier zu finden: <br>
 
 * [ReHealthCo Data Warehouse](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ReHealthCo-Data-Warehouse)
+  * Sterndiagram
+  * ER-Schema 
 
 Die Dokumentation der Datenbestände im Data Warehouse, aufgrund welcher die Sekundäranalyse stattfindet, ist hier zu finden: <br>
  
@@ -100,24 +115,9 @@ Die Dokumentation der Datenbestände im Data Warehouse, aufgrund welcher die Sek
 
 Datenspeicherung (Drive) und Datenverfügbarkeit
 
-#### **3.1.2 Verarbeitungsschritte der Quelldaten und Datenanalyse**
 
-* Im Projekt wird sich auf die Daten in den Quelldatenbanken: 'Asthma', 'Covid19' und 'Metabolic_Syndrom_Disease' bezogen. In den Datenbanken wird sich wiederum auf die Relationen 'patients', 'conditions', 'observations', 'medication' und 'procedures' bezogen. 
 
-* Quelldatenbanken:
->> [COVID19](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Daten-im-Modul-COVID-19) <br>
->> [Asthma](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Daten-im-Modul-Asthma) <br>
->> [Metabolic_Syndrom_Disease](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Daten-im-Modul-metabolic_syndrome_disease) 
-
-* Verknüpfung zu [Datenbankschema](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dokumentation-der-Quelldaten#datenbankschema)
-
-Datenverarbeitung: 
-* Stammdaten .csv (SQL Panada?)
-* ETL-Prozess
-* Datawarehouse
-* Transkription, Bereinigung, Anonymisierung
-
-* Die statistische Analyse erfolgt mit …
+???Die statistische Analyse erfolgt mit Pandas colab python 
 
 
 #### **3.1.3 ???MAßNAHMEN DER QUALITÄTSSICHERUNG???**
@@ -127,7 +127,7 @@ Datenverarbeitung:
 ### **3.2 Datenspeicherung und Datenzugriff**
 
 #### Zugriff
-Die Stammdaten sind nicht öffentlich zugänglich, da es sich hierbei auch um vertrauliche Patientendaten handelt. Zugriff haben lediglich der Projektleiter und die [Verantwortlichen](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Datenmanagementplan-%28basierend-auf-FAIR-Kriterien%29#2-verantwortlichkeiten-kontaktdaten) für das Projekt.
+Die Quelldaten sind nicht öffentlich zugänglich, da es sich hierbei auch um vertrauliche Patientendaten handelt. Zugriff haben lediglich der Projektleiter und die [Verantwortlichen](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Datenmanagementplan-%28basierend-auf-FAIR-Kriterien%29#2-verantwortlichkeiten-kontaktdaten) für das Projekt.
 Der Zugriff auf den Master-Code ???und das Data Warehouse??? sind öffentlich zugänglich.
 
 #### Speicherung
@@ -174,9 +174,8 @@ Ablage des Master-Codes in GitHub:
     * Auflistung aller generierten relevanten (Roh-) Datensätze 
       * patients
       * conditions
-      * observations
       * medications
-      * procedures
+      * encounters
     * Auflistung aller relevanten Methoden, Programme, log-files
       * [Google Colaboratory](https://colab.research.google.com/)
       * [Python](https://www.python.org/downloads/)
