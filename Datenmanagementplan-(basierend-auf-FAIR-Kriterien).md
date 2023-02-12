@@ -178,10 +178,10 @@ Ablage des Master-Codes in GitHub:
 
 Folgende Dateien werden erstellt unter Beschreibung der benutzten Datenelemente und Formate und Metadaten:
 * Auflistung aller generierten relevanten (Roh-) Datensätze 
-  * patients
-  * conditions
-  * medications
-  * encounters
+  * [Tabelle Patients](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Tabelle-Patients)
+  * [[Tabelle Conditions]]
+  * [[Tabelle Medications]]
+  * [[Tabelle Encounters]]
 * Auflistung aller relevanten Methoden, Programme, log-files
   * [Google Colaboratory](https://colab.research.google.com/)
   * [Python](https://www.python.org/downloads/)
