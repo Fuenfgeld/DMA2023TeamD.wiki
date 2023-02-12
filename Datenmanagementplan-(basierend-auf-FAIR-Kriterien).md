@@ -141,8 +141,12 @@ Der Zugriff auf den Master-Code (.ipynb) ???und das Data Warehouse??? sind öffe
 
 #### Speicherung
 Die Quelldaten (.csv files), sowie erste Veränderungen dieser werden in einem privaten Google-Drive gespeichert. 
-???Speicherung des Data Warehouses Google-Drive:???
+Die Speicherung der .csv-Daten nach dem Abschluss des ETL-Prozess, Die Daten im Data Warehouse sind pseudonymisiert, sind im GitHub Repository gespeichert:
+
+* [csv_data](https://github.com/Fuenfgeld/DMA2023TeamD/tree/main/csv_data)
+
 Ablage des Master-Codes in GitHub: 
+
 * [Code](https://github.com/Fuenfgeld/DMA2023TeamD) 
 
 #### **3.2.1 Datenorganisation inklusive Versionierung**
