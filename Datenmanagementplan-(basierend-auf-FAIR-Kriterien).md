@@ -89,6 +89,7 @@ Die Quelldatendokumentation, anhand welcher das ReHealthCo-Projekt bearbeitet wi
 * Link zu Code der Quelldaten einließt
 
 Die Quelldaten werden Anhand des ETL-Prozesses verarbeitet. Dabei werden zuerst die Daten der drei Krankheitsbilder zusammengeführt. Daraufhin wird eine Selektion der Attribute in den vier Relationen durchgeführt, damit die Relationen spezifisch auf die Hypothese zugeschnitten werden. Außerdem findet im selben Schritt die Anonymisierung statt, um Personenbezogene Daten die nicht für die Fragestellung benötigt werden zu entfernen. Zuletzt wird im ETL-Prozess die Pseudonymisierung und die Transformation der Daten durchgeführt.
+DSGVO
 
 Die Dokumentation des ETL-Prozesses ist hier zu finden:
 
