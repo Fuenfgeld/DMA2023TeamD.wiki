@@ -162,7 +162,7 @@ Ablage des Master-Codes in GitHub:
 
 #### **3.2.2 Datenerhaltung (inkl. Speicherung und Backup)**
 
-* Speicherung der Rohdaten vorerst im .csv Format auf Google drive
+* Speicherung der Rohdaten vorerst im .csv Format auf Google-Drive
 
 * aus Rohdaten Generierung von Stammdaten durch Auswahl von geeigneten Attributen
 
@@ -216,6 +216,6 @@ Die zu erwartende Gesamtgröße beträgt maximal xx GB.
 
 * Zusätzlich werden alle Daten intern abgelegt unter …
 
-* Quelldaten: noch nicht anonymisiert
+Die noch noch nicht anonymisierten Quelldaten werden dauerhaft im Google-Drive gespeichert. Aufdiesen haben nur die [Verantwortlichen](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Datenmanagementplan-%28basierend-auf-FAIR-Kriterien%29/_edit#2-verantwortlichkeiten-kontaktdaten) zugriff. 
 
 * Öffentliche Daten: Patienten sind anonym - Pseudonym verwendet
