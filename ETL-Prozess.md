@@ -69,9 +69,9 @@ Aus den vier Relationen wird der jeweilige Schlüssel aufgeführt. Der Fremdschl
 |Relation|Schlüsselattribut| 
 |---|---|
 |patients|?|
-|conditions|?|
-|medication|?|
-|encounters|?|
+|conditions|PATIENT|
+|medication|PATIENT|
+|encounters|PATIENT|
 
 # Transitive Abhängigkeiten
 
