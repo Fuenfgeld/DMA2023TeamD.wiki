@@ -82,7 +82,7 @@ Den Ursprung der Daten, anhand welcher die Fragestellung analysiert werden soll,
 
 Im Anschluss wird mit den Daten wie mit realen Patientendaten umgegangen. Aufgrund dessen ist eine Datenschutzfolgeabschätzung (DSFO) nötig. Die DSFO ist hier zu finden: <br>
 
-* Link zu DSFO 
+* [Datenschutzfolgenabschätzung DSFA](---)  
 
 Die Datenanalyse im ReHealthCo-Projekt beruht auf einem Archiv aus Patientendaten aus verschiedenen Krankenhäusern. Um die [Hypothese](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Fragestellung-und-Hypothesen) des Projekts zu belegen werden geeignete Daten aus diesem Archiv extrahiert. Um die Zahl der Patienten einzuschränken wird dabei nur auf Patienten eingegangen die mit den Krankheiten Asthma, Covid19 oder dem metabolischen Syndrom (Metabolic_Syndrom_Disease) assoziiert werden. Die Quelldaten bestehen aus den Relationen 'patients', 'conditions', 'medication' und 'encounters'. 
 
@@ -96,7 +96,11 @@ Die Quelldaten werden Anhand des ETL-Prozesses verarbeitet. Dabei werden zuerst 
 
 Die Dokumentation des ETL-Prozesses ist hier zu finden:
 
-* [ETL-Prozess]
+* [ETL-Prozess](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ETL-Prozess) 
+  * [Pseudonymisierung](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ETL-Prozess#pseudonymisierung)
+  * [Schlüsseltabelle](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ETL-Prozess#schl%C3%BCsseltabelle)
+  * [Transitive Abhängigkeiten](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ETL-Prozess#transitive-abh%C3%A4ngigkeiten)
+  * [Transformationen](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ETL-Prozess#transformation) 
   * Transkription, Bereinigung, Pseudonymisierung/ Anonymisierung
 * [Link Code ETL]
 
@@ -112,17 +116,18 @@ Die Dokumentation der Datenbestände im Data Warehouse, aufgrund welcher die Sek
  
 * [Dimensionstabellen](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ReHealthCo-Data-Warehouse#dimensionstabellen)
 
-
-(Da es sich um synthetische Patientendaten handelt, ist es nicht notwendig, dass Einverständniserklärungen der Patienten eingeholt werden.) Bei realen Patienten muss sonst darauf geachtet werden, dass ???DIE DATEN ANONYMISIERT VORLIEGEN UND SICH AN DIE DSGVO GEHALTEN WIRD??? - WIRD NOCH BEARBEITET.
+___
 
 * Die Forschungsdaten werden erfasst über ???GOOGLE COLAB???
 
 Datenspeicherung (Drive) und Datenverfügbarkeit
 
 Die DSFO Art.35 Risiko für Rechte und Freiheiten der Patienten Gesundheitsdaten abhanden kommen Datenschutzrechtliche Betrachtung Datenschutzbeauftragte
+(Da es sich um synthetische Patientendaten handelt, ist es nicht notwendig, dass Einverständniserklärungen der Patienten eingeholt werden.) Bei realen Patienten muss sonst darauf geachtet werden, dass ???DIE DATEN ANONYMISIERT VORLIEGEN UND SICH AN DIE DSGVO GEHALTEN WIRD??? - WIRD NOCH BEARBEITET. 
 
 ???Die statistische Analyse erfolgt mit Pandas colab python 
 
+___
 
 #### **3.1.3 ???MAßNAHMEN DER QUALITÄTSSICHERUNG???**
 
@@ -168,25 +173,22 @@ Ablage des Master-Codes in GitHub:
 
 ### **3.3 Datendokumentation und Metadaten erstellen**
 
-* Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für die (Roh-) Datensätze, die Transformationen sowie der Ergebnisse wird angefertigt und gespeichert in … in Zusammenarbeit mit …
-
+* Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für die (Roh-) Datensätze, die Transformationen sowie der Ergebnisse wird angefertigt und gespeichert in dem GitHub Repository diesen Projekts.
 * Eine zusätzliche Dokumentation der Forschungsdaten erfolgt über Schlagwörter nach fachspezifischen Thesauri xy
 
-  * Folgende Dateien werden erstellt unter Beschreibung der benutzten Datenelemente und Formate und Metadaten:
-    * Auflistung aller generierten relevanten (Roh-) Datensätze 
-      * patients
-      * conditions
-      * medications
-      * encounters
-    * Auflistung aller relevanten Methoden, Programme, log-files
-      * [Google Colaboratory](https://colab.research.google.com/)
-      * [Python](https://www.python.org/downloads/)
-      * [GitHub](https://github.com/)
-      * [SQLite online](https://sqliteonline.com/)
-      * [Mermaid](https://mermaid.js.org/intro/)
-    * Auflistung der Ergebnisdateien
-
-* Metadaten werden in einem XML Schema zur Verfügung gestellt.
+Folgende Dateien werden erstellt unter Beschreibung der benutzten Datenelemente und Formate und Metadaten:
+* Auflistung aller generierten relevanten (Roh-) Datensätze 
+  * patients
+  * conditions
+  * medications
+  * encounters
+* Auflistung aller relevanten Methoden, Programme, log-files
+  * [Google Colaboratory](https://colab.research.google.com/)
+  * [Python](https://www.python.org/downloads/)
+  * [GitHub](https://github.com/)
+  * [SQLite online](https://sqliteonline.com/)
+  * [Mermaid](https://mermaid.js.org/intro/)
+* Auflistung der Ergebnisdateien
 
 ### **3.4 Data Sharing**
 
@@ -195,7 +197,9 @@ Ablage des Master-Codes in GitHub:
 * Alle Daten werden verfügbar gemacht. Aber es wird verschiedene Zugriffslevel geben. Anonymisierte Daten sind offen verfügbar. Sensitive Daten sind nicht öffentlich zugänglich aufgrund des Datenschutzgesetzes. Zugang kann beantragt werden über …
 
 
-* Die Verfügbarmachung und Bereitstellung der Daten erfolgt über das Repositorium xx.
+Die Verfügbarmachung und Bereitstellung der Daten erfolgt über dieses Repositorium:
+
+* [Fuenfgeld/DMA2023TeamD](https://github.com/Fuenfgeld/DMA2023TeamD)
 
 * Lizenztyp: Creative Commons CC BY Lizenz.
 
