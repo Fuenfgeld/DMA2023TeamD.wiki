@@ -137,7 +137,7 @@ ___
 
 #### Zugriff
 Die Quelldaten (.csv) sind nicht öffentlich zugänglich, da es sich hierbei auch um vertrauliche Patientendaten handelt. Zugriff haben lediglich der Projektleiter und die [Verantwortlichen](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Datenmanagementplan-%28basierend-auf-FAIR-Kriterien%29#2-verantwortlichkeiten-kontaktdaten) für das Projekt.
-Der Zugriff auf den Master-Code (.ipynb) ???und das Data Warehouse??? sind öffentlich zugänglich.
+Der Zugriff auf den Master-Code (.ipynb) und das Data Warehouse sind öffentlich zugänglich.
 
 #### Speicherung
 Die Quelldaten (.csv files), sowie erste Veränderungen dieser werden in einem privaten Google-Drive gespeichert. 
