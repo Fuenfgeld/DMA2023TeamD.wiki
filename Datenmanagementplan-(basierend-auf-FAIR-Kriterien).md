@@ -80,6 +80,10 @@ Das Projekt ReHealthCo fokussiert sich auf mögliche Zusammenhänge zwischen ent
 
 Den Ursprung der Daten, anhand welcher die Fragestellung analysiert werden soll, bilden synthetische Patientendaten. Diese werden vom Synthea<sup>TM</sup> bezogen. In Synthea<sup>TM</sup> werden synthetische Patientendaten generiert. welche die vollständige Anamnese der Patienten darstellen soll. Eine genaue Beschreibung der Stammdaten kann im Wiki von [Synthea<sup>TM</sup>](https://github.com/synthetichealth/synthea/wiki) eingesehen werden.
 
+Im Anschluss wird mit den Daten wie mit realen Patientendaten umgegangen. Aufgrund dessen ist eine Datenschutzfolgeabschätzung (DSFO) nötig. Die DSFO ist hier zu finden: <br>
+
+* Link zu DSFO 
+
 Die Datenanalyse im ReHealthCo-Projekt beruht auf einem Archiv aus Patientendaten aus verschiedenen Krankenhäusern. Um die [Hypothese](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Fragestellung-und-Hypothesen) des Projekts zu belegen werden geeignete Daten aus diesem Archiv extrahiert. Um die Zahl der Patienten einzuschränken wird dabei nur auf Patienten eingegangen die mit den Krankheiten Asthma, Covid19 oder dem metabolischen Syndrom (Metabolic_Syndrom_Disease) assoziiert werden. Die Quelldaten bestehen aus den Relationen 'patients', 'conditions', 'medication' und 'encounters'. 
 
 Die Quelldatendokumentation, anhand welcher das ReHealthCo-Projekt bearbeitet wird, sind hier zu finden: <br>
@@ -89,7 +93,6 @@ Die Quelldatendokumentation, anhand welcher das ReHealthCo-Projekt bearbeitet wi
 * Link zu Code der Quelldaten einließt
 
 Die Quelldaten werden Anhand des ETL-Prozesses verarbeitet. Dabei werden zuerst die Daten der drei Krankheitsbilder zusammengeführt. Daraufhin wird eine Selektion der Attribute in den vier Relationen durchgeführt, damit die Relationen spezifisch auf die Hypothese zugeschnitten werden. Außerdem findet im selben Schritt die Anonymisierung statt, um Personenbezogene Daten die nicht für die Fragestellung benötigt werden zu entfernen. Zuletzt wird im ETL-Prozess die Pseudonymisierung und die Transformation der Daten durchgeführt.
-DSGVO
 
 Die Dokumentation des ETL-Prozesses ist hier zu finden:
 
@@ -116,7 +119,7 @@ Die Dokumentation der Datenbestände im Data Warehouse, aufgrund welcher die Sek
 
 Datenspeicherung (Drive) und Datenverfügbarkeit
 
-
+Die DSFO Art.35 Risiko für Rechte und Freiheiten der Patienten Gesundheitsdaten abhanden kommen Datenschutzrechtliche Betrachtung Datenschutzbeauftragte
 
 ???Die statistische Analyse erfolgt mit Pandas colab python 
 
@@ -128,11 +131,11 @@ Datenspeicherung (Drive) und Datenverfügbarkeit
 ### **3.2 Datenspeicherung und Datenzugriff**
 
 #### Zugriff
-Die Quelldaten sind nicht öffentlich zugänglich, da es sich hierbei auch um vertrauliche Patientendaten handelt. Zugriff haben lediglich der Projektleiter und die [Verantwortlichen](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Datenmanagementplan-%28basierend-auf-FAIR-Kriterien%29#2-verantwortlichkeiten-kontaktdaten) für das Projekt.
-Der Zugriff auf den Master-Code ???und das Data Warehouse??? sind öffentlich zugänglich.
+Die Quelldaten (.csv) sind nicht öffentlich zugänglich, da es sich hierbei auch um vertrauliche Patientendaten handelt. Zugriff haben lediglich der Projektleiter und die [Verantwortlichen](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Datenmanagementplan-%28basierend-auf-FAIR-Kriterien%29#2-verantwortlichkeiten-kontaktdaten) für das Projekt.
+Der Zugriff auf den Master-Code (.ipynb) ???und das Data Warehouse??? sind öffentlich zugänglich.
 
 #### Speicherung
-Die Stammdaten (.csv files), sowie erste Veränderungen dieser werden in einem privaten Google-Drive gespeichert. 
+Die Quelldaten (.csv files), sowie erste Veränderungen dieser werden in einem privaten Google-Drive gespeichert. 
 ???Speicherung des Data Warehouses Google-Drive:???
 Ablage des Master-Codes in GitHub: 
 * [Code](https://github.com/Fuenfgeld/DMA2023TeamD) 
@@ -162,8 +165,6 @@ Ablage des Master-Codes in GitHub:
 #### **3.2.3 Zugriffssicherheit**
 
 * Technische und organisatorische Schutzmaßnahmen der Daten (Verschlüsselung, Passwortschutz, Firewall, …), auch während des Transfers
-
-* Beschreibung des Rechtemanagements (Beratung IT?)
 
 ### **3.3 Datendokumentation und Metadaten erstellen**
 
