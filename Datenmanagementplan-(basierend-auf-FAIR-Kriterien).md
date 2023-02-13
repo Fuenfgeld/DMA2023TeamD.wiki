@@ -192,7 +192,7 @@ Die Verfügbarmachung und Bereitstellung der Daten erfolgt über dieses Reposito
 
 * [Fuenfgeld/DMA2023TeamD](https://github.com/Fuenfgeld/DMA2023TeamD)
 
-* Lizenztyp: MIT Lizenz
+* Lizenztyp: MIT Lizenz, Crative comment
 
 * Urheberrechte: ?
 
