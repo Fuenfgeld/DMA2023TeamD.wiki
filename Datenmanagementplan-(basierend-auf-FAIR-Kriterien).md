@@ -90,7 +90,7 @@ Die Quelldatendokumentation, anhand welcher das ReHealthCo-Projekt bearbeitet wi
 
 * [Dokumentation der Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dokumentation-der-Quelldaten)
 * [Datenbankschema](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dokumentation-der-Quelldaten#datenbankschema)
-* Link zu Code der Quelldaten einließt
+* [Link zu Code der Quelldaten einließt]
 
 Die Quelldaten werden Anhand des ETL-Prozesses verarbeitet. Dabei werden zuerst die Daten der drei Krankheitsbilder zusammengeführt. Daraufhin wird eine Selektion der Attribute in den vier Relationen durchgeführt, damit die Relationen spezifisch auf die Hypothese zugeschnitten werden. Außerdem findet im selben Schritt die Anonymisierung statt, um Personenbezogene Daten die nicht für die Fragestellung benötigt werden zu entfernen. Zuletzt wird im ETL-Prozess die Pseudonymisierung und die Transformation der Daten durchgeführt.
 
@@ -101,7 +101,6 @@ Die Dokumentation des ETL-Prozesses ist hier zu finden:
   * [Schlüsseltabelle](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ETL-Prozess#schl%C3%BCsseltabelle)
   * [Transitive Abhängigkeiten](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ETL-Prozess#transitive-abh%C3%A4ngigkeiten)
   * [Transformationen](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ETL-Prozess#transformation) 
-  * Transkription, Bereinigung, Pseudonymisierung/ Anonymisierung
 * [Link Code ETL]
 
 Die finale Auswahl der Daten aus dem ETL-Prozess wird im Data Warehouse dargestellt. <br>
@@ -109,8 +108,9 @@ Die finale Auswahl der Daten aus dem ETL-Prozess wird im Data Warehouse dargeste
 Die Struktur des Data Warehouses ist hier zu finden: <br>
 
 * [ReHealthCo Data Warehouse](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ReHealthCo-Data-Warehouse)
-  * Sterndiagram
-  * ER-Schema 
+  * [Stern-Schema](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ReHealthCo-Data-Warehouse#stern-schema)
+  * [Faktentabelle](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ReHealthCo-Data-Warehouse#faktentabelle)
+  * [Dimensionstabellen](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ReHealthCo-Data-Warehouse#dimensionstabellen)
 
 Die Dokumentation der Datenbestände im Data Warehouse, aufgrund welcher die Sekundäranalyse stattfindet, ist hier zu finden: <br>
  
@@ -131,10 +131,7 @@ ___
 
 #### **3.1.3 ???MAßNAHMEN DER QUALITÄTSSICHERUNG???**
 
-* Die Qualität der Daten wird überprüft auf … mittels … - Wie haben wir unsere Daten geprüft @Tatjana
-
-* auf doppelt vorliegende Daten getestet 
-* außreiserdaten aus db entfernt (dokumentation)
+Die Datenbank wurde auf doppelt vorliegende Daten getestet. Außerdem wurden die Ausreiser aus der Datenbank entfernt. (dokumentation)
 
 ### **3.2 Datenspeicherung und Datenzugriff**
 
@@ -180,7 +177,7 @@ Die Quelldaten sind nur für die [Verantwortlichen](https://github.com/Fuenfgeld
 
 ### **3.3 Datendokumentation und Metadaten erstellen**
 
-* Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für die (Roh-) Datensätze, die Transformationen sowie der Ergebnisse wird angefertigt und gespeichert in dem GitHub Repository diesen Projekts.
+Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für die (Roh-) Datensätze, die Transformationen sowie der Ergebnisse wird angefertigt und gespeichert in dem GitHub Repository diesen Projekts.
 * Eine zusätzliche Dokumentation der Forschungsdaten erfolgt über Schlagwörter nach fachspezifischen Thesauri xy
 
 Folgende Dateien werden erstellt unter Beschreibung der benutzten Datenelemente und Formate und Metadaten:
@@ -214,10 +211,10 @@ Die Verfügbarmachung und Bereitstellung der Daten erfolgt über dieses Reposito
 
 #### **3.4.2 Langzeitarchivierung**
 
-* Wie in den Regeln zur guten wissenschaftlichen Praxis der DFG vorgesehen, werden die Forschungsdaten für mind. 10 Jahre archiviert. Die Langzeitarchivierung erfolgt über das HLU in der heiCloud der Universität Heidelberg. Zusätzlich werden die Projektergebnisse und alle relevanten Forschungsdaten für xx Jahre wo abgelegt.
+* Wie in den Regeln zur guten wissenschaftlichen Praxis der DFG vorgesehen, werden die Forschungsdaten für mind. 10 Jahre archiviert. Die Langzeitarchivierung erfolgt über das HLU in der heiCloud der Universität Heidelberg. Zusätzlich werden die Projektergebnisse und alle relevanten Forschungsdaten für xx Jahre im Google Drive abgelegt.
 Die zu erwartende Gesamtgröße beträgt maximal xx GB.
 
-* Zusätzlich werden alle Daten intern abgelegt unter …
+* Zusätzlich werden alle Daten im internen Google Drive abgelegt
 
 Die noch noch nicht anonymisierten Quelldaten werden dauerhaft im Google-Drive gespeichert. Aufdiesen haben nur die [Verantwortlichen](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Datenmanagementplan-%28basierend-auf-FAIR-Kriterien%29/_edit#2-verantwortlichkeiten-kontaktdaten) zugriff. 
 
