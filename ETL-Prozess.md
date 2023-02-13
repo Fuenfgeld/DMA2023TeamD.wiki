@@ -63,7 +63,7 @@ die anonymisiert oder pseudonymisiert werden aufgelistet.
 * [Pseudonymisiert](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Pseudonymisiert) 
 
 
-# Schlüsseltabelle
+# Schlüsseltabelle - als csv in drive???
 Aus den vier Relationen wird der jeweilige Schlüssel aufgeführt. Der Fremdschlüssel auf die Relation patients in den Relationen conditions, medication und encounters entspricht jeweils dem Schlüssel.
 
 |Relation|Schlüsselattribut| 
@@ -83,3 +83,7 @@ und 'ReasonDescription' von 'ReasonCode' transitiv abhängig. <br>
 Geburtsdatum zu Alter <br>
 Todestag zu Alter zum Zeitpunkt des Todes <br>
 Start Stop zusammengefasst
+
+# Link zum Code
+
+* [ETL-Code](---)
