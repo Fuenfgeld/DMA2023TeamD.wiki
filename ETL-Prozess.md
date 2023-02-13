@@ -66,8 +66,8 @@ die anonymisiert oder pseudonymisiert werden aufgelistet.
 # Schlüsseltabelle - als csv in drive???
 Aus den vier Relationen wird der jeweilige Schlüssel aufgeführt. Der Fremdschlüssel auf die Relation patients in den Relationen conditions, medication und encounters entspricht jeweils dem Schlüssel.
 
-|Relation|Schlüsselattribut| 
-|---|---|
+|Relation Quelldatenbank|IndexNummer Schlüsselattribut|Pseudonym PatientID|Relation Data Warehouse|
+|---|---|---|---|
 |patients|?|
 |conditions|PATIENT|
 |medication|PATIENT|
