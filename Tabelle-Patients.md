@@ -5,8 +5,8 @@ Die **Tabelle Patients** enthält die Stammdaten zu den im Behandlungszentrum be
 |   | Bezeichnung  | Datentyp | Inhaltsbeschreibung |  Link zur verbundenen Tabellen |Index | Index Name | Index Typ |
 |---| ------------ | -------- | ------------------- | ----- |------------| --------- |----------------------- |
 |🔑| Id |UUID| Primärschlüssel. Unique Identifier des Patienten| ||| ||
-|| BIRTHDATE| DATE| Geburtstag des Patienten|||||
-||DEATHDATE| DATE| Todestag des Patienten|||||
+|| BIRTHDATE| Date <br>(`YYYY-MM-DD`) | Geburtstag des Patienten|||||
+||DEATHDATE| Date <br>(`YYYY-MM-DD`) | Todestag des Patienten|||||
 ||SSN |STRING| Social security Nummer |||||
 ||DRIVERS |STRING| Führerscheinnummer|||||
 ||PASSPORT |STRING| Passnummer|||||
