@@ -7,9 +7,9 @@
   * [Systemumgebung und verwendete Tool](---)
 
 # [[Datenmanagementplan (basierend auf FAIR Kriterien)]]
-  * [Administrative Daten](#1-administrative-daten)
-  * [Verantwortlichkeiten (Kontaktdaten)](#2-verantwortlichkeiten-kontaktdaten)
-  * [Datenmanagement](#3-datenmanagement)
+  * [Administrative Daten](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Datenmanagementplan-%28basierend-auf-FAIR-Kriterien%29#1-administrative-daten)
+  * [Verantwortlichkeiten (Kontaktdaten)](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Datenmanagementplan-%28basierend-auf-FAIR-Kriterien%29#2-verantwortlichkeiten-kontaktdaten)
+  * [Datenmanagement](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Datenmanagementplan-%28basierend-auf-FAIR-Kriterien%29#3-datenmanagement)
 
 # [Datenschutzfolgenabschätzung DSFA](---)
 
