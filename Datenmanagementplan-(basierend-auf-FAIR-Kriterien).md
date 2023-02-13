@@ -133,6 +133,9 @@ ___
 
 * Die Qualität der Daten wird überprüft auf … mittels … - Wie haben wir unsere Daten geprüft @Tatjana
 
+* auf doppelt vorliegende Daten getestet 
+* außreiserdaten aus db entfernt (dokumentation)
+
 ### **3.2 Datenspeicherung und Datenzugriff**
 
 #### Zugriff
@@ -173,7 +176,7 @@ Ablage des Master-Codes in GitHub:
 
 #### **3.2.3 Zugriffssicherheit**
 
-* Technische und organisatorische Schutzmaßnahmen der Daten (Verschlüsselung, Passwortschutz, Firewall, …), auch während des Transfers
+Die Quelldaten sind nur für die [Verantwortlichen](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Datenmanagementplan-%28basierend-auf-FAIR-Kriterien%29/_edit#2-verantwortlichkeiten-kontaktdaten) einsehbar und liegen in einem Google Drive. Der Drive ist nur für die [Verantwortlichen](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Datenmanagementplan-%28basierend-auf-FAIR-Kriterien%29/_edit#2-verantwortlichkeiten-kontaktdaten) über den persönlichen Google Account der mit einem individuellen Passwort geschützt ist zugänglich. Nach der [Pseudonymisierung](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ETL-Prozess#pseudonymisierung) sind die Patientendaten öffentlich zugänglich.
 
 ### **3.3 Datendokumentation und Metadaten erstellen**
 
