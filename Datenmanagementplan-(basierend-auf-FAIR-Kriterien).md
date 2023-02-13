@@ -10,12 +10,6 @@
 
  - **3.1** [Datenerhebung (Daten generieren und bearbeiten)](#31-datenerhebung-daten-generieren-und-bearbeiten)
 
-   - **3.1.1** _[Beschreibung der zu erhebenden Forschungsdaten](#311-beschreibung-der-zu-erhebenden-forschungsdaten)_
-
-   - **3.1.2** _[Verarbeitungsschritte der Rohdaten und Datenanalyse](#312-verarbeitungsschritte-der-rohdaten-und-datenanalyse)_
-
-   - **3.1.3** _[Maßnahmen zur Qualitätssicherung](#313-maßnahmen-zur-qualitätssicherung)_
-
  - **3.2** [Datenspeicherung und Datenzugriff](#32-datenspeicherung-und-datenzugriff)
 
    - **3.2.1** _[Datenorganisation inklusive Versionierung](#321-datenorganisation-inklusive-versionierung)_
@@ -74,10 +68,6 @@ Das Projekt ReHealthCo fokussiert sich auf mögliche Zusammenhänge zwischen ent
 ## **3. Datenmanagement**
 
 ### **3.1 Datenerhebung (Daten generieren und bearbeiten)**
-
-#### **3.1.1 Beschreibung der zu erhebenden Forschungsdaten**
-#### **3.1.2 Verarbeitungsschritte der Quelldaten und Datenanalyse**
-#### **3.1.3 MAßNAHMEN DER QUALITÄTSSICHERUNG**
 
 Den Ursprung der Daten, anhand welcher die Fragestellung analysiert werden soll, bilden synthetische Patientendaten. Diese werden vom Synthea<sup>TM</sup> bezogen. In Synthea<sup>TM</sup> werden synthetische Patientendaten generiert. welche die vollständige Anamnese der Patienten darstellen soll. Eine genaue Beschreibung der Stammdaten kann im Wiki von [Synthea<sup>TM</sup>](https://github.com/synthetichealth/synthea/wiki) eingesehen werden.
 
