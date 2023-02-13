@@ -159,7 +159,7 @@ Ablage des Master-Codes in GitHub:
 
 #### **3.2.2 Datenerhaltung (inkl. Speicherung und Backup)**
 
-* Speicherung der Rohdaten vorerst im .csv Format auf Google-Drive
+Die Quelldaten liegen vorerst gespeichert im .csv Format auf dem Google-Drive vor.
 
 * aus Rohdaten Generierung von Stammdaten durch Auswahl von geeigneten Attributen
 
