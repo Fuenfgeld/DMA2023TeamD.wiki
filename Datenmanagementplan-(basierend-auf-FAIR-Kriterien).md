@@ -77,6 +77,7 @@ Das Projekt ReHealthCo fokussiert sich auf mögliche Zusammenhänge zwischen ent
 
 #### **3.1.1 Beschreibung der zu erhebenden Forschungsdaten**
 #### **3.1.2 Verarbeitungsschritte der Quelldaten und Datenanalyse**
+#### **3.1.3 MAßNAHMEN DER QUALITÄTSSICHERUNG**
 
 Den Ursprung der Daten, anhand welcher die Fragestellung analysiert werden soll, bilden synthetische Patientendaten. Diese werden vom Synthea<sup>TM</sup> bezogen. In Synthea<sup>TM</sup> werden synthetische Patientendaten generiert. welche die vollständige Anamnese der Patienten darstellen soll. Eine genaue Beschreibung der Stammdaten kann im Wiki von [Synthea<sup>TM</sup>](https://github.com/synthetichealth/synthea/wiki) eingesehen werden.
 
@@ -116,6 +117,7 @@ Die Dokumentation der Datenbestände im Data Warehouse, aufgrund welcher die Sek
  
 * [Dimensionstabellen](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ReHealthCo-Data-Warehouse#dimensionstabellen)
 
+Die Datenbank wurde auf doppelt vorliegende Daten getestet. Außerdem wurden die Ausreiser aus der Datenbank entfernt. (dokumentation)
 ___
 
 * Die Forschungsdaten werden erfasst über ???GOOGLE COLAB???
@@ -126,12 +128,7 @@ Die DSFO Art.35 Risiko für Rechte und Freiheiten der Patienten Gesundheitsdaten
 (Da es sich um synthetische Patientendaten handelt, ist es nicht notwendig, dass Einverständniserklärungen der Patienten eingeholt werden.) Bei realen Patienten muss sonst darauf geachtet werden, dass ???DIE DATEN ANONYMISIERT VORLIEGEN UND SICH AN DIE DSGVO GEHALTEN WIRD??? - WIRD NOCH BEARBEITET. 
 
 ???Die statistische Analyse erfolgt mit Pandas colab python 
-
 ___
-
-#### **3.1.3 ???MAßNAHMEN DER QUALITÄTSSICHERUNG???**
-
-Die Datenbank wurde auf doppelt vorliegende Daten getestet. Außerdem wurden die Ausreiser aus der Datenbank entfernt. (dokumentation)
 
 ### **3.2 Datenspeicherung und Datenzugriff**
 
