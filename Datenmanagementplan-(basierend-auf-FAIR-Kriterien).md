@@ -71,7 +71,7 @@ Das Projekt ReHealthCo fokussiert sich auf mögliche Zusammenhänge zwischen ent
 
 Den Ursprung der Daten, anhand welcher die Fragestellung analysiert werden soll, bilden synthetische Patientendaten. Diese werden vom Synthea<sup>TM</sup> bezogen. In Synthea<sup>TM</sup> werden synthetische Patientendaten generiert. welche die vollständige Anamnese der Patienten darstellen soll. Eine genaue Beschreibung der Stammdaten kann im Wiki von [Synthea<sup>TM</sup>](https://github.com/synthetichealth/synthea/wiki) eingesehen werden.
 
-Im Anschluss wird mit den Daten wie mit realen Patientendaten umgegangen. Aufgrund dessen ist eine Datenschutzfolgeabschätzung (DSFO) nötig. Die DSFO ist hier zu finden: <br>
+Im Anschluss wird mit den Daten wie mit realen Patientendaten umgegangen. Aufgrund dessen ist eine Datenschutzfolgeabschätzung (DSFO) nach der [Datenschutz-Grundverordnung (DSGVO)](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32016L0680) nötig. Die DSFO ist hier zu finden: <br>
 
 * [Datenschutzfolgenabschätzung DSFA](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Datenschutzfolgenabsch%C3%A4tzung-DSFA)  
 
@@ -83,7 +83,9 @@ Die Quelldatendokumentation, anhand welcher das ReHealthCo-Projekt bearbeitet wi
 * [Datenbankschema](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dokumentation-der-Quelldaten#datenbankschema)
 * [Link zu Code der Quelldaten einließt]
 
-Die Quelldaten werden Anhand des ETL-Prozesses verarbeitet. Dabei werden zuerst die Daten der drei Krankheitsbilder zusammengeführt. Daraufhin wird eine Selektion der Attribute in den vier Relationen durchgeführt, damit die Relationen spezifisch auf die Hypothese zugeschnitten werden. Außerdem findet im selben Schritt die Anonymisierung statt, um Personenbezogene Daten die nicht für die Fragestellung benötigt werden zu entfernen. Zuletzt wird im ETL-Prozess die Pseudonymisierung und die Transformation der Daten durchgeführt.
+Die Quelldaten werden Anhand des ETL-Prozesses verarbeitet (ETL -> Extract, Transform, Load). Dabei werden zuerst die Daten der drei Krankheitsbilder zusammengeführt. Daraufhin wird eine Selektion der Attribute in den vier Relationen durchgeführt, damit die Relationen spezifisch auf die Hypothese zugeschnitten werden. Außerdem findet im selben Schritt die Anonymisierung statt, um Personenbezogene Daten die nicht für die Fragestellung benötigt werden zu entfernen. Zuletzt wird im ETL-Prozess die Pseudonymisierung und die Transformation der Daten durchgeführt.
+
+**Die Datenbank wurde auf doppelt vorliegende Daten getestet. Außerdem wurden die Ausreiser aus der Datenbank entfernt. (dokumentation)**
 
 Die Dokumentation des ETL-Prozesses ist hier zu finden:
 
@@ -94,7 +96,7 @@ Die Dokumentation des ETL-Prozesses ist hier zu finden:
   * [Transformationen](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ETL-Prozess#transformation) 
 * [Link Code ETL]
 
-Die finale Auswahl der Daten aus dem ETL-Prozess wird im Data Warehouse dargestellt. <br>
+Die finale Auswahl der Daten aus dem ETL-Prozess wird im Data Warehouse dargestellt. Die einzelnen Datensätze werden als Dimensionstabelle dargestellt und für eine vereinfachte Analyse in der Faktentabelle zusammengeführt. <br>
 
 Die Struktur des Data Warehouses ist hier zu finden: <br>
 
@@ -107,7 +109,12 @@ Die Dokumentation der Datenbestände im Data Warehouse, aufgrund welcher die Sek
  
 * [Dimensionstabellen](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ReHealthCo-Data-Warehouse#dimensionstabellen)
 
-Die Datenbank wurde auf doppelt vorliegende Daten getestet. Außerdem wurden die Ausreiser aus der Datenbank entfernt. (dokumentation)
+Der Code der die Dimensionstabellen zu einer Faktentabelle zusammenführt, ist hier zu finden: <br>
+
+* [Code Data Warehouse](---) 
+
+Dokumentation der Auswertung 
+
 ___
 
 * Die Forschungsdaten werden erfasst über ???GOOGLE COLAB???
@@ -123,18 +130,27 @@ ___
 ### **3.2 Datenspeicherung und Datenzugriff**
 
 #### Zugriff
-Die Quelldaten (.csv) sind nicht öffentlich zugänglich, da es sich hierbei auch um vertrauliche Patientendaten handelt. Zugriff haben lediglich der Projektleiter und die [Verantwortlichen](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Datenmanagementplan-%28basierend-auf-FAIR-Kriterien%29#2-verantwortlichkeiten-kontaktdaten) für das Projekt.
-Der Zugriff auf den Master-Code (.ipynb) und das Data Warehouse sind öffentlich zugänglich.
+
+In diesem Projekt kann zwischen nur internen zugänglichen Daten und externen Daten unterschieden werden. Bei dein Daten, die der Öffentlichkeit nicht zugänglich sind, handelt es sich um Patientendaten, deren Veröffentlichung durch die DSGVO geschützt ist. Zugriff auf die internen Daten haben lediglich der Projektleiter und die [Verantwortlichen](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Datenmanagementplan-%28basierend-auf-FAIR-Kriterien%29#2-verantwortlichkeiten-kontaktdaten) für das Projekt.
+
+Bei folgenden Dateien handelt es sich um nur intern zugängliche Daten:
+
+* [Quelldaten] 
+* [Dimensionstabellen] 
+
+Folgende Daten sind öffentlich zugänglich:
+
+* [Master-Code]
+* [Faktentabelle]
 
 #### Speicherung
-Die Quelldaten (.csv files), sowie erste Veränderungen dieser werden in einem privaten Google-Drive gespeichert. 
-Die Speicherung der .csv-Daten nach dem Abschluss des ETL-Prozess, Die Daten im Data Warehouse sind pseudonymisiert, sind im GitHub Repository gespeichert:
 
-* [csv_data](https://github.com/Fuenfgeld/DMA2023TeamD/tree/main/csv_data)
+Die Quelldaten (.csv files) und die Dimensionstabellen werden in einem internen Google-Drive gespeichert. Der Zugriff auf den Master-Code und die Faktentabelle wird über dieses GitHub Repositorium ermöglicht. 
 
 Ablage des Master-Codes in GitHub: 
 
 * [Code](https://github.com/Fuenfgeld/DMA2023TeamD) 
+
 
 #### **3.2.1 Datenorganisation inklusive Versionierung**
 
