@@ -1,6 +1,6 @@
 ### conditions
 
-|   | Bezeichnung  | Datentyp | Inhaltsbeschreibung | Quellrelation + Link | Ursprüngliche Bezeichnung |
+|   | Bezeichnung  | Datentyp | Inhaltsbeschreibung | Quellrelation + Link | Quelle |
 |---|---|---|---|---|---|
 | | Start | Date <br>(`YYYY-MM-DD`) | Datum, an dem die Krankheit diagnostiziert wurde|[conditions](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Tabelle-Conditions)| Start |
 | | Stop | Date (`YYYY-MM-DD`) | ggf. Datum, an dem die Krankheit behoben wurde|[conditions](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Tabelle-Conditions)| Stop |
