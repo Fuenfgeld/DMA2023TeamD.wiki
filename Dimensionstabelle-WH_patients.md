@@ -1,5 +1,5 @@
 ### patients
-|   | Bezeichnung  | Datentyp | Inhaltsbeschreibung | Quellrelation + Link | Ursprüngliche Bezeichnung |
+|   | Bezeichnung  | Datentyp | Inhaltsbeschreibung | Quellrelation + Link | Quelle |
 |---|---|---|---|---|---|
 |🔑| RHC_PSEUDONYM | INTEGER | Primärschlüssel. Unique Identifier des Patienten|[patients](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Tabelle-Patients)|Id|
 || AGE | INTEGER | Geburtstag des Patienten|[patients](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Tabelle-Patients)|BIRTHDATE|
