@@ -1,6 +1,6 @@
 [#24](https://github.com/Fuenfgeld/DMA2023TeamD/issues/24)
 # **Projektes ReHealthCo** der Gruppe DMA2023TeamD
-**ReHealthCo** ist ein Data Management Projekt zu Studienzwecken basierend auf synthetischen Patientendaten, die mit [Synthea](https://synthetichealth.github.io/synthea/) erzeugt wurden (Walonoski et al. 2017).
+**ReHealthCo** ist ein Data Management Projekt zu Studienzwecken basierend auf synthetischen Patientendaten, die mit [Synthea TM](https://synthetichealth.github.io/synthea/) erzeugt wurden ([Walonoski et al. 2017](https://doi.org/10.1093/jamia/ocx079)).
 
 ### Bezug auf Hochschule?
 
