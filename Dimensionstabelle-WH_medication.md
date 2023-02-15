@@ -1,6 +1,6 @@
 ### medication
 
-|   | Bezeichnung  | Datentyp | Inhaltsbeschreibung | Quellrelation + Link | Ursprüngliche Bezeichnung |
+|   | Bezeichnung  | Datentyp | Inhaltsbeschreibung | Quellrelation + Link | Quelle |
 |---|---|---|---|---|---|
 | :old_key: | ? | ? |Fremdschlüssel zum Patienten |[medication](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-WH_medication)|Patient|
 | | Code | String | Medikationscode von RxNorm. |[medication](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-WH_medication)|Code|
