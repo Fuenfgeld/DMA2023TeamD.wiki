@@ -1,3 +1,10 @@
+@Jan hier zum Abgleich Spaltenbezeichnungen aus rhc_df (erstes Dataframe in EDA colab book für EDA)
+
+RHC_PSEUDONYM | GENDER_PAT | HEALTHCARE_EXPENSES_PAT | HEALTHCARE_COVERAGE_PAT | DATENBANKART | LEBENDIG | AGE | CODE_CON | DESC_CON | CONDITIONDAUER | TOTALCOST_MED | ENCOUNTERCLASS_ENC | BEHANDLUNGSDAUER
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+
+
+
 |   | Bezeichnung  | Datentyp | Inhaltsbeschreibung | Quellrelation (+Link) | Ursprüngliche Bezeichnung |
 |---|---|---|---|---|---|
 |🔑| ID | Integer | Primärschlüssel. Unique Identifier des Patienten|[patients](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Tabelle-Patients)|Id|
