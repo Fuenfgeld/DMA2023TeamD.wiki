@@ -7,7 +7,8 @@ Im gereinigten Datensatz sind 3036 Patientinnen und Patienten eingeschlossen.
 
 
 Weitere Auswertungen die den Datensatz beschreiben (deskriptiv):
-  * [Geschlechtsverteilung](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Geschlechtsverteilung)
+ * [Absolute Häufigkeit der Diagnosen im Datensatz](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Absolute-H%C3%A4ufigkeit-der-Diagnosen-im-Datensatz)
+ * [Geschlechtsverteilung](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Geschlechtsverteilung)
  * [lebenden zu den verstorbenen Patienten](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Verh%C3%A4ltnis-der-lebenden-zu-den-verstorbenen-Patienten-im-Datensatz) 
  * [Behandlungskosten über das Alter](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Behandlungskosten-%C3%BCber-das-Alter)
  * [Kosten für Medikamente je Alter](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Kosten-f%C3%BCr-Medikamente-je-Alter)
