@@ -46,7 +46,7 @@
  * [lebenden zu den verstorbenen Patienten](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Verh%C3%A4ltnis-der-lebenden-zu-den-verstorbenen-Patienten-im-Datensatz) 
  * [Behandlungskosten über das Alter](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Behandlungskosten-%C3%BCber-das-Alter)
  * [Kosten für Medikamente je Alter](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Kosten-f%C3%BCr-Medikamente-je-Alter)
- * [](--)
+ * [Kombinierte Korrelationen aller Parameter](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Kombinierte-Korrelationen-aller-Parameter)
 
 
 
