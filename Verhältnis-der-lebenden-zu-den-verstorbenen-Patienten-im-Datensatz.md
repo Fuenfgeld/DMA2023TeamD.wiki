@@ -1,5 +1,6 @@
-|Legende|---|
+|Legende||
 |---|---|
+|Gesammtzahl|n=3.036|
 |lebend|= 1|
 |verstorben|=0|
 
