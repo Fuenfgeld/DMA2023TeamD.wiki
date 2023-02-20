@@ -169,9 +169,8 @@ Die Quelldaten liegen vorerst gespeichert im .csv Format auf dem Google-Drive vo
 
 * aus Rohdaten Generierung von Stammdaten durch Auswahl von geeigneten Attributen
 
-* Speicherung und Backup werden während der Projektlaufzeit durch den Studienleiter/Projektleiter in Kooperation mit dem HLZ sichergestellt.
+* Speicherung und Backup Google Drive durch Google, GitHub durch Projektbeteiligte
 
-* Das Backup erfolgt 1mal wöchentlich.
 
 
 #### **3.2.3 Zugriffssicherheit**
@@ -189,6 +188,8 @@ Folgende Dateien werden erstellt unter Beschreibung der benutzten Datenelemente 
   * [[Tabelle Conditions]]
   * [[Tabelle Medications]]
   * [[Tabelle Encounters]]
+* Für die Präzisierung der Diagnosen wird diese Ontologie verwendet:
+  * [SNOWMED CT](https://www.snomed.org/) 
 * Auflistung aller relevanten Methoden, Programme, log-files
   * [Google Colaboratory](https://colab.research.google.com/)
   * [Python](https://www.python.org/downloads/)
@@ -197,6 +198,7 @@ Folgende Dateien werden erstellt unter Beschreibung der benutzten Datenelemente 
   * [Mermaid](https://mermaid.js.org/intro/)
 * Auflistung der Ergebnisdateien
 
+
 ### **3.4 Data Sharing**
 
 #### **3.4.1 Publikation, Verfügbarmachung der Daten**
@@ -204,7 +206,7 @@ Folgende Dateien werden erstellt unter Beschreibung der benutzten Datenelemente 
 * Alle Daten werden verfügbar gemacht. Aber es wird verschiedene Zugriffslevel geben. Anonymisierte Daten sind offen verfügbar. Sensitive Daten sind nicht öffentlich zugänglich aufgrund des Datenschutzgesetzes. Zugang kann beantragt werden über …
 
 
-Die Verfügbarmachung und Bereitstellung der Daten erfolgt über dieses Repositorium:
+Die Verfügbarmachung und Bereitstellung des [Codes] und des [Data Warehouse] erfolgt über dieses Repositorium:
 
 * [Fuenfgeld/DMA2023TeamD](https://github.com/Fuenfgeld/DMA2023TeamD)
 
@@ -214,11 +216,11 @@ Die Verfügbarmachung und Bereitstellung der Daten erfolgt über dieses Reposito
 
 #### **3.4.2 Langzeitarchivierung**
 
-* Wie in den Regeln zur guten wissenschaftlichen Praxis der DFG vorgesehen, werden die Forschungsdaten für mind. 10 Jahre archiviert. Die Langzeitarchivierung erfolgt über das HLU in der heiCloud der Universität Heidelberg. Zusätzlich werden die Projektergebnisse und alle relevanten Forschungsdaten für xx Jahre im Google Drive abgelegt.
+* Wie in den Regeln zur guten wissenschaftlichen Praxis der DFG vorgesehen, werden die Forschungsdaten für mind. 10 Jahre archiviert. Die Langzeitarchivierung erfolgt über dieses GitHub Repositorium. Zusätzlich werden die Projektergebnisse und alle relevanten Forschungsdaten für 10 Jahre im Google Drive abgelegt.
 Die zu erwartende Gesamtgröße beträgt maximal xx GB.
 
-* Zusätzlich werden alle Daten im internen Google Drive abgelegt
+* Zusätzlich wird der Code so wie alle Datenbanken im internen Google Drive abgelegt.
 
-Die noch noch nicht anonymisierten Quelldaten werden dauerhaft im Google-Drive gespeichert. Aufdiesen haben nur die [Verantwortlichen](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Datenmanagementplan-%28basierend-auf-FAIR-Kriterien%29/_edit#2-verantwortlichkeiten-kontaktdaten) zugriff. 
+Die noch noch nicht anonymisierten Quelldaten werden dauerhaft im Google-Drive gespeichert. Auf diesen haben nur die [Verantwortlichen](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Datenmanagementplan-%28basierend-auf-FAIR-Kriterien%29/_edit#2-verantwortlichkeiten-kontaktdaten) zugriff. 
 
 * Öffentliche Daten: Patienten sind anonym - Pseudonym verwendet
