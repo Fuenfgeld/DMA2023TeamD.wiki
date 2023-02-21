@@ -160,9 +160,8 @@ Ablage der Faktentabelle in GitHub:
 
 * Die Ordnerstruktur ist wie in 3.1 einsehbar klar hierarchisch organisiert.
 
-* Die Versionierung aller Daten wir über die Vorgegebene Struktur von GitHub durchgeführt. Dabei wird in der Regel auf das Issue verwiesen, welches bearbeitet wird, und im Anschluss eine kurze Beschreibung der Änderung vorgenommen.
+* Die Versionierung aller Daten wir über die Vorgegebene Struktur von GitHub durchgeführt. Dabei wird in der Regel auf das Issue verwiesen, welches bearbeitet wird, und im Anschluss eine kurze Beschreibung der Änderung vorgenommen. <br>
 
-* Die Daten werden mit den Formaten xy generiert, xy aufbewahrt und xy verfügbar gemacht:
 |Daten |Format |Aufbewahrt in |Verfügbargemacht über |
 |:-|:-|:-|:-|
 |Quelldaten |.csv |Google-Drive |Zugang nur intern |
