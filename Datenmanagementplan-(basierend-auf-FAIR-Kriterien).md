@@ -151,16 +151,24 @@ Ablage des Master-Codes in GitHub:
 
 * [Code](https://github.com/Fuenfgeld/DMA2023TeamD) 
 
+Ablage der Faktentabelle in GitHub:
+
+* [Faktentabelle]
+
 
 #### **3.2.1 Datenorganisation inklusive Versionierung**
 
-* Die Ordnerstruktur ist hierarchisch klar organisiert.
+* Die Ordnerstruktur ist wie in 3.1 einsehbar klar hierarchisch organisiert.
 
-* Dateien sind eindeutig identifiziebar und versioniert gemäß der Namenskonvention:
+* Die Versionierung aller Daten wir über die Vorgegebene Struktur von GitHub durchgeführt. Dabei wird in der Regel auf das Issue verwiesen, welches bearbeitet wird, und im Anschluss eine kurze Beschreibung der Änderung vorgenommen.
 
-* *Projektname* *Datensatzname* *ID_Version*
-
-* Die Daten werden mit den Formaten xy,generiert, xy aufbewahrt und xy verfügbar gemacht.
+* Die Daten werden mit den Formaten xy generiert, xy aufbewahrt und xy verfügbar gemacht:
+|Daten |Format |Aufbewahrt in |Verfügbargemacht über |
+|:-|:-|:-|:-|
+|Quelldaten |.csv |Google-Drive |Zugang nur intern |
+|RHC-Datenbank |.csv; .db |Google-Drive |Zugang nur intern |
+|Code |.ipynb; .txt |Google-Drive, GitHub-Repositorium |GitHub-Repositorium |
+|Grafiken |? |Google-Drive, GitHub-Repositorium |GitHub-Repositorium |
 
 
 #### **3.2.2 Datenerhaltung (inkl. Speicherung und Backup)**
@@ -172,10 +180,20 @@ Die Quelldaten liegen vorerst gespeichert im .csv Format auf dem Google-Drive vo
 * Speicherung und Backup Google Drive durch Google, GitHub durch Projektbeteiligte
 
 
+#### **3.4.2 Langzeitarchivierung**
+
+* Wie in den Regeln zur guten wissenschaftlichen Praxis der DFG vorgesehen, werden die Forschungsdaten für mind. 10 Jahre archiviert. Die Langzeitarchivierung erfolgt über dieses GitHub Repositorium. Zusätzlich werden die Projektergebnisse und alle relevanten Forschungsdaten für 10 Jahre im Google Drive abgelegt.
+Die zu erwartende Gesamtgröße beträgt maximal xx GB.
+
+* Zusätzlich wird der Code so wie alle Datenbanken im internen Google Drive abgelegt.
+
+Die noch noch nicht anonymisierten Quelldaten werden dauerhaft im Google-Drive gespeichert. Auf diesen haben nur die [Verantwortlichen](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Datenmanagementplan-%28basierend-auf-FAIR-Kriterien%29/_edit#2-verantwortlichkeiten-kontaktdaten) zugriff. 
+
+* Öffentliche Daten: Patienten sind anonym - Pseudonym verwendet
 
 #### **3.2.3 Zugriffssicherheit**
 
-Die Quelldaten sind nur für die [Verantwortlichen](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Datenmanagementplan-%28basierend-auf-FAIR-Kriterien%29/_edit#2-verantwortlichkeiten-kontaktdaten) einsehbar und liegen in einem Google Drive. Der Drive ist nur für die [Verantwortlichen](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Datenmanagementplan-%28basierend-auf-FAIR-Kriterien%29/_edit#2-verantwortlichkeiten-kontaktdaten) über den persönlichen Google Account der mit einem individuellen Passwort geschützt ist zugänglich. Nach der [Pseudonymisierung](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ETL-Prozess#pseudonymisierung) sind die Patientendaten öffentlich zugänglich.
+Die Quelldaten sowie die Dimensionstabellen sind nur für die [Verantwortlichen](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Datenmanagementplan-%28basierend-auf-FAIR-Kriterien%29/_edit#2-verantwortlichkeiten-kontaktdaten) einsehbar und liegen in einem Google Drive. Der Drive ist nur für die [Verantwortlichen](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Datenmanagementplan-%28basierend-auf-FAIR-Kriterien%29/_edit#2-verantwortlichkeiten-kontaktdaten) über den persönlichen Google Account der mit einem individuellen Passwort geschützt ist zugänglich. Nach der [Pseudonymisierung](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ETL-Prozess#pseudonymisierung) sind die Patientendaten in Form der Faktentabelle öffentlich zugänglich.
 
 ### **3.3 Datendokumentation und Metadaten erstellen**
 
@@ -203,24 +221,12 @@ Folgende Dateien werden erstellt unter Beschreibung der benutzten Datenelemente 
 
 #### **3.4.1 Publikation, Verfügbarmachung der Daten**
 
-* Alle Daten werden verfügbar gemacht. Aber es wird verschiedene Zugriffslevel geben. Anonymisierte Daten sind offen verfügbar. Sensitive Daten sind nicht öffentlich zugänglich aufgrund des Datenschutzgesetzes. Zugang kann beantragt werden über …
-
+* Alle Daten werden verfügbar gemacht. Aber es wird verschiedene Zugriffslevel geben. Anonymisierte Daten sind offen verfügbar. Sensitive Daten sind nicht öffentlich zugänglich aufgrund des Datenschutzgesetzes. Zugang kann beantragt werden über Dr. med. Sabine Sayegh-Jodehl, Tatjana Groß, Jan Eric Schoberer.
 
 Die Verfügbarmachung und Bereitstellung des [Codes] und des [Data Warehouse] erfolgt über dieses Repositorium:
 
 * [Fuenfgeld/DMA2023TeamD](https://github.com/Fuenfgeld/DMA2023TeamD)
 
-* Lizenztyp: MIT Lizenz, Crative comment
+* Lizenztyp: Apache Lizenz (Alternativen: MIT-Lizens, Creative Commons Lizens) 
 
-* Urheberrechte: ?
-
-#### **3.4.2 Langzeitarchivierung**
-
-* Wie in den Regeln zur guten wissenschaftlichen Praxis der DFG vorgesehen, werden die Forschungsdaten für mind. 10 Jahre archiviert. Die Langzeitarchivierung erfolgt über dieses GitHub Repositorium. Zusätzlich werden die Projektergebnisse und alle relevanten Forschungsdaten für 10 Jahre im Google Drive abgelegt.
-Die zu erwartende Gesamtgröße beträgt maximal xx GB.
-
-* Zusätzlich wird der Code so wie alle Datenbanken im internen Google Drive abgelegt.
-
-Die noch noch nicht anonymisierten Quelldaten werden dauerhaft im Google-Drive gespeichert. Auf diesen haben nur die [Verantwortlichen](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Datenmanagementplan-%28basierend-auf-FAIR-Kriterien%29/_edit#2-verantwortlichkeiten-kontaktdaten) zugriff. 
-
-* Öffentliche Daten: Patienten sind anonym - Pseudonym verwendet
+* Urheberrechte: Dr. med. Sabine Sayegh-Jodehl, Tatjana Groß, Jan Eric Schoberer
