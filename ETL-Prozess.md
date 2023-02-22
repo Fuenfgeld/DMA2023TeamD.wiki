@@ -65,8 +65,10 @@ Im nächsten Schritt wird das Geburtsdatum in das Alter des Patienten umgerechne
 **Pseudonymisierung** <br>
 Die Pseudonymisierung findet vorerst in der Relation 'patients' statt. Dabei wird jeder 'Id' der Patienten eine individuelle fortlaufende Nummer zugeordnet. Der Spaltenname ist 'RHC_PSEUDONYM'. Diese Spalte stellt von nun an den Index in allen Relationen dar, die in den folgenden Schritten erstellt werden. <br>
 
+* [Link zum Code RHC_PSEUDONYM](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/dev_branch_EDA_Prediction/Code/ReHealthCo_ETL.ipynb#scrollTo=O788JFWG51i-)
+ 
 **Schlüsseltabelle** - als csv in drive???
-Anhand der Pseudonymisierung wird eine Schlüsseltabelle erstellt die neben der 'Id' der Patienten auch den Index erhält. Mittels der Schlüsseltabelle ist es für die Verantwortlichen möglich auch die Pseudonymisierung der Patienten wieder rückgängig zu machen, um zum Beispiel zur Faktentabelle neue Daten hinzuzufügen. 
+Anhand der Pseudonymisierung wird eine Schlüsseltabelle erstellt die neben der 'Id' der Patienten auch das Pseudonym als Index enthält. Mittels der Schlüsseltabelle ist es für die Verantwortlichen möglich auch die Pseudonymisierung der Patienten wieder rückgängig zu machen, um zum Beispiel zur Faktentabelle neue Daten hinzuzufügen. 
 
 |Relation Quelldatenbank |IndexNummer Schlüsselattribut |Pseudonym PatientID |Relation Data Warehouse|
 |---|---|---|---|
@@ -75,8 +77,6 @@ Anhand der Pseudonymisierung wird eine Schlüsseltabelle erstellt die neben der 
 |medication |PATIENT |RHC_PSEUDONYM | |
 |encounters |PATIENT |RHC_PSEUDONYM | |
 
-* [Link zum Code RHC_PSEUDONYM](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/dev_branch_EDA_Prediction/Code/ReHealthCo_ETL.ipynb#scrollTo=O788JFWG51i-)
- 
 Als nächstes wird aus dem 'START'- und 'STOP'-Datum in der 'encounters' Relation die 'BEHANDLUNGSDAUER' berechnet. <br>
 * [Link zum Code BEHANDLUNGSDAUER](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/dev_branch_EDA_Prediction/Code/ReHealthCo_ETL.ipynb#scrollTo=HGkKKv1uim5G) <br>
 
