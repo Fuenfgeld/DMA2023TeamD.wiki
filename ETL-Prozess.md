@@ -77,6 +77,8 @@ Anhand der Pseudonymisierung wird eine Schlüsseltabelle erstellt die neben der 
 |medication |PATIENT |RHC_PSEUDONYM | |
 |encounters |PATIENT |RHC_PSEUDONYM | |
 
+*[Link zum Code der Schlüsseltabelle](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/dev_branch_EDA_Prediction/Code/ReHealthCo_ETL.ipynb#scrollTo=beqWQfYh4sDX)
+
 Als nächstes wird aus dem 'START'- und 'STOP'-Datum in der 'encounters' Relation die 'BEHANDLUNGSDAUER' berechnet. <br>
 * [Link zum Code BEHANDLUNGSDAUER](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/dev_branch_EDA_Prediction/Code/ReHealthCo_ETL.ipynb#scrollTo=HGkKKv1uim5G) <br>
 
