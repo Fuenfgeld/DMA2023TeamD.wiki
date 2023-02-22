@@ -53,15 +53,27 @@ classDiagram
   Metabolic_Syndrom_Disease : encounters.csv()
 ```
 
+# Transformation
+In der Relation 'patients' wird während der Transformation die Spalte 'LEBENDIG' eingefügt. Dabei erhalten alle Patienten mit einem Todesdatum die Zahl 0 und alle Patienten ohne Todesdatum die Zahl 1. <br>
+* [Link zum Code LEBENDIG](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/dev_branch_EDA_Prediction/Code/ReHealthCo_ETL.ipynb#scrollTo=qtfq5OYq3uxu)
+Im nächsten Schritt wird das Geburtsdatum in das Alter des Patienten umgerechnet. Dazu wird zu allen Patienten, die noch kein Todesdatum haben der selbe Tag als 'Todesdatum hinzugefügt, um aus der Differenz zwischen dem 'TODESDATUM' und dem 'GEBURTSDATUM' das Alter auszurechnen. Das Alter wird mit dem Namen 'AGE' in die Relation 'patients' eingefügt. <br>
+* [Link zum Code AGE](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/dev_branch_EDA_Prediction/Code/ReHealthCo_ETL.ipynb#scrollTo=hZ-oHcNziqC2)
+Als nächstes wird aus dem 'START'- und 'STOP'-Datum in der 'encounters' Relation die 'BEHANDLUNGSDAUER' berechnet. <br>
+* [Link zum Code AGE](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/dev_branch_EDA_Prediction/Code/ReHealthCo_ETL.ipynb#scrollTo=HGkKKv1uim5G)
+Danach folgt die Pseudonymisierung der Patientendaten.
+
 
 # Pseudonymisierung
-In den folgenden Tabellen werden alle Attribute aus den Relationen der Quelldaten: 'patients', 'conditions', 'medication' und 'encounters'
+Die Pseudonymisierung findet vorerst in der Relation 'patients' statt. Dabei wird jeder 'Id' der Patienten eine individuelle fortlaufende Nummer zugeordnet. Diese Spalte stellt von nun an den Index in allen Relationen dar, die in den folgenden Schritten erstellt werden.
+
 die anonymisiert oder pseudonymisiert werden aufgelistet. 
 <p> Hier die Links zu den Tabellen: </p>
 
 * [Anonymisiert](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Anonymisiert)
 * [Pseudonymisiert](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Pseudonymisiert) 
 
+# Vereinigung der Relationen 'patients', 'conditions', 'medication' und 'encounters'
+Nach der Transformation werden die vier Relationen 'patients', 'conditions', 'medication' und 'encounters' aus den Dimensionstabellen in der Faktentabelle vereinigt.
 
 # Schlüsseltabelle - als csv in drive???
 Aus den vier Relationen wird der jeweilige Schlüssel aufgeführt. Der Fremdschlüssel auf die Relation patients in den Relationen conditions, medication und encounters entspricht jeweils dem Schlüssel.
@@ -74,15 +86,10 @@ Aus den vier Relationen wird der jeweilige Schlüssel aufgeführt. Der Fremdschl
 |encounters|PATIENT|
 
 # Transitive Abhängigkeiten
-
 In der Dimensionstabelle [WH_conditions](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-WH_conditions) ist 'Description' von 'Code' transitiv abhängig. <br>
 In der Dimensionstabelle [WH_medication](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-WH_medication) ist 'Description' von 'Code' 
 und 'ReasonDescription' von 'ReasonCode' transitiv abhängig. <br>
 
-# Transformation
-Geburtsdatum zu Alter <br>
-Todestag zu Alter zum Zeitpunkt des Todes <br>
-Start Stop zusammengefasst
 
 # Link zum Code
 
