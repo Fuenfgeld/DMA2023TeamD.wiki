@@ -22,13 +22,13 @@
     * [[Tabelle Encounters]]
 
 # [ETL-Prozess](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ETL-Prozess) 
- * [Darstellung der Zusammenführung von Daten im ETL-Prozess](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ETL-Prozess#darstellung-der-zusammenf%C3%BChrung-von-daten-im-etl-prozess)
- * [Pseudonymisierung](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ETL-Prozess#pseudonymisierung)
-    * [Anonymisiert](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Anonymisiert)
-    * [Pseudonymisiert](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Pseudonymisiert)
- * [Schlüsseltabelle](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ETL-Prozess#schl%C3%BCsseltabelle)
+ 
+ * [Transformationen](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ETL-Prozess#transformation)  
+ * [Laden in Faktentabelle](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ETL-Prozess#vereinigung-laden-der-relationen-rhcpat_df-rhccon_df-rhcmed_df-und-rhcenc_df)
+   * [Darstellung 'Laden'](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ETL-Prozess#darstellung-der-zusammenf%C3%BChrung-von-daten-im-etl-prozess)
+ * [Extraktion](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ETL-Prozess#extraktion)
  * [Transitive Abhängigkeiten](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ETL-Prozess#transitive-abh%C3%A4ngigkeiten)
- * [Transformationen](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ETL-Prozess#transformation) 
+ 
 
 # [RehealthCo Data Warehouse](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ReHealthCo-Data-Warehouse)
  * [Stern-Schema](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ReHealthCo-Data-Warehouse#stern-schema)
