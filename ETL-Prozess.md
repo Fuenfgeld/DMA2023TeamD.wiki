@@ -117,6 +117,3 @@ In der Dimensionstabelle [WH_medication](https://github.com/Fuenfgeld/DMA2023Tea
 und 'ReasonDescription' von 'ReasonCode' transitiv abhängig. <br>
 
 
-# Link zum Code
-
-* [ETL-Code](---)
