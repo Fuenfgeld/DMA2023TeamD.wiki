@@ -21,7 +21,7 @@ Die Relationen nach der Pseudonymisierung sind hier aufgelistet:
 * [WH_encounters](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-WH_encounters) 
 
 
-## Darstellung der Zusammenführung von Daten im ETL-Prozess
+## Darstellung der Zusammenführung (Load) von Daten im ETL-Prozess
 
 ```mermaid
 ---
@@ -104,7 +104,7 @@ Nach der Transformation werden die vier Relationen 'patients', 'conditions', 'me
 * [Link zum Code Vereinigung der Relationen](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/dev_branch_EDA_Prediction/Code/ReHealthCo_ETL.ipynb#scrollTo=z3FN0qX3jmul)
 
 
-# Anonymisierung 
+# Anonymisierung (Extract)
 Bei der Anonymisierung wird eine Auswahl an Spalten aus der Faktentabelle getroffen, die für die Beantwortung der Fragestellung notwendig sind. Dabei ist es besonders wichtig, dass alle Spalten die die Anonymität der Patienten gefährden entfernt werden. Zurück bleibt die bereinigte Faktentabelle aufgrund welcher die statistische Auswertung erfolgt.
 
 * [Link zur Faktentabelle](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-ReHealthCo)
