@@ -20,6 +20,7 @@ Die Relationen nach der Pseudonymisierung sind hier aufgelistet:
 * [WH_medication](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-WH_medication)
 * [WH_encounters](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-WH_encounters) 
 
+
 ## Darstellung der Zusammenführung von Daten im ETL-Prozess
 
 ```mermaid
@@ -27,17 +28,22 @@ Die Relationen nach der Pseudonymisierung sind hier aufgelistet:
 title: Zusammenführung der Daten im ETL-Prozess
 ---
 classDiagram 
-  ReHealthCo <|-- Asthma
-  ReHealthCo <|-- Covid19
-  ReHealthCo <|-- Metabolic_Syndrom_Disease
+  anonym_rehealthco <|-- Asthma
+  anonym_rehealthco <|-- Covid19
+  anonym_rehealthco <|-- Metabolic_Syndrom_Disease
 
-  note for ReHealthCo "Sammlung ausgewählter .csv files\naus Asthma, Covid19 und\nMetabolic_Syndrom_Disease"
+  anonym_rhcpat <|-- anonym_rehealthco
+  
+  anonym_rhcpat : Faktentabelle - csv
+  anonym_rhcpat : Zusammenfassung benötigter Infos()
+  anonym_rhcpat : der Dimensionstabellen() 
+  anonym_rhcpat : aus anonym_rehealtco()
 
-  ReHealthCo : Relationen
-  ReHealthCo : WH_patients()
-  ReHealthCo : WH_conditions()
-  ReHealthCo : WH_medication()
-  ReHealthCo : WH_encounters()
+  anonym_rehealthco : Relationen
+  anonym_rehealthco : rhcpat_df()
+  anonym_rehealthco : rhccon_df()
+  anonym_rehealthco : rhcmed_df()
+  anonym_rehealthco : rhcenc_df()
   
   Asthma : Relationen
   Asthma : patients.csv()
@@ -57,6 +63,7 @@ classDiagram
   Metabolic_Syndrom_Disease : medication.csv()
   Metabolic_Syndrom_Disease : encounters.csv()
 ```
+
 
 # Transformation
 Bei dem Transformationsschritt werden die Daten aufgearbeitet um die Fragestelle möglichst genau zu beantworten. Dies erfolgt in den nächsten Schritten:
@@ -96,24 +103,15 @@ Nach der Transformation werden die vier Relationen 'patients', 'conditions', 'me
 
 * [Link zum Code Vereinigung der Relationen](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/dev_branch_EDA_Prediction/Code/ReHealthCo_ETL.ipynb#scrollTo=z3FN0qX3jmul)
 
+
 # Anonymisierung 
 Bei der Anonymisierung wird eine Auswahl an Spalten aus der Faktentabelle getroffen, die für die Beantwortung der Fragestellung notwendig sind. Dabei ist es besonders wichtig, dass alle Spalten die die Anonymität der Patienten gefährden entfernt werden. Zurück bleibt die bereinigte Faktentabelle aufgrund welcher die statistische Auswertung erfolgt.
 
 * [Link zur Faktentabelle](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-ReHealthCo)
 * [Link zu Attributen die im Zuge der Anonymisierung entfernt werden](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Anonymisiert)
-___
-die anonymisiert oder pseudonymisiert werden aufgelistet. 
-<p> Hier die Links zu den Tabellen: </p>
-
-* [Anonymisiert](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Anonymisiert)
-* [Pseudonymisiert](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Pseudonymisiert) 
-___
-
 
 
 # Transitive Abhängigkeiten
 In der Dimensionstabelle [WH_conditions](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-WH_conditions) ist 'Description' von 'Code' transitiv abhängig. <br>
 In der Dimensionstabelle [WH_medication](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-WH_medication) ist 'Description' von 'Code' 
 und 'ReasonDescription' von 'ReasonCode' transitiv abhängig. <br>
-
-
