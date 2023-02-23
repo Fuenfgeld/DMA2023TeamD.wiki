@@ -1,14 +1,19 @@
 [#50](https://github.com/Fuenfgeld/DMA2023TeamD/issues/50)
 
 ETL steht für Extract, Tranform und Load und wir genutzt um Daten aus verschiedenen Quellen in eine Datenbank zu laden und aufzuarbeiten. Anhand des ETL-Prozesses werden die Quelldaten in einer Datenbank zusammengeführt. Innerhalb der ausgewählten Relationen werden Attribute ausgewählt, die für die Beantwortung der Fragestellung benötigt werden. Dabei werden alle Attribute pseudonymisiert, die benötigt werden und auf private Patientendaten schließen lassen. Außerdem werden alle Daten ausgeschlossen (anonymisiert), die die Anonymität der Patienten gefährden und nicht für die Beantwortung der Hypothese benötigt werden. 
-<p>Für den ETL-Prozess wurden folgende Relationen aus den Quelldaten für relevant erachtet:</p>
+
+Der gesamte Code der den ETL-Prozess durchführt, befindet sich hier:
+
+* [ReHealthCo_ETL.ipynb](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/Code/ReHealthCo_ETL.ipynb)
+
+Für den ETL-Prozess wurden folgende Relationen aus den Quelldaten für relevant erachtet:
 
 * [patients](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Tabelle-Patients)
 * [conditions](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Tabelle-Conditions)
 * [medication](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Tabelle-Medications)
 * [encounters](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Tabelle-Encounters) 
 
-<p>Die Relationen nach der Pseudonymisierung sind hier aufgelistet:</p>
+Die Relationen nach der Pseudonymisierung sind hier aufgelistet:
 
 * [WH_patients](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-WH_patients)
 * [WH_conditions](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-WH_conditions)
@@ -70,14 +75,14 @@ Die Pseudonymisierung findet vorerst in der Relation 'patients' statt. Dabei wir
 **Schlüsseltabelle** - als csv in drive??? <br>
 Anhand der Pseudonymisierung wird eine Schlüsseltabelle erstellt die neben der 'Id' der Patienten auch das Pseudonym als Index enthält. Mittels der Schlüsseltabelle ist es für die Verantwortlichen möglich auch die Pseudonymisierung der Patienten wieder rückgängig zu machen, um zum Beispiel zur Faktentabelle neue Daten hinzuzufügen. 
 
-|Relation Quelldatenbank |IndexNummer Schlüsselattribut |Pseudonym PatientID |Relation Data Warehouse|
+|Relation Quelldatenbank |IndexNummer Schlüsselattribut |Pseudonym |Relation Data Warehouse|
 |---|---|---|---|
-|patients |Id |RHC_PSEUDONYM | |
-|conditions |PATIENT |RHC_PSEUDONYM | |
-|medication |PATIENT |RHC_PSEUDONYM | |
-|encounters |PATIENT |RHC_PSEUDONYM | |
+|patients |Id |RHC_PSEUDONYM |rhcpat_df |
+|conditions |PATIENT |RHC_PSEUDONYM |rhccon_df |
+|medication |PATIENT |RHC_PSEUDONYM |rhcmed_df |
+|encounters |Id |RHC_PSEUDONYM |rhcenc_df |
 
-*[Link zum Code der Schlüsseltabelle](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/dev_branch_EDA_Prediction/Code/ReHealthCo_ETL.ipynb#scrollTo=beqWQfYh4sDX)
+* [Link zum Code der Schlüsseltabelle](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/dev_branch_EDA_Prediction/Code/ReHealthCo_ETL.ipynb#scrollTo=beqWQfYh4sDX)
 
 Als nächstes wird aus dem 'START'- und 'STOP'-Datum in der 'encounters' Relation die 'BEHANDLUNGSDAUER' berechnet. <br>
 * [Link zum Code BEHANDLUNGSDAUER](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/dev_branch_EDA_Prediction/Code/ReHealthCo_ETL.ipynb#scrollTo=HGkKKv1uim5G) <br>
