@@ -1,4 +1,4 @@
-Spalten/ Attribute die aus der Faktentabelle entfernt werden und ursprünglich aus den Relationen/ Dimensionstabellen rhcpat_df, rhccon_df, rhcmed_df und rhcenc_df stammen. Der Code, mit dem die Attribute aus der Faktentabelle entfernt werden, ist [hier](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/dev_branch_EDA_Prediction/Code/ReHealthCo_ETL.ipynb#scrollTo=DZB4M1jL2T0h) zu finden.
+Hier werden Spalten bzw. Attribute aus der Faktentabelle entfernt und die ursprünglich aus den Relationen bzw. Dimensionstabellen rhcpat_df, rhccon_df, rhcmed_df und rhcenc_df stammen. Der Code, mit dem die Attribute aus der Faktentabelle entfernt werden, ist [hier](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/dev_branch_EDA_Prediction/Code/ReHealthCo_ETL.ipynb#scrollTo=DZB4M1jL2T0h) zu finden. Nach diesem Schritt verbleiben nur die Attribute die für die Beantwortung der Hypothese benötigt werden. Folglich werden die benötigten Daten hier extrahiert.
 
 ### Entferne Spalten aus rhcpat_df
 |**Attribut**|
