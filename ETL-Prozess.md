@@ -108,7 +108,7 @@ Nach der Transformation werden die vier Relationen 'patients', 'conditions', 'me
 Bei der Anonymisierung wird eine Auswahl an Spalten aus der Faktentabelle getroffen, die für die Beantwortung der Fragestellung notwendig sind. Dabei ist es besonders wichtig, dass alle Spalten die die Anonymität der Patienten gefährden entfernt werden. Zurück bleibt die bereinigte Faktentabelle aufgrund welcher die statistische Auswertung erfolgt.
 
 * [Link zur Faktentabelle](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-ReHealthCo)
-* [Link zu Attributen die im Zuge der Anonymisierung entfernt werden](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Anonymisiert)
+* [Link zu Attributen die im Zuge der Anonymisierung entfernt werden](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Anonymisiertung-(Extraction))
 
 
 # Transitive Abhängigkeiten
