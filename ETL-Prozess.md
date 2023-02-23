@@ -108,9 +108,3 @@ Bei der Extraktion wird eine Auswahl an Spalten aus der Faktentabelle getroffen,
 
 * [Link zur Faktentabelle](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Daten-die-bei-der-Extraktion-entfernt-werden)
 * [Link zu Attributen die im Zuge der Extraktion entfernt werden](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Anonymisiertung-(Extraction))
-
-
-# Transitive Abhängigkeiten
-In der Dimensionstabelle [WH_conditions](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-WH_conditions) ist 'Description' von 'Code' transitiv abhängig. <br>
-In der Dimensionstabelle [WH_medication](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-WH_medication) ist 'Description' von 'Code' 
-und 'ReasonDescription' von 'ReasonCode' transitiv abhängig. <br>
