@@ -1,6 +1,6 @@
 [#50](https://github.com/Fuenfgeld/DMA2023TeamD/issues/50)
 
-ETL steht für Extract, Tranform und Load und wir genutzt um Daten aus verschiedenen Quellen in eine Datenbank zu laden und aufzuarbeiten. Anhand des ETL-Prozesses werden die Quelldaten in einer Datenbank zusammengeführt. Innerhalb der ausgewählten Relationen werden Attribute ausgewählt, die für die Beantwortung der Fragestellung benötigt werden. Dabei werden alle Attribute pseudonymisiert, die benötigt werden und auf private Patientendaten schließen lassen. Außerdem werden alle Daten ausgeschlossen (anonymisiert), die die Anonymität der Patienten gefährden und nicht für die Beantwortung der Hypothese benötigt werden. 
+ETL steht für Extraktion, Transformation und Laden und wir genutzt um Daten aus verschiedenen Quellen in eine Datenbank zu laden und aufzuarbeiten. Anhand des ETL-Prozesses werden die Quelldaten in einer Datenbank zusammengeführt. Innerhalb der ausgewählten Relationen werden Attribute ausgewählt, die für die Beantwortung der Fragestellung benötigt werden. Dabei werden alle Attribute pseudonymisiert, die benötigt werden und auf private Patientendaten schließen lassen. Außerdem werden alle Daten ausgeschlossen (anonymisiert), die die Anonymität der Patienten gefährden und nicht für die Beantwortung der Hypothese benötigt werden. 
 
 Der gesamte Code der den ETL-Prozess durchführt, befindet sich hier:
 
@@ -54,7 +54,7 @@ Nach dem selben Schem wird aus dem 'START'- und 'STOP'-Datum in der 'conditions'
 * [Link zum Code ERKRANKUNGSDAUER](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/dev_branch_EDA_Prediction/Code/ReHealthCo_ETL.ipynb#scrollTo=alBizb9m16By)
 
 
-# Vereinigung (Load) der Relationen 'rhcpat_df', 'rhccon_df', 'rhcmed_df' und 'rhcenc_df'
+# Vereinigung (Laden) der Relationen 'rhcpat_df', 'rhccon_df', 'rhcmed_df' und 'rhcenc_df'
 Nach der Transformation werden die vier Relationen 'rhcpat_df', 'rhccon_df', 'rhcmed_df' und 'rhcenc_df' aus den Dimensionstabellen in der Faktentabelle vereinigt.
 
 * [Link zum Code Vereinigung der Relationen](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/dev_branch_EDA_Prediction/Code/ReHealthCo_ETL.ipynb#scrollTo=z3FN0qX3jmul)
@@ -103,8 +103,8 @@ classDiagram
 ```
 
 
-# Anonymisierung (Extract)
-Bei der Anonymisierung wird eine Auswahl an Spalten aus der Faktentabelle getroffen, die für die Beantwortung der Fragestellung notwendig sind. Dabei ist es besonders wichtig, dass alle Spalten die die Anonymität der Patienten gefährden entfernt werden. Zurück bleibt die bereinigte Faktentabelle aufgrund welcher die statistische Auswertung erfolgt.
+# Extraktion
+Bei der Extraktion wird eine Auswahl an Spalten aus der Faktentabelle getroffen, die für die Beantwortung der Fragestellung notwendig sind. Dabei ist es besonders wichtig, dass alle Spalten die die Anonymität der Patienten gefährden entfernt werden. Zurück bleibt die bereinigte Faktentabelle aufgrund welcher die statistische Auswertung erfolgt.
 
 * [Link zur Faktentabelle](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-ReHealthCo)
 * [Link zu Attributen die im Zuge der Anonymisierung entfernt werden](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Anonymisiertung-(Extraction))
