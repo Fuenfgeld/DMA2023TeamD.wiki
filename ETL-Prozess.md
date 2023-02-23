@@ -98,10 +98,53 @@ Nach dem selben Schem wird aus dem 'START'- und 'STOP'-Datum in der 'conditions'
 * [Link zum Code ERKRANKUNGSDAUER](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/dev_branch_EDA_Prediction/Code/ReHealthCo_ETL.ipynb#scrollTo=alBizb9m16By)
 
 
-# Vereinigung der Relationen 'patients', 'conditions', 'medication' und 'encounters'
-Nach der Transformation werden die vier Relationen 'patients', 'conditions', 'medication' und 'encounters' aus den Dimensionstabellen in der Faktentabelle vereinigt.
+# Vereinigung (Load) der Relationen 'rhcpat_df', 'rhccon_df', 'rhcmed_df' und 'rhcenc_df'
+Nach der Transformation werden die vier Relationen 'rhcpat_df', 'rhccon_df', 'rhcmed_df' und 'rhcenc_df' aus den Dimensionstabellen in der Faktentabelle vereinigt.
 
 * [Link zum Code Vereinigung der Relationen](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/dev_branch_EDA_Prediction/Code/ReHealthCo_ETL.ipynb#scrollTo=z3FN0qX3jmul)
+
+## Darstellung der Zusammenführung von Daten im ETL-Prozess
+
+```mermaid
+---
+title: Zusammenführung der Daten im ETL-Prozess
+---
+classDiagram 
+  anonym_rehealthco <|-- Asthma
+  anonym_rehealthco <|-- Covid19
+  anonym_rehealthco <|-- Metabolic_Syndrom_Disease
+
+  anonym_rhcpat <|-- anonym_rehealthco
+  
+  anonym_rhcpat : Faktentabelle - csv
+  anonym_rhcpat : Zusammenfassung benötigter Infos()
+  anonym_rhcpat : der Dimensionstabellen() 
+  anonym_rhcpat : aus anonym_rehealtco()
+
+  anonym_rehealthco : Relationen
+  anonym_rehealthco : rhcpat_df()
+  anonym_rehealthco : rhccon_df()
+  anonym_rehealthco : rhcmed_df()
+  anonym_rehealthco : rhcenc_df()
+  
+  Asthma : Relationen
+  Asthma : patients.csv()
+  Asthma : conditions.csv()
+  Asthma : medication.csv()
+  Asthma : encounters.csv()
+
+  Covid19 : Relationen 
+  Covid19 : patients.csv() 
+  Covid19 : conditions.csv()  
+  Covid19 : medication.csv() 
+  Covid19 : encounters.csv() 
+
+  Metabolic_Syndrom_Disease : Relationen 
+  Metabolic_Syndrom_Disease : patients.csv()
+  Metabolic_Syndrom_Disease : conditions.csv() 
+  Metabolic_Syndrom_Disease : medication.csv()
+  Metabolic_Syndrom_Disease : encounters.csv()
+```
 
 
 # Anonymisierung (Extract)
