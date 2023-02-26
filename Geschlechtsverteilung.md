@@ -1,8 +1,9 @@
-|Legende||
-|---|---|
-|Gesamtzahlen | =3.036|
-|weiblich|= 1|
-|männlich|=0|
+Legende:
+||Beschriftung|n |
+|---|---|---|
+|männlich|0.0| 1.550 |
+|weiblich|1.0| 1.486 |
+|Gesamtzahlen | | 3.036|
 
 ![image](https://user-images.githubusercontent.com/122606103/219951103-ebbfa1e1-3874-4689-b253-9de16700ea87.png)
 
