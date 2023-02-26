@@ -94,7 +94,7 @@ Die Dokumentation des ETL-Prozesses ist hier zu finden:
   * [Schlüsseltabelle](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ETL-Prozess#schl%C3%BCsseltabelle)
   * [Transitive Abhängigkeiten](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ETL-Prozess#transitive-abh%C3%A4ngigkeiten)
   * [Transformationen](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ETL-Prozess#transformation) 
-* [Link Code ETL]
+* [Link Code ETL](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/Code/ReHealthCo_ETL.ipynb)
 
 Die finale Auswahl der Daten aus dem ETL-Prozess wird im Data Warehouse dargestellt. Die einzelnen Datensätze werden als Dimensionstabelle dargestellt und für eine vereinfachte Analyse in der Faktentabelle zusammengeführt. <br>
 
@@ -114,6 +114,11 @@ Der Code der die Dimensionstabellen zu einer Faktentabelle zusammenführt, ist h
 * [Code Data Warehouse](---) 
 
 Dokumentation der Auswertung 
+
+#### Übersicht des Datenflusses 
+
+![](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/Diagramme/Datenfluss.jpg)
+
 
 ___
 
