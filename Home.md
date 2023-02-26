@@ -7,6 +7,8 @@
 ### Hinweis zur Reproduzierbarkeit
 
 ### Datenflussdiagram
+![Datenfluss](https://user-images.githubusercontent.com/122606103/221395778-43b535f4-c698-4b99-b470-e886e32c1171.jpg)
+
 
 ### Video 
 
