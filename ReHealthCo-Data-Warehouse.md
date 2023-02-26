@@ -13,12 +13,12 @@ subgraph Faktentabelle
 end
   
 subgraph Dimensionstabellen
-  B(WH_patients);
-  C(WH_conditions)
-  D(WH_medication)
-  E(WH_encounters)
+  B(rhcpat_df)
+  C(rhccon_df)
+  D(rhcmed_df)
+  E(rhcenc_df)
 end 
-  
+ 
   B-->A
   C-->A
   D-->A
@@ -31,11 +31,11 @@ title: ER-Modell des Data Warehouse ReHealthCo
 ---
 
 erDiagram
-  patients |o--o{ conditions : has
-  patients |o--o{ medication : has
-  patients |o--o{ encounters : has
+  rhcpat_df |o--o{ rhccon_df : has
+  rhcpat_df |o--o{ rhcmed_df : has
+  rhcpat_df |o--o{ rhcenc_df : has
  
-  patients {
+  rhcpat_df {
     offen offen
     offen offen
     offen offen
@@ -44,7 +44,7 @@ erDiagram
     integer HEALTHCARE_COVERAGE
   }
 
-  conditions {
+  rhccon_df {
     date START
     date STOP
     offen offen
@@ -52,7 +52,7 @@ erDiagram
     string DESCRIPTION
   }
   
-  medication {
+  rhcmed_df {
     offen offen
     string CODE
     string DESCRIPTION
@@ -61,7 +61,7 @@ erDiagram
     string REASONDESCRIPTION
   }
 
-encounters {
+rhcenc_df {
     offen offen
     string Encounterclass
   }
@@ -77,7 +77,7 @@ Die Faktentabelle ist die Zusammenführung der Dimensionstabellen in einer Tabel
 
 In den Dimensionstabellen werden die Daten aus den Relationen aufgeführt, die in die Faktentabelle einfließen. Sie basieren auf einer Auswahl der Relationsschemata der Quelldaten, die benötigt werden um die [Fragestellung](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Fragestellung-und-Hypothesen) zu beantworten.
 
-* [Dimensionstabelle WH_patients](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-WH_patients)
-* [Dimensionstabelle WH_conditions](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-WH_conditions)
-* [Dimensionstabelle WH_medication](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-WH_medication)
-* [Dimensionstabelle WH_encounters](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-WH_encounters)
+* [Dimensionstabelle rhcpat_df](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-WH_patients)
+* [Dimensionstabelle rhccon_df](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-WH_conditions)
+* [Dimensionstabelle rhcmed_df](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-WH_medication)
+* [Dimensionstabelle rhcenc_df](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-WH_encounters)
