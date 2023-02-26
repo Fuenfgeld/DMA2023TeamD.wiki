@@ -15,11 +15,15 @@ Für den ETL-Prozess wurden folgende Relationen aus den Quelldaten für relevant
 
 Die Relationen nach der Pseudonymisierung sind hier aufgelistet:
 
-* [WH_patients](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-WH_patients)
-* [WH_conditions](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-WH_conditions)
-* [WH_medication](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-WH_medication)
-* [WH_encounters](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-WH_encounters) 
+* [rhcpat_df](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-WH_patients)
+* [rhccon_df](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-WH_conditions)
+* [rhcmed_df](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-WH_medication)
+* [rhcenc_df](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-WH_encounters) 
 
+rhcpat_df
+rhccon_df
+rhcmed_df
+rhcenc_df
 
 # Transformation
 Bei dem Transformationsschritt werden die Daten aufgearbeitet um die Fragestelle möglichst genau zu beantworten. Dies erfolgt in den nächsten Schritten:
