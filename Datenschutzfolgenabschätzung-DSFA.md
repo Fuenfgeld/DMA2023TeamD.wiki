@@ -1,17 +1,17 @@
 ## Projekt [ReHealtCo](https://github.com/Fuenfgeld/DMA2023TeamD)
-## Kurzbeschreibung des Projektes:
+### Kurzbeschreibung des Projektes:
 Das Projekt untersucht anhand von Patientendaten eines fiktivem Behandlungszentrums für Patienten mit Asthma, Covid-19 und oder Metabolischem Syndrom  **Zusammenhänge zwischen den entstehenden Kosten und dem Gesundheitszustand** der behandelten Patient:innen. Anhand der erhobenen Daten, Verarbeitungsschritte und Analysen werden einerseits wichtige wirtschaftliche Erkenntnisse für die weitere Betreibung des Behandlungszentrums gewonnen,  als auch Vorhersagen über entstehender Behandlungskosten für Patient:innen ermöglicht.
 
 Durch Datenexport und Transformation wird ein ReHealthCo Datensatz [Faktentabelle](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-ReHealthCo) für die geplanten Analysen zusammengestellt. 
 
 Im Sinne des Art. 35 Abs. 3 DS-GVO ist eine Datenschutzfolgenabschätzung notwendig, da Daten mit hohem Schutzbedarf verarbeitet werden.
 
-## Personenbezogene Daten
+### Verarbeitung personenbezogener Daten
 Zunächst wird auf Patient:innen Stammdaten und Daten zu Beschwerden, Medikation und medizinischen Begegnung im Behandlungszentrum zugegriffen (siehe [Rohdatenbank](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dokumentation-der-Quelldaten#rehealthco-verwendete-rohdaten)). In diesem Schritt werden umfangreich personenbezogene Daten, Daten zur rassische oder ethnische Herkunft und zur eindeutigen Identifizierung einer natürlichen Person sowie Gesundheitsdaten verarbeitet.
 Welche Personenbezogene Daten werden erfasst?
 (Beispiele: Name, Geburtsdatum, Adresse, E-Mail-Adresse, Rufnummer, Passwörter, Rechnungsdaten Gesundheitsdaten, ethnische Daten, Religionszugehörigkeit, Partei- und Gewerkschaftszugehörigkeit, Daten aus dem Sexualleben; Straffälligkeiten sowie Daten über Kinder; genetische und biometrische Daten, Standortdaten)
 
-### Pseudonymisierung und Anonymisierungsschritte
+#### Pseudonymisierung und Anonymisierungsschritte
 Die Patientenidentifikationsnummern werden pseudonymisiert durch Anlage einer Laufenden Nummer [RHC_Pseudonym](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/main/Code/ReHealthCo_ETL.ipynb#scrollTo=O788JFWG51i-). Desweiteren werden durch den ETL-Prozess patientenidentifizierende Daten von der weiteren Verarbeitung ausgeschlossen (vgl. 
 [Code](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/main/Code/ReHealthCo_ETL.ipynb#scrollTo=DZB4M1jL2T0h))
 
