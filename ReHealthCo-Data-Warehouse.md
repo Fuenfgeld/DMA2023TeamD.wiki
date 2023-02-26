@@ -9,7 +9,7 @@ title: Stern-Schema ReHealthCo
 flowchart TD;
 
 subgraph Faktentabelle
-  A[(ReHealthCo)]
+  A[(anonym_rhcpat)]
 end
   
 subgraph Dimensionstabellen
