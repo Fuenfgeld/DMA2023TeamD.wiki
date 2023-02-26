@@ -51,7 +51,7 @@ Im Schritt der Pseudonymisierung wird eine Schlüsseltabelle erstellt. Gleichsam
 |patients |Id |RHC_PSEUDONYM |rhcpat_df |
 |conditions |PATIENT |RHC_PSEUDONYM |rhccon_df |
 |medication |PATIENT |RHC_PSEUDONYM |rhcmed_df |
-|encounters |Id |RHC_PSEUDONYM |rhcenc_df |
+|encounters |PATIENT |RHC_PSEUDONYM |rhcenc_df |
 
 * [Link zum Code der Schlüsseltabelle](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/dev_branch_EDA_Prediction/Code/ReHealthCo_ETL.ipynb#scrollTo=beqWQfYh4sDX)
 
