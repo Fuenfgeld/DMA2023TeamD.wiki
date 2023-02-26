@@ -7,12 +7,10 @@ Durch Datenexport und Transformation wird ein ReHealthCo Datensatz [Faktentabell
 Im Sinne des Art. 35 Abs. 3 DS-GVO ist eine Datenschutzfolgenabschätzung notwendig, da Daten mit hohem Schutzbedarf verarbeitet werden.
 
 ### Verarbeitung personenbezogener Daten
-Zunächst wird auf Patient:innen Stammdaten und Daten zu Beschwerden, Medikation und medizinischen Begegnung im Behandlungszentrum zugegriffen (siehe [Rohdatenbank](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dokumentation-der-Quelldaten#rehealthco-verwendete-rohdaten)). In diesem Schritt werden umfangreich personenbezogene Daten, Daten zur rassische oder ethnische Herkunft und zur eindeutigen Identifizierung einer natürlichen Person sowie Gesundheitsdaten verarbeitet.
-Welche Personenbezogene Daten werden erfasst?
-(Beispiele: Name, Geburtsdatum, Adresse, E-Mail-Adresse, Rufnummer, Passwörter, Rechnungsdaten Gesundheitsdaten, ethnische Daten, Religionszugehörigkeit, Partei- und Gewerkschaftszugehörigkeit, Daten aus dem Sexualleben; Straffälligkeiten sowie Daten über Kinder; genetische und biometrische Daten, Standortdaten)
+Zunächst wird auf Patient:innen Stammdaten und Daten zu Beschwerden, Medikation und medizinischen Begegnung im Behandlungszentrum zugegriffen (siehe [Rohdatenbank](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dokumentation-der-Quelldaten#rehealthco-verwendete-rohdaten)). In diesem Schritt werden umfangreich personenbezogene Daten, Daten zur rassische oder ethnische Herkunft und zur eindeutigen Identifizierung einer natürlichen Person (Name, Geburtsdatum, Adresse, Passnummer, Führerscheinnummer, ethnische Daten, Religionszugehörigkeit) sowie Gesundheitsdaten (Patientenidentifikationsnummer, Beschwerden und Diagnosen, Behandlungszeitpunkte, Behandlungsdauer, verschriebene Medikamente) verarbeitet.
 
 #### Pseudonymisierung und Anonymisierungsschritte
-Die Patientenidentifikationsnummern werden pseudonymisiert durch Anlage einer Laufenden Nummer [RHC_Pseudonym](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/main/Code/ReHealthCo_ETL.ipynb#scrollTo=O788JFWG51i-). Desweiteren werden durch den ETL-Prozess patientenidentifizierende Daten von der weiteren Verarbeitung ausgeschlossen (vgl. 
+Die Patientenidentifikationsnummern werden pseudonymisiert durch Anlage einer Laufenden Nummer [RHC_Pseudonym](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/main/Code/ReHealthCo_ETL.ipynb#scrollTo=O788JFWG51i-). Eine Schlüsseltabelle zue eventuell späteren Rückführung auf den Bezug zur Patientenidentifikationsnummer Des Weiteren werden durch den ETL-Prozess patientenidentifizierende Daten von der weiteren Verarbeitung ausgeschlossen (vgl. 
 [Code](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/main/Code/ReHealthCo_ETL.ipynb#scrollTo=DZB4M1jL2T0h))
 
 ### Zugriffsregelung
