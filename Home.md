@@ -2,7 +2,7 @@
 
 
 
-# **Projekt ReHealthCo** der Gruppe DMA2023TeamD
+# **Projekt ReHealthCo** | Gruppe DMA2023TeamD
 
 _____![](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/Diagramme/Logo.jpg)_____
 
