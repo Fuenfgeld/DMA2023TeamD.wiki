@@ -212,6 +212,7 @@ Folgende Dateien werden erstellt unter Beschreibung der benutzten Datenelemente 
   * [[Tabelle Encounters]]
 * Für die Präzisierung der Diagnosen wird diese Ontologie verwendet:
   * [SNOWMED CT](https://www.snomed.org/) 
+VERSIONIERUNG DER PROGRAMME
 * Auflistung aller relevanten Methoden, Programme, log-files
   * [Google Colaboratory](https://colab.research.google.com/)
   * [Python](https://www.python.org/downloads/)
