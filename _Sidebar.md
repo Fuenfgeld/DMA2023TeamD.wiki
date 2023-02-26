@@ -1,5 +1,4 @@
 # [Home](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Home-%7C-Projekt-ReHealthCo) <br>Projekt "ReHealthCo"
-  * [Einführung](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Home-%7C-Projekt-ReHealthCo#einf%C3%BChrung)
   * [Fragestellung-Erstellung der Hypothese](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Fragestellung-und-Hypothesen)
   * [Projektmanagment](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Projektmanagment)
      * [Projektplan](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Projektmanagment#projektplan)
