@@ -20,10 +20,12 @@ Auf die Rohdaten (hier exemplarisch für Daten eines Krankenhausinformationssyst
 ## Risiken
 Es besteht ein allgemeines Risiko auf Datenverlust durch Diebstahl, bzw. Brute-Force-Angriff auf das Klinikinformationssystem
 
-## Grad des Risikos (laut Risikoanalyse nach Hinweisen des [Bayrischen Landesamt für Datenschutzaufsicht](https://www.lda.bayern.de/de/thema_dsfa.html))
+## Grad des Risikos 
+(laut Risikoanalyse nach Hinweisen des [Bayrischen Landesamt für Datenschutzaufsicht](https://www.lda.bayern.de/de/thema_dsfa.html))
+
 ![image](https://user-images.githubusercontent.com/122606103/221413529-552c73fc-338a-4dc1-8e52-bc1b6fcd1f12.png)
 
-Der Risikograd ist als "normal" einzuschätzen.
+Der Risikograd ist als **"normal"** einzuschätzen.
 
 ## Schutzmaßnahmen
 Das Klinikinformationssystem unterliegt dem allgemein gültigen Sicherheitsstandart. Die involvierten Mitarbeiter werden jährlich verpflichtend zum Thema Datenschutz geschult.
