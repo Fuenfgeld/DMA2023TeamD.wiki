@@ -1,5 +1,5 @@
 ## Projekt [ReHealtCo](https://github.com/Fuenfgeld/DMA2023TeamD)
-## Kurzbeschreibung des Projektes (Zweckbestimmung):
+## Kurzbeschreibung des Projektes:
 Das Projekt untersucht anhand von Patientendaten eines fiktivem Behandlungszentrums für Patienten mit Asthma, Covid-19 und oder Metabolischem Syndrom  **Zusammenhänge zwischen den entstehenden Kosten und dem Gesundheitszustand** der behandelten Patient:innen. Anhand der erhobenen Daten, Verarbeitungsschritte und Analysen werden einerseits wichtige wirtschaftliche Erkenntnisse für die weitere Betreibung des Behandlungszentrums gewonnen,  als auch Vorhersagen über entstehender Behandlungskosten für Patient:innen ermöglicht.
 
 Durch Datenexport und Transformation wird ein ReHealthCo Datensatz [Faktentabelle](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-ReHealthCo) für die geplanten Analysen zusammengestellt. 
