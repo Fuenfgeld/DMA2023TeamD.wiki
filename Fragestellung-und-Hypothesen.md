@@ -1,6 +1,6 @@
 **ReHealthCo-Projekt:** 
 
-untersucht Zusammenhänge zwischen der Investition in Behandlungen und den von Patient:innen selbst in ihre eigene Gesundheit investierten Betrag im Verhältnis zur erreichten Verbesserung ihres Gesundheitszustands. 
+untersucht Zusammenhänge zwischen der Behandlungskosten und Gesundheit.
 
 **Hypothese 1:**
 Je höher die Behandlungskosten insgesamt, desto besser der Gesundheitszustand der Patient:innen.
