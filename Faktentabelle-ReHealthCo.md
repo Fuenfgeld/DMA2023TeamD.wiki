@@ -8,8 +8,8 @@
 || HEALTHCARE_EXPENSES_PAT |INTEGER| Die gesamten Lebenszeitkosten der Gesundheitsfürsorge für den Patienten (d. h. was der Patient bezahlt hat)|[patients](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Tabelle-Patients)|HEALTHCARE_EXPENSES|
 || HEALTHCARE_COVERAGE_PAT |INTEGER| Die gesamten Lebenszeitkosten für Gesundheitsleistungen, die von den Kostenträgern übernommen wurden (d. h. was die Versicherungsgesellschaft bezahlt hat)|[patients](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Tabelle-Patients)|HEALTHCARE_COVERAGE|
 ||DATENBANKART |STRING| Zuordnung zu einer Datenbank: asthma, covid, metabolic|[patients](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Tabelle-Patients), [conditions](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Tabelle-Conditions), [medication](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-WH_medication), [encounters](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Tabelle-Encounters) |-|
-|| LEBENDIG |INTEGER| Todestag des Patienten|[patients](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Tabelle-Patients)|DEATHDATE|
-|| AGE |INTEGER| Geburtstag des Patienten|[patients](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Tabelle-Patients)|BIRTHDATE|
+|| LEBENDIG |INTEGER| Ist der Patient tot (0) oder lebendig (1) |[patients](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Tabelle-Patients)|DEATHDATE|
+|| AGE |INTEGER| Alter des Patienten |[patients](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Tabelle-Patients)|BIRTHDATE|
 || CODE_CON |STRING| Diagnosen Code aus SNOMED-CT |[conditions](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Tabelle-Conditions)| Code |
 || DESC_CON |STRING| Beschreibung der Erkrankung|[conditions](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Tabelle-Conditions)| Description |
 || CONDITIONDAUER | Date <br>(`YYYY-MM-DD`) |Von dem Datum, an dem die Krankheit ggf. behoben wurde, wird das Datum, an dem die Krankheit diagnostiziert wurde, abgezogen|[conditions](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Tabelle-Conditions)| Stop minus Start |
