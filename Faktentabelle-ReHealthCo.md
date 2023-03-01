@@ -12,7 +12,7 @@
 || AGE |INTEGER| Alter des Patienten |[patients](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Tabelle-Patients)|DEATHDATE minus BIRTHDATE|
 || CODE_CON |STRING| Diagnosen Code aus SNOMED-CT |[conditions](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Tabelle-Conditions)| Code |
 || DESC_CON |STRING| Beschreibung der Erkrankung|[conditions](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Tabelle-Conditions)| Description |
-|| CONDITIONDAUER | Date <br>(`YYYY-MM-DD`) |Von dem Datum, an dem die Krankheit ggf. behoben wurde, wird das Datum, an dem die Krankheit diagnostiziert wurde, abgezogen|[conditions](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Tabelle-Conditions)| Stop minus Start |
+|| CONDITIONDAUER | INTEGER |Von dem Datum, an dem die Krankheit ggf. behoben wurde, wird das Datum, an dem die Krankheit diagnostiziert wurde, abgezogen|[conditions](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Tabelle-Conditions)| Stop minus Start |
 || TOTALCOST_MED | Numeric | Die Gesamtkosten des Rezepts, einschließlich aller eingelöster Rezepte |[medication](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-WH_medication)|TotalCost|
 || ENCOUNTERCLASS_ENC |STRING| Die Kategorie der Begegnung, z. B. "ambulant", "Notfall", "stationär", "Krankheit" oder "dringende Behandlung". |[encounters](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Tabelle-Encounters) | EncounterClass |
-|| BEHANDLUNGSDAUER | Date <br>(`YYYY-MM-DD`) |Zeitraum der für die Behandlung des Patienten benötigt wird|[encounters](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Tabelle-Encounters)| Stop minus Start |
+|| BEHANDLUNGSDAUER | INTEGER |Zeitraum der für die Behandlung des Patienten benötigt wird|[encounters](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Tabelle-Encounters)| Stop minus Start |
