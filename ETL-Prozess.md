@@ -32,6 +32,10 @@ Zunächst wurden die Pandas DataFrames 'rhcpat_df', 'rhccon_df', rhcmed_df' und 
 
 Die folgenden Transformationsschritte erfolgen unter der Verwendung der Pandas DataFrames.
 
+Im ersten Schritt wird das Geschlecht des Patienten in der Spalte 'GENDER' von einem String in ein Integer umgewandelt. Dazu wird F (female) zu 1 und M (male) zu 0.
+
+* [Link zum Code GENDER](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/main/Code/ReHealthCo_ETL.ipynb#scrollTo=3rF_QCN60eIN)
+
 In der Relation 'patients' wird während der Transformation die Spalte 'LEBENDIG' eingefügt. Dabei erhalten alle Patienten mit einem Todesdatum die Zahl 0 und alle Patienten ohne Todesdatum die Zahl 1. <br>
 * [Link zum Code LEBENDIG](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/dev_branch_EDA_Prediction/Code/ReHealthCo_ETL.ipynb#scrollTo=qtfq5OYq3uxu) <br>
 
