@@ -117,7 +117,7 @@ Dokumentation der Auswertung
 
 #### Übersicht des Datenflusses 
 
-![](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/Diagramme/Datenfluss_V2.png)
+![](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/Diagramme/Datenfluss_V3_300.png)
 
 
 ___
