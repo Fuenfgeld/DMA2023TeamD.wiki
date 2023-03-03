@@ -12,20 +12,9 @@
 
  - **3.2** [Datenspeicherung und Datenzugriff](#32-datenspeicherung-und-datenzugriff)
 
-   - **3.2.1** _[Datenorganisation inklusive Versionierung](#321-datenorganisation-inklusive-versionierung)_
-
-   - **3.2.2** _[Datenerhaltung (inkl. Speicherung und Backup)](#322-datenerhaltung-inkl-speicherung-und-backup)_
-
-   - **3.2.3** _[Zugriffssicherheit](#323-zugriffssicherheit)_
-
  - **3.3** [Datendokumentation und Metadaten erstellen](#33-datendokumentation-und-metadaten-erstellen)
 
  - **3.4** [Data Sharing](#34-data-sharing)
-
-    - **3.4.1** _[Publikation, Verfügbarmachung der Daten](#341-publikation-verfügbarmachung-der-daten)_
-
-    - **3.4.2** _[Langzeitarchivierung](#342-langzeitarchivierung)_
-
 
 
 
@@ -124,7 +113,7 @@ Der Code der die Dimensionstabellen zu einer Faktentabelle zusammenführt, ist h
 
 ### **3.2 Datenspeicherung und Datenzugriff**
 
-#### Zugriff
+#### **Zugriff**
 
 In diesem Projekt kann zwischen nur internen zugänglichen Daten und externen Daten unterschieden werden. Bei dein Daten, die der Öffentlichkeit nicht zugänglich sind, handelt es sich um Patientendaten, deren Veröffentlichung durch die DSGVO geschützt ist. Zugriff auf die internen Daten haben lediglich der Projektleiter und die [Verantwortlichen](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Datenmanagementplan-%28basierend-auf-FAIR-Kriterien%29#2-verantwortlichkeiten-kontaktdaten) für das Projekt.
 
@@ -139,7 +128,7 @@ Folgende Daten sind öffentlich zugänglich:
 * [Faktentabelle anonym_rhcpat.csv](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/csv_data/anonym_rhcpat.csv)
 * [Link zu Metadatenschema der Faktentabelle](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-ReHealthCo)
 
-#### Speicherung
+#### **Speicherung**
 
 Die Quelldaten (.csv files) und die Dimensionstabellen werden in einem internen Google-Drive gespeichert. Der Zugriff auf den Master-Code und die Faktentabelle wird über dieses GitHub Repositorium ermöglicht. 
 
@@ -152,7 +141,7 @@ Ablage der Faktentabelle in GitHub:
 * [Faktentabelle]
 
 
-#### **3.2.1 Datenorganisation inklusive Versionierung**
+#### **Datenorganisation inklusive Versionierung**
 
 * Die Ordnerstruktur ist wie in 3.1 einsehbar klar hierarchisch organisiert.
 
@@ -166,7 +155,7 @@ Ablage der Faktentabelle in GitHub:
 |Grafiken |? |Google-Drive, GitHub-Repositorium |GitHub-Repositorium |
 
 
-#### **3.2.2 Datenerhaltung (inkl. Speicherung und Backup)**
+#### **Datenerhaltung (inkl. Speicherung und Backup)**
 
 Die Quelldaten liegen vorerst gespeichert im .csv Format auf dem Google-Drive vor.
 
@@ -175,7 +164,7 @@ Die Quelldaten liegen vorerst gespeichert im .csv Format auf dem Google-Drive vo
 * Speicherung und Backup Google Drive durch Google, GitHub durch Projektbeteiligte
 
 
-#### **3.4.2 Langzeitarchivierung**
+#### **Langzeitarchivierung**
 
 * Wie in den Regeln zur guten wissenschaftlichen Praxis der DFG vorgesehen, werden die Forschungsdaten für mind. 10 Jahre archiviert. Die Langzeitarchivierung erfolgt über dieses GitHub Repositorium. Zusätzlich werden die Projektergebnisse und alle relevanten Forschungsdaten für 10 Jahre im Google Drive abgelegt.
 Die zu erwartende Gesamtgröße beträgt maximal xx GB.
@@ -186,7 +175,7 @@ Die noch noch nicht anonymisierten Quelldaten werden dauerhaft im Google-Drive g
 
 * Öffentliche Daten: Patienten sind anonym - Pseudonym verwendet
 
-#### **3.2.3 Zugriffssicherheit**
+#### **Zugriffssicherheit**
 
 Die Quelldaten sowie die Dimensionstabellen sind nur für die [Verantwortlichen](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Datenmanagementplan-%28basierend-auf-FAIR-Kriterien%29/_edit#2-verantwortlichkeiten-kontaktdaten) einsehbar und liegen in einem Google Drive. Der Drive ist nur für die [Verantwortlichen](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Datenmanagementplan-%28basierend-auf-FAIR-Kriterien%29/_edit#2-verantwortlichkeiten-kontaktdaten) über den persönlichen Google Account der mit einem individuellen Passwort geschützt ist zugänglich. Nach der [Pseudonymisierung](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ETL-Prozess#pseudonymisierung) sind die Patientendaten in Form der Faktentabelle öffentlich zugänglich.
 
@@ -215,7 +204,7 @@ VERSIONIERUNG DER PROGRAMME
 
 ### **3.4 Data Sharing**
 
-#### **3.4.1 Publikation, Verfügbarmachung der Daten**
+#### **Publikation, Verfügbarmachung der Daten**
 
 * Alle Daten werden verfügbar gemacht. Aber es wird verschiedene Zugriffslevel geben. Anonymisierte Daten sind offen verfügbar. Sensitive Daten sind nicht öffentlich zugänglich aufgrund des Datenschutzgesetzes. Zugang kann beantragt werden über Dr. med. Sabine Sayegh-Jodehl, Tatjana Groß, Jan Eric Schoberer.
 
