@@ -140,13 +140,14 @@ In diesem Projekt kann zwischen nur internen zugänglichen Daten und externen Da
 
 Bei folgenden Dateien handelt es sich um nur intern zugängliche Daten:
 
-* [Quelldaten] 
-* [Dimensionstabellen] 
+* [Quelldaten, Link zu Metadaten](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dokumentation-der-Quelldaten)
+* [Dimensionstabellen, Link zu Metadaten](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ReHealthCo-Data-Warehouse#dimensionstabellen)
 
 Folgende Daten sind öffentlich zugänglich:
 
-* [Master-Code]
-* [Faktentabelle]
+* [Master-Code](https://github.com/Fuenfgeld/DMA2023TeamD/tree/main/Code)
+* [Faktentabelle anonym_rhcpat.csv](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/csv_data/anonym_rhcpat.csv)
+* [Link zu Metadatenschema der Faktentabelle](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-ReHealthCo)
 
 #### Speicherung
 
