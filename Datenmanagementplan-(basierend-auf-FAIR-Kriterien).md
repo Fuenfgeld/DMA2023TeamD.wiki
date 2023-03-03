@@ -122,11 +122,6 @@ Der Code der die Dimensionstabellen zu einer Faktentabelle zusammenführt, ist h
 Dokumentation der Auswertung 
 
 ___
-#### Übersicht des Datenflusses 
-
-![](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/Diagramme/Datenfluss_V3_300.png)
-
-
 * Die Forschungsdaten werden erfasst über ???GOOGLE COLAB???
 
 Datenspeicherung (Drive) und Datenverfügbarkeit
