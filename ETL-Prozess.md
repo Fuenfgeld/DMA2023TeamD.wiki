@@ -13,17 +13,13 @@ Für den ETL-Prozess wurden folgende Relationen aus den Quelldaten für relevant
 * [medication](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Tabelle-Medications)
 * [encounters](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Tabelle-Encounters) 
 
-Die Relationen nach der Pseudonymisierung sind hier aufgelistet:
+Die transformierten Dimensionstabellen befindet sich hier:
 
-* [rhcpat_df](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-WH_patients)
-* [rhccon_df](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-WH_conditions)
-* [rhcmed_df](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-WH_medication)
-* [rhcenc_df](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-WH_encounters) 
+* [Dimensionstabelle rhcpat_df](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-rhcpat_df)
+* [Dimensionstabelle rhccon_df](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-rhccon_df)
+* [Dimensionstabelle rhcmed_df](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-rhcmed_df)
+* [Dimensionstabelle rhcenc_df](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-rhcenc_df)
 
-rhcpat_df
-rhccon_df
-rhcmed_df
-rhcenc_df
 
 # Transformation
 Bei dem Transformationsschritt werden die Daten aufgearbeitet um die Fragestelle möglichst genau zu beantworten. Dies erfolgt in den nächsten Schritten:
