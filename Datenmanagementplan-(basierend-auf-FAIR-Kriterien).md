@@ -119,18 +119,8 @@ Der Code der die Dimensionstabellen zu einer Faktentabelle zusammenführt, ist h
 
 * [Code Data Warehouse](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/main/Code/ReHealthCo_ETL.ipynb#scrollTo=z3FN0qX3jmul) 
 
-Dokumentation der Auswertung 
+!!! Dokumentation der Auswertung 
 
-___
-* Die Forschungsdaten werden erfasst über ???GOOGLE COLAB???
-
-Datenspeicherung (Drive) und Datenverfügbarkeit
-
-Die DSFO Art.35 Risiko für Rechte und Freiheiten der Patienten Gesundheitsdaten abhanden kommen Datenschutzrechtliche Betrachtung Datenschutzbeauftragte
-(Da es sich um synthetische Patientendaten handelt, ist es nicht notwendig, dass Einverständniserklärungen der Patienten eingeholt werden.) Bei realen Patienten muss sonst darauf geachtet werden, dass ???DIE DATEN ANONYMISIERT VORLIEGEN UND SICH AN DIE DSGVO GEHALTEN WIRD??? - WIRD NOCH BEARBEITET. 
-
-???Die statistische Analyse erfolgt mit Pandas colab python 
-___
 
 ### **3.2 Datenspeicherung und Datenzugriff**
 
