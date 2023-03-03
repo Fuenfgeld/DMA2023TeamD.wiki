@@ -67,6 +67,12 @@ Das Projekt ReHealthCo fokussiert sich auf mögliche Zusammenhänge zwischen ent
 
 ## **3. Datenmanagement**
 
+### Übersicht des Datenflusses 
+
+Das folgende Schema stellt dar, wie die Daten bearbeitet und dokumentiert wurden. Auf die einzelnen Schritte die im Schema dargestellt werden wird im Anschluss weiter eingegangen.
+
+![](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/Diagramme/Datenfluss_V3_300.png)
+
 ### **3.1 Datenerhebung (Daten generieren und bearbeiten)**
 
 Den Ursprung der Daten, anhand welcher die Fragestellung analysiert werden soll, bilden synthetische Patientendaten. Diese werden vom Synthea<sup>TM</sup> bezogen. In Synthea<sup>TM</sup> werden synthetische Patientendaten generiert. welche die vollständige Anamnese der Patienten darstellen soll. Eine genaue Beschreibung der Stammdaten kann im Wiki von [Synthea<sup>TM</sup>](https://github.com/synthetichealth/synthea/wiki) eingesehen werden.
@@ -115,12 +121,11 @@ Der Code der die Dimensionstabellen zu einer Faktentabelle zusammenführt, ist h
 
 Dokumentation der Auswertung 
 
+___
 #### Übersicht des Datenflusses 
 
 ![](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/Diagramme/Datenfluss_V3_300.png)
 
-
-___
 
 * Die Forschungsdaten werden erfasst über ???GOOGLE COLAB???
 
