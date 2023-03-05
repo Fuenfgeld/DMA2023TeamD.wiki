@@ -62,5 +62,5 @@ sql_table["patients"] = """CREATE TABLE IF NOT EXISTS patients (
                        );"""
 
 ```
-[Link to Code](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/Dateien/sql_create.txt)
+[[Link zum Code, der die Relation Patients aus den Datenbank Asthma Covid19 und Metabolic_Syndrom_Disease einließt]](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/main/Code/ReHealthCo_Rohdatenbank.ipynb#scrollTo=1iMcFG-majPK)
 
