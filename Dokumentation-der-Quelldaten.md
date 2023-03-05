@@ -21,28 +21,60 @@ title: ER-Modell des Data Warehouse ReHealthCo, bestehend aus Dimensionstabellen
 
 erDiagram
   Patients |o--o{ Conditions : has
-  Patients |o--o{ Medication : has
+  Patients |o--o{ Medications : has
   Patients |o--o{ Encounters : has
  
   Patients {
     UUID Id_KEY  
-    DATE B
-    integer HEALTHCARE_EXPENSES_PAT
-    integer HEALTHCARE_COVERAGE_PAT
-    integer LEBENDIG
-    integer AGE
+    Date BIRTHDATE
+    Date DEATHDATE
+    STRING SSN
+    STRING DRIVERS
+    STRING PASSPORT
+    STRING PREFIX
+    STRING FIRST
+    STRING LAST
+    STRING SUFFIX
+    STRING MAIDEN
+    STRING MARITAL
+    STRING RACE
+    STRING ETHNICITY
+    STRING GENDER
+    STRING BIRTHPLACE
+    STRING ADDRESS
+    STRING CITY
+    STRING STATE
+    STRING COUNTRY
+    STRING ZIP
+    NUMERIC LAT
+    NUMERIC LON
+    NUMERIC HEALTHCARE_EXPENSES
+    NUMERIC HEALTHCARE_COVERAGE
   }
 
   Conditions {
-    integer RHC_PSEUDONYM 
-    string CODE_CON
-    string DESC_CON
-    integer CONDITIONDAUER
+    Date START
+    Date STOP
+    UUID PATIENT_FOREIGNKEY
+    UUID ENCOUNTER_FOREIGNKEY
+    STRING CODE
+    STRING DESCRIPTION
   }
   
-  Medication {
-    integer RHC_PSEUDONYM
-    numeric TOTALCOST_MED
+  Medications {
+    Date START
+    Date STOP
+    UUID PATIENT_FOREIGNKEY
+    UUID PAYER_FOREIGNKEY
+    UUID ENCOUNTER_FOREIGNKEY
+    STRING CODE
+    STRING DESCRIPTION
+    NUMERIC BASE_COST
+    NUMERIC PAYER_COVERAGE
+    NUMERIC DISPENSES
+    NUMERIC TOTALCOST
+    STRING REASONCODE
+    STRING RESASONDESCRIPTION
   }
 
   Encounters {
