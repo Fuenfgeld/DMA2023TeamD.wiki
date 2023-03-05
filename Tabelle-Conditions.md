@@ -11,4 +11,6 @@ Die **Tabelle Conditions** enthält die folgenden Spalten:
 | | Description | STRING | Beschreibung der Erkrankung|
 
 ### SQL-Statements zur Herstellung der Tabelle Conditions in der Rohdatenbank
-[Link zum Code, der die Relation Conditions aus den Datenbank Asthma Covid19 und Metabolic_Syndrom_Disease einließt](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/main/Code/ReHealthCo_Rohdatenbank.ipynb#scrollTo=VfM3ll_Wats7)
+
+### Link zum Code, der die Relation Conditions aus den Datenbank Asthma Covid19 und Metabolic_Syndrom_Disease einließt
+* [Code](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/main/Code/ReHealthCo_Rohdatenbank.ipynb#scrollTo=VfM3ll_Wats7)
