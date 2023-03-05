@@ -233,6 +233,7 @@ Die Verfügbarmachung und Bereitstellung des [Codes] und des [Data Warehouse] er
 
 * [Fuenfgeld/DMA2023TeamD](https://github.com/Fuenfgeld/DMA2023TeamD)
 
-* Lizenztyp: Apache Lizenz (Alternativen: MIT-Lizens, Creative Commons Lizens) 
+* Lizenztyp des Code: Apache Lizenz (Alternativen: MIT-Lizens, Creative Commons Lizens) 
+  * [Link zur Lizens](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/LICENSE)
 
 * Urheberrechte: Dr. med. Sabine Sayegh-Jodehl, Tatjana Groß, Jan Eric Schoberer
