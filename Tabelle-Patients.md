@@ -25,10 +25,10 @@ Die **Tabelle Patients** enthält die Stammdaten zu den im Behandlungszentrum be
 ||STATE |STRING| Staat des Wohnortes|||||
 ||COUNTRY |STRING| Land des Wohnortes |||||
 ||ZIP |STRING| POSTLEITZAHL||||||
-||LAT |INTEGER| Breitengrad der Adresse des Patienten |||||
-||LON |INTEGER| Längengrad der Adresse des Patienten|||||
-||HEALTHCARE_EXPENSES| INTEGER| Die gesamten Lebenszeitkosten der Gesundheitsfürsorge für den Patienten (d. h. was der Patient bezahlt hat) |||||
-||HEALTHCARE_COVERAGE| INTEGER| Die gesamten Lebenszeitkosten für Gesundheitsleistungen, die von den Kostenträgern übernommen wurden (d. h. was die Versicherungsgesellschaft bezahlt hat) ||||||
+||LAT |NUMERIC| Breitengrad der Adresse des Patienten |||||
+||LON |NUMERIC| Längengrad der Adresse des Patienten|||||
+||HEALTHCARE_EXPENSES|NUMERIC| Die gesamten Lebenszeitkosten der Gesundheitsfürsorge für den Patienten (d. h. was der Patient bezahlt hat) |||||
+||HEALTHCARE_COVERAGE|NUMERIC| Die gesamten Lebenszeitkosten für Gesundheitsleistungen, die von den Kostenträgern übernommen wurden (d. h. was die Versicherungsgesellschaft bezahlt hat) ||||||
 
 ### SQL-Statments zur Herstellung einer Patients Tabelle
 
