@@ -62,6 +62,6 @@ sql_table["patients"] = """CREATE TABLE IF NOT EXISTS patients (
                        );"""
 
 ```
-### Link zum Code, der die Relation Conditions aus den Datenbank Asthma Covid19 und Metabolic_Syndrom_Disease einließt
+### Link zum Code, der die Relation Patients aus den Datenbank Asthma Covid19 und Metabolic_Syndrom_Disease einließt
 * [Code](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/main/Code/ReHealthCo_Rohdatenbank.ipynb#scrollTo=1iMcFG-majPK)
 
