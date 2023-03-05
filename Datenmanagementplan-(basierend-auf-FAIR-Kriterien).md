@@ -138,7 +138,7 @@ Ablage des Master-Codes in GitHub:
 
 Ablage der Faktentabelle in GitHub:
 
-* [Faktentabelle]
+* [Faktentabelle](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/csv_data/anonym_rhcpat.csv)
 
 
 #### **Datenorganisation inklusive Versionierung**
@@ -147,7 +147,7 @@ Ablage der Faktentabelle in GitHub:
 
 * Die Versionierung aller Daten wir über die Vorgegebene Struktur von GitHub durchgeführt. Dabei wird in der Regel auf das Issue verwiesen, welches bearbeitet wird, und im Anschluss eine kurze Beschreibung der Änderung vorgenommen. <br>
 
-|Daten |Format |Aufbewahrt in |Verfügbargemacht über |
+|Daten |Format |Aufbewahrt in |Verfügbargemacht für |
 |:-|:-|:-|:-|
 |Quelldaten |.csv |Google-Drive |Zugang nur intern |
 |RHC-Datenbank |.csv; .db |Google-Drive |Zugang nur intern |
@@ -167,7 +167,7 @@ Die Quelldaten liegen vorerst gespeichert im .csv Format auf dem Google-Drive vo
 #### **Langzeitarchivierung**
 
 * Wie in den Regeln zur guten wissenschaftlichen Praxis der DFG vorgesehen, werden die Forschungsdaten für mind. 10 Jahre archiviert. Die Langzeitarchivierung erfolgt über dieses GitHub Repositorium. Zusätzlich werden die Projektergebnisse und alle relevanten Forschungsdaten für 10 Jahre im Google Drive abgelegt.
-Die zu erwartende Gesamtgröße beträgt maximal xx GB.
+Die zu erwartende Gesamtgröße beträgt maximal 10 GB.
 
 * Zusätzlich wird der Code so wie alle Datenbanken im internen Google Drive abgelegt.
 
@@ -192,13 +192,29 @@ Folgende Dateien werden erstellt unter Beschreibung der benutzten Datenelemente 
   * [[Tabelle Encounters]]
 * Für die Präzisierung der Diagnosen wird diese Ontologie verwendet:
   * [SNOWMED CT](https://www.snomed.org/) 
-VERSIONIERUNG DER PROGRAMME
 * Auflistung aller relevanten Methoden, Programme, log-files
   * [Google Colaboratory](https://colab.research.google.com/)
   * [Python](https://www.python.org/downloads/)
   * [GitHub](https://github.com/)
-  * [SQLite online](https://sqliteonline.com/)
-  * [Mermaid](https://mermaid.js.org/intro/)
+  * [SQLite3 online](https://sqliteonline.com/)
+  * [Mermaid](https://mermaid.js.org/intro/) 
+
+#### Versionierung des Codes
+##### [Rohdatenbank](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/Code/ReHealthCo_Rohdatenbank.ipynb) und [ETL-Prozess](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/Code/ReHealthCo_ETL.ipynb)
+|Werkzeug|Version|
+|:-|:-|
+|Python|3.8.10 Serial No. 0|
+|Pandas|1.3.5|
+|csv.|1.0|
+
+##### [EDA-Prozess](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/Code/ReHealthCo_EDA.ipynb) und [Prediction-Prozess](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/Code/ReHealthCo_EDA.ipynb)
+|Werkzeug|Version|
+|:-|:-|
+|Python|3.8.10 Serial No. 0|
+|Pandas|1.3.5|
+|csv.|1.0|
+|seaborn|0.11.2|
+
 * Auflistung der Ergebnisdateien
 
 
