@@ -110,9 +110,9 @@ Der Code der die Dimensionstabellen zu einer Faktentabelle zusammenführt, ist h
 
 Nachdem die benötigten Daten im ETL-Prozess in einer Faktentabelle zusammengefasst wurden, werden sie anhand des EDA-Prozess und Prediction-Prozess analysiert. Die Ergebnisse der Analyse werden in diesem Wiki unter 'Analysen und Ergebnisse' zusammengefasst.
 
-* [Code: EDA-Prozess](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/Code/ReHealthCo_EDA.ipynb) 
-* [Code: Prediction-Prozess](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/Code/ReHealthCo_EDA.ipynb)
-* [Wiki: Analysen und Ergebnisse](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Analysen-und-Ergebnisse)
+* [Code EDA-Prozess](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/Code/ReHealthCo_EDA.ipynb) 
+* [Code Prediction-Prozess](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/Code/ReHealthCo_EDA.ipynb)
+* [Wiki Analysen und Ergebnisse](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Analysen-und-Ergebnisse)
 
 !!! Dokumentation der Archivierung
 
