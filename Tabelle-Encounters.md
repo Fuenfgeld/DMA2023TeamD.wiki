@@ -21,4 +21,7 @@ Die **Tabelle Encounters** enthält Informationen über Begegnungen der Patient:
 
 
 ### SQL-Statements zur Herstellung der Tabelle Encounters in der Rohdatenbank
-[Link zum Code](---)
+
+### Link zum Code, der die Relation Conditions aus den Datenbank Asthma Covid19 und Metabolic_Syndrom_Disease einließt
+* [Code](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/main/Code/ReHealthCo_Rohdatenbank.ipynb#scrollTo=ioHW41SabnCE)
+
