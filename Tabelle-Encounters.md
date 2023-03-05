@@ -3,7 +3,7 @@ Die **Tabelle Encounters** enthält Informationen über Begegnungen der Patient:
 
 |   | Bezeichnung  | Datentyp | Inhaltsbeschreibung | Link zur verbundenen Tabellen |Index | Index Name | Index Typ | 
 |---| ------------ | -------- | ------------------- | ------------------- |------| --------- |------------ |
-| :key: | PATIENTS | UUID | Primärschlüssel. Eindeutiger Identifikator der Begegnung |
+| :key: | Id | UUID | Primärschlüssel. Eindeutiger Identifikator der Begegnung |
 | | Start | iso8601 UTC Date (`yyyy-MM-dd'T'HH:mm'Z'`) | Das Datum und die Uhrzeit des Beginns der Begegnung |
 | | Stop | iso8601 UTC Date (`yyyy-MM-dd'T'HH:mm'Z'`) | Datum und Uhrzeit des Abschlusses der Begegnung |
 | :old_key: | Patient | UUID | Fremdschlüssel zum Patienten | [Tabelle Patients](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Tabelle-Patients)|
