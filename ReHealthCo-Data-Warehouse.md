@@ -27,7 +27,7 @@ end
 
 ```mermaid
 ---
-title: ER-Modell des Data Warehouse ReHealthCo
+title: ER-Modell des Data Warehouse ReHealthCo, bestehend aus Dimensionstabellen
 ---
 
 erDiagram
@@ -36,34 +36,30 @@ erDiagram
   rhcpat_df |o--o{ rhcenc_df : has
  
   rhcpat_df {
-    offen offen
-    offen offen
-    offen offen
-    string GENDER
-    integer HEALTHCARE_EXPANSES
-    integer HEALTHCARE_COVERAGE
+    integer RHC_PSEUDONYM 
+    integer GENDER_PAT
+    integer HEALTHCARE_EXPENSES_PAT
+    integer HEALTHCARE_COVERAGE_PAT
+    integer LEBENDIG
+    integer AGE
   }
 
   rhccon_df {
-    date START
-    date STOP
-    offen offen
-    string CODE
-    string DESCRIPTION
+    integer RHC_PSEUDONYM 
+    string CODE_CON
+    string DESC_CON
+    integer CONDITIONDAUER
   }
   
   rhcmed_df {
-    offen offen
-    string CODE
-    string DESCRIPTION
-    numeric TOTALCOST
-    string REASONCODE
-    string REASONDESCRIPTION
+    integer RHC_PSEUDONYM
+    numeric TOTALCOST_MED
   }
 
 rhcenc_df {
-    offen offen
-    string Encounterclass
+    integer RHC_PSEUDONYM
+    string ENCOUNTERCLASS_ENC
+    integer BEHANDLUNGSDAUER
   }
 ```
 
