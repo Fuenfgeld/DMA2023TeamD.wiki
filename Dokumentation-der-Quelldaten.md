@@ -14,6 +14,44 @@ Exemplarisch wird hier das Relationsschema für die COVID 19 Datenbank gezeigt:
  
 ![Datenbankschema COVID 19](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/Diagramme/Datenbankschema_Rohdatenbank.drawio.svg)
 
+```mermaid
+---
+title: ER-Modell des Data Warehouse ReHealthCo, bestehend aus Dimensionstabellen
+---
+
+erDiagram
+  Patients |o--o{ Conditions : has
+  Patients |o--o{ Medication : has
+  Patients |o--o{ Encounters : has
+ 
+  Patients {
+    UUID Id_KEY  
+    DATE B
+    integer HEALTHCARE_EXPENSES_PAT
+    integer HEALTHCARE_COVERAGE_PAT
+    integer LEBENDIG
+    integer AGE
+  }
+
+  Conditions {
+    integer RHC_PSEUDONYM 
+    string CODE_CON
+    string DESC_CON
+    integer CONDITIONDAUER
+  }
+  
+  Medication {
+    integer RHC_PSEUDONYM
+    numeric TOTALCOST_MED
+  }
+
+  Encounters {
+    integer RHC_PSEUDONYM
+    string ENCOUNTERCLASS_ENC
+    integer BEHANDLUNGSDAUER
+  }
+```
+
 Eine ausführliche **Beschreibung der Stammdaten** findet sich unter folgenden Links:
 [[Tabelle Patients]], [[Tabelle Conditions]], [[Tabelle Medications]], [[Tabelle Encounters]]
 
