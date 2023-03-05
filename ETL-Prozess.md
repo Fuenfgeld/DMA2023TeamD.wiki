@@ -117,8 +117,8 @@ classDiagram
 # Extraktion
 Bei der Extraktion wird eine Auswahl an Spalten aus der Faktentabelle getroffen, die für die Beantwortung der Fragestellung notwendig sind. Dabei ist es besonders wichtig, dass alle Spalten die die Anonymität der Patienten gefährden entfernt werden. Zurück bleibt die bereinigte Faktentabelle aufgrund welcher die statistische Auswertung erfolgt.
 
-* [Link zur Faktentabelle](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Daten-die-bei-der-Extraktion-entfernt-werden)
-* [Link zu Attributen die im Zuge der Extraktion entfernt werden](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Anonymisiertung-(Extraction))
+* [Link zu den Metadaten der Faktentabelle](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-anonym_rhcpat.csv)
+* [Link zu Attributen die im Zuge der Extraktion entfernt werden](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Daten-die-bei-der-Extraktion-entfernt-werden)
 
 
 
