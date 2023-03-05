@@ -18,5 +18,7 @@ Die **Tabelle Medications** enthält die folgenden Spalten:
 | | ReasonDescription | String | Beschreibung des Codes der Verschreibungsursache|
 
 
-### SQL-Statements zur Herstellung der Tabelle Medications in der Rohdatenbank
-[Link zum Code](---)
+### SQL-Statements zur Herstellung der Tabelle Medication in der Rohdatenbank
+
+### Link zum Code, der die Relation Medication aus den Datenbank Asthma Covid19 und Metabolic_Syndrom_Disease einließt
+* [Code](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/main/Code/ReHealthCo_Rohdatenbank.ipynb#scrollTo=lWYbSmp_bZ-_)
