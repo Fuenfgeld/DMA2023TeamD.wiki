@@ -67,7 +67,7 @@ rhcenc_df {
 
 Die Faktentabelle ist die Zusammenführung der Dimensionstabellen in einer Tabelle. Dabei wird die Normalisierung vernachlässigt, um die Lesbarkeit der Daten zu optimieren. Dies vereinfacht die Auswertung der Daten.
 
-* [Faktentabelle ReHealthCo](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-ReHealthCo)
+* [Faktentabelle ReHealthCo](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-anonym_rhcpat.csv)
 
 # Dimensionstabellen: 
 
