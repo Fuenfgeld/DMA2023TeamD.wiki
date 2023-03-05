@@ -131,7 +131,7 @@ Folgende Daten sind öffentlich zugänglich:
 
 * [Master-Code](https://github.com/Fuenfgeld/DMA2023TeamD/tree/main/Code)
 * [Faktentabelle anonym_rhcpat.csv](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/csv_data/anonym_rhcpat.csv)
-* [Link zu Metadatenschema der Faktentabelle](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-ReHealthCo)
+* [Link zu Metadatenschema der Faktentabelle](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Faktentabelle-anonym_rhcpat.csv)
 
 #### **Speicherung**
 
