@@ -237,7 +237,7 @@ Folgende Dateien werden erstellt unter Beschreibung der benutzten Datenelemente 
 
 * Alle Daten werden verfügbar gemacht. Aber es wird verschiedene Zugriffslevel geben. Anonymisierte Daten sind offen verfügbar. Sensitive Daten sind nicht öffentlich zugänglich aufgrund des Datenschutzgesetzes. Zugang kann beantragt werden über Dr. med. Sabine Sayegh-Jodehl, Tatjana Groß, Jan Eric Schoberer.
 
-Die Verfügbarmachung und Bereitstellung des [Codes] und des [Data Warehouse] erfolgt über dieses Repositorium:
+Die Verfügbarmachung und Bereitstellung des [Codes](https://github.com/Fuenfgeld/DMA2023TeamD/tree/main/Code) und des [Data Warehouse](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ReHealthCo-Data-Warehouse) erfolgt über dieses Repositorium:
 
 * [Fuenfgeld/DMA2023TeamD](https://github.com/Fuenfgeld/DMA2023TeamD)
 
