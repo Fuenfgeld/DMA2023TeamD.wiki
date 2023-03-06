@@ -6,6 +6,6 @@ Eine Korrelation bezieht sich auf eine statistische Beziehung zwischen zwei Vari
 
 [Codelink](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/main/Code/ReHealthCo_EDA.ipynb#scrollTo=GDUTS3q4qyYg&line=1&uniqifier=1)
 
-![image](https://user-images.githubusercontent.com/122723302/222553790-efd2d412-bad6-4cc3-a9ec-37938dddcbfd.png)
+![image](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/Diagramme/HEATMAP.png)
 
 [Zurück](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Analysen-und-Ergebnisse)
