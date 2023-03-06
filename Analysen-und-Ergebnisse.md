@@ -15,6 +15,10 @@
  * [Kombinierte Korrelationen aller Parameter](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Kombinierte-Korrelationen-aller-Parameter)
 
 ### Das Vorhersagemodell 
-Das Vorhersagemodell hat ergeben, dass es für einen Mann im Alter von 40 Jhren mit einer Erkrankungsdiagnose zu 75% wahrscheinlich ist, dass er ca. 500.000$ Gesundheitskosten aufwenden muß. Für eine Frau gleichen Alters wären es ca. 750.000 $.
+Nach eingehender Betrachtung der Daten und der Ergebnisse wurden mit Unterstützung von [scikit-learn](https://scikit-learn.org/stable/tutorial/machine_learning_map/index.html) passende Machine learning modelle ausgewählt. Diese Modelle wurden, nach [Training](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/main/Code/ReHealthCo_Prediction.ipynb#scrollTo=jMTuBEG-pzAt&line=3&uniqifier=1) auf Testdaten, auf [Prediktionsdaten](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/main/Code/ReHealthCo_Prediction.ipynb#scrollTo=C6x-nXvhzTkw&line=2&uniqifier=1) angewendet. Abschließend wurde das vorhergesagte Ergebnis mit den Originaldaten [verglichen](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/main/Code/ReHealthCo_Prediction.ipynb#scrollTo=C6x-nXvhzTkw&line=2&uniqifier=1) und beurteilt wie sehr der vorhergesagte Wert vom Originalwert abweicht.
+
+Für unsere Daten haben wir uns für die scikit-learn-estimators ["LinearRegression"](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LinearRegression.html), ["ElasticNet"](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.ElasticNet.html) und ["RandomForestRegressor"](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestRegressor.html) entschieden.
+
+Das Vorhersagemodell hat beispielsweise ergeben, dass es für einen Mann im Alter von 40 Jhren mit einer Erkrankungsdiagnose zu 75% wahrscheinlich ist, dass er ca. 500.000$ Gesundheitskosten aufwenden muß. Für eine Frau gleichen Alters wären es ca. 750.000 $.
 
 [Codelink](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/main/Code/ReHealthCo_Prediction.ipynb#scrollTo=Ca-1Et3QXc9D)
