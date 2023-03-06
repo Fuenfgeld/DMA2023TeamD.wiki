@@ -45,6 +45,7 @@
  * [Behandlungskosten über das Alter](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Behandlungskosten-%C3%BCber-das-Alter)
  * [Kosten für Medikamente je Alter](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Kosten-f%C3%BCr-Medikamente-je-Alter)
  * [Kombinierte Korrelationen aller Parameter](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Kombinierte-Korrelationen-aller-Parameter)
+ * [Vorhersagemodell](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Analysen-und-Ergebnisse#das-vorhersagemodell)
 
 
 
