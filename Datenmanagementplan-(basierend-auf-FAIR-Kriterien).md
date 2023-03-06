@@ -195,6 +195,11 @@ Folgende Dateien werden erstellt unter Beschreibung der benutzten Datenelemente 
   * [[Tabelle Conditions]]
   * [[Tabelle Medications]]
   * [[Tabelle Encounters]]
+* Auflistung aller generierten Metadaten im Data Warehouse 
+  * [Dimensionstabelle rhcpat_df](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-rhcpat_df)
+  * [Dimensionstabelle rhccon_df](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-rhccon_df)
+  * [Dimensionstabelle rhcmed_df](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-rhcmed_df)
+  * [Dimensionstabelle rhcenc_df](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dimensionstabelle-rhcenc_df)
 * Für die Präzisierung der Diagnosen wird diese Ontologie verwendet:
   * [SNOWMED CT](https://www.snomed.org/) 
 * Auflistung aller relevanten Methoden, Programme, log-files
