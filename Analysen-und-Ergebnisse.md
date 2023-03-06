@@ -16,3 +16,5 @@
 
 ### Das Vorhersagemodell 
 Das Vorhersagemodell hat ergeben, dass es für einen Mann im Alter von 40 Jhren mit einer Erkrankungsdiagnose zu 75% wahrscheinlich ist, dass er ca. 500.000$ Gesundheitskosten aufwenden muß. Für eine Frau gleichen Alters wären es ca. 750.000 $.
+
+[Codelink](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/main/Code/ReHealthCo_Prediction.ipynb#scrollTo=Ca-1Et3QXc9D)
