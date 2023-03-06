@@ -157,7 +157,7 @@ Ablage der Faktentabelle in GitHub:
 |Quelldaten |.csv |Google-Drive |Zugang nur intern |
 |RHC-Datenbank |.csv; .db |Google-Drive |Zugang nur intern |
 |Code |.ipynb; .txt |Google-Drive, GitHub-Repositorium |GitHub-Repositorium |
-|Grafiken |? |Google-Drive, GitHub-Repositorium |GitHub-Repositorium |
+|Grafiken | .png; .svg; .txt |Google-Drive, GitHub-Repositorium |GitHub-Repositorium |
 
 
 #### **Datenerhaltung (inkl. Speicherung und Backup)**
