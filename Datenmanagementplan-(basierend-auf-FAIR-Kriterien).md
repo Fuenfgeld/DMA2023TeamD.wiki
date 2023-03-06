@@ -202,7 +202,10 @@ Folgende Dateien werden erstellt unter Beschreibung der benutzten Datenelemente 
   * [Python](https://www.python.org/downloads/)
   * [GitHub](https://github.com/)
   * [SQLite3 online](https://sqliteonline.com/)
-  * [Mermaid](https://mermaid.js.org/intro/) 
+  * [mermaid](https://mermaid.js.org/intro/) 
+  * [simpelshow](https://simpleshow.com/de/)
+  * [Canva](https://www.canva.com/de_de/)
+  * [Camtasia](https://www.techsmith.de/camtasia.html)
 
 #### Versionierung des Codes
 ##### [Rohdatenbank](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/Code/ReHealthCo_Rohdatenbank.ipynb) und [ETL-Prozess](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/Code/ReHealthCo_ETL.ipynb)
@@ -233,7 +236,10 @@ Die Verfügbarmachung und Bereitstellung des [Codes] und des [Data Warehouse] er
 
 * [Fuenfgeld/DMA2023TeamD](https://github.com/Fuenfgeld/DMA2023TeamD)
 
-* Lizenztyp des Code: Apache Lizenz (Alternativen: MIT-Lizens, Creative Commons Lizens) 
-  * [Link zur Lizens](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/LICENSE)
+* Lizenz des Codes: Apache Lizenz 
+  * [Link zur Lizens](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/APACHE%20LICENSE%20CODE)
+
+* Lizenz der Daten: MIT Lizenz
+  * [Link zur Lizenz](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/MIT%20LICENSE%20DATA)
 
 * Urheberrechte: Dr. med. Sabine Sayegh-Jodehl, Tatjana Groß, Jan Eric Schoberer
