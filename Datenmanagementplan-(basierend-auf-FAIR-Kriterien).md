@@ -157,7 +157,7 @@ Ablage der Faktentabelle in GitHub:
 |Quelldaten |.csv |Google-Drive |Zugang nur intern |
 |RHC-Datenbank |.csv; .db |Google-Drive |Zugang nur intern |
 |Code |.ipynb; .txt |Google-Drive, GitHub-Repositorium |GitHub-Repositorium |
-|Grafiken | .png; .svg; .txt |Google-Drive, GitHub-Repositorium |GitHub-Repositorium |
+|Grafiken | .png; .svg; .txt |Google-Drive, [GitHub-Repositorium](https://github.com/Fuenfgeld/DMA2023TeamD/tree/main/Diagramme) |GitHub-Repositorium |
 
 
 #### **Datenerhaltung (inkl. Speicherung und Backup)**
