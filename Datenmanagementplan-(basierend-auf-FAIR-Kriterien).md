@@ -42,7 +42,7 @@ Das Projekt ReHealthCo fokussiert sich auf mögliche Zusammenhänge zwischen ent
 | :- | :- |
 |Programmförderung|Eigenfinanzierung|
 |Geplante Kosten (falls Kosten nicht durch Dritte getragen werden, z.B. für Datenmanagement (FAIRe Daten), Archivierung)|keine|
-|Datum der Erstellung/Änderung DMP, Version|<25-01-2023, Version 1.1>|erste Revision 02.02.2023|
+|Datum der Erstellung/Änderung DMP, Version|<03-03-2023, Version 2>|dritte Revision 06.03.2023|
 
 
 ## **2. Verantwortlichkeiten (Kontaktdaten)**
