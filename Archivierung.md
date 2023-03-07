@@ -2,7 +2,7 @@
 
 # Forschungsdaten reproduzierbar
 links zu Wiki Seiten, Datensätzen und Skript die in Archivpaket mit aufgenommen werden sollen
-Daten in DRYAD abgelegt werden
+Daten in FAIRDOM abgelegt werden
 
 # Lizenzen
 
@@ -11,12 +11,17 @@ Daten in DRYAD abgelegt werden
 
 * Den Daten aus dem ReHealthCo Projekt werden über die Publikation in FAIRDOM ein einzigartiger und persistenter Identifier (HTTP URL) vergeben, über die sie in Zukunft gefunden werden können. Diese kann nach der Publikation mit der DOI der Publikation verknüpft werden. Die erstellten Daten sowie der Code werden am Ende des Projekts sowohl in FARDOM als auch im GitHub Repostory archiviert.
 
-*nDie genaue Beschreibung der Metadaten findet sowohl in der Beschreibung der [Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dokumentation-der-Quelldaten) als auch des [Data Warehouses](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ReHealthCo-Data-Warehouse) statt.
-
+* Die genaue Beschreibung der Metadaten findet sowohl in der Beschreibung der [Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dokumentation-der-Quelldaten) als auch des [Data Warehouses](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ReHealthCo-Data-Warehouse) statt.
 
 ## Accessable
+* Über FAIRDOM und das GitHub Repository sind alle Komponenten des Codes, der Daten und der Metadaten für die Öffentlichkeit zugänglich. Um auf die Daten zuzugreifen wird keine Anmeldung benötigt. Der Code wurde in Google Colab (.ipynb) geschrieben, für die Anwendung des Codes in Google Colab wird eine Google Account benötigt.
 
-## Interoperalbility 
-## Reusability
+## Interoperalble
+* Die Formate anhand welcher der Code und die Daten abgelegt werden ist im Datenmanagementplan unter [Datenspeicherung und Zugriff](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Datenmanagementplan-(basierend-auf-FAIR-Kriterien)#32-datenspeicherung-und-datenzugriff) zu finden. Bei den verwendeten Formaten handelt es sich um gängig verwendete Formate.
+* Die Metadaten enthalten Attribute die Diagnosen enthalten. Bei diesen wurde für die spezifische Dokumentation der SNOWMED-CT verwendet.
+* Google Colab basiert auf der Programmiersprache Python, welche in vielen verschiedenen Umgebungen angewandt werden kann.
 
--> Vorteil zitiert werden
+## Reusable
+* Lizenz für Code und Daten
+* Die Herkunft und Bedeutung der Daten und Metadaten im [Datenmanagementplan](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Datenmanagementplan-(basierend-auf-FAIR-Kriterien)), sowie in den [Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dokumentation-der-Quelldaten) als auch im [Data Warehouse](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ReHealthCo-Data-Warehouse).
+* 
