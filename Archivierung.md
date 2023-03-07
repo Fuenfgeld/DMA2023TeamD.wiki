@@ -6,7 +6,12 @@
 links zu Wiki Seiten, Datensätzen und Skript die in Archivpaket mit aufgenommen werden sollen
 Daten in FAIRDOM abgelegt werden
 
-# Forschungsdaten FAIR
+## GithHub
+## FAIRDOM
+
+# Forschungsdaten entsprechen FAIR
+Die Dokumentation der Forschungsdaten entspricht den FAIR-Kriterien nach Mark D. Wilkinson _et al._ [The FAIR Guiding Principles for scientific data management and stewardship](https://doi.org/10.1038/sdata.2016.18).
+
 ## Findable
 
 * Den Daten aus dem ReHealthCo Projekt werden über die Publikation in FAIRDOM ein einzigartiger und persistenter Identifier (HTTP URL) vergeben, über die sie in Zukunft gefunden werden können. Diese kann nach der Publikation mit der DOI der Publikation verknüpft werden. Die erstellten Daten sowie der Code werden am Ende des Projekts sowohl in FARDOM als auch im GitHub Repostory archiviert.
