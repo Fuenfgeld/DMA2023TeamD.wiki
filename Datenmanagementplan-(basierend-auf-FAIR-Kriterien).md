@@ -207,6 +207,7 @@ Folgende Dateien werden erstellt unter Beschreibung der benutzten Datenelemente 
   * [Python](https://www.python.org/downloads/)
   * [GitHub](https://github.com/)
   * [SQLite3 online](https://sqliteonline.com/)
+  * [FAIRDOM](http://fair-dom.org/about)
   * [mermaid](https://mermaid.js.org/intro/) 
   * [simpelshow](https://simpleshow.com/de/)
   * [Canva](https://www.canva.com/de_de/)
