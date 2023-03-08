@@ -242,7 +242,7 @@ Die Verfügbarmachung und Bereitstellung des [Codes](https://github.com/Fuenfgel
 
 * [Fuenfgeld/DMA2023TeamD](https://github.com/Fuenfgeld/DMA2023TeamD)
 
-* Lizenz des Codes: Apache Lizenz 
+* Lizenz des Codes: Apache 2.0 Lizenz 
   * [Link zur Lizens](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/LICENSE.md)
 
 * Lizenz der Daten: MIT Lizenz
