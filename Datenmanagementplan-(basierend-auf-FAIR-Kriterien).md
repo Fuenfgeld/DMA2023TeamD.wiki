@@ -243,9 +243,9 @@ Die Verfügbarmachung und Bereitstellung des [Codes](https://github.com/Fuenfgel
 * [Fuenfgeld/DMA2023TeamD](https://github.com/Fuenfgeld/DMA2023TeamD)
 
 * Lizenz des Codes: Apache Lizenz 
-  * [Link zur Lizens](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/APACHE%20LICENSE%20CODE)
+  * [Link zur Lizens](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/LICENSE.md)
 
 * Lizenz der Daten: MIT Lizenz
-  * [Link zur Lizenz](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/MIT%20LICENSE%20DATA)
+  * [Link zur Lizenz](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/LICENSE%20DATA)
 
-* Urheberrechte: Dr. med. Sabine Sayegh-Jodehl, Tatjana Groß, Jan Eric Schoberer
+* Urheberrechte: Dr. med. Sabine Sayegh-Jodehl, Tatjana Groß, Jan Eric Schoberer; 2023
