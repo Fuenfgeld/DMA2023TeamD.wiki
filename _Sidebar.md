@@ -48,3 +48,7 @@
  * [Kombinierte Korrelationen aller Parameter](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Kombinierte-Korrelationen-aller-Parameter)
  * [Vorhersagemodell](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Analysen-und-Ergebnisse#das-vorhersagemodell)
 
+# [Archivierung](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Archivierung)
+    * [GitHub](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Archivierung#githhub)
+    * [FAIRDOM](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Archivierung#fairdom)
+  * [Forschungsdaten entsprechen FAIR](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Archivierung#forschungsdaten-entsprechen-fair)
