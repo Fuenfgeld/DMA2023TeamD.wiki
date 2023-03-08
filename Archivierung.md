@@ -34,8 +34,8 @@ Die Dokumentation der Forschungsdaten entspricht den FAIR-Kriterien nach Mark D.
 
 ### Reusable
 * Lizenz für Code und Daten:
-  * Lizenz des Codes: Apache Lizenz 
-    * [Link zur Lizens](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/APACHE%20LICENSE%20CODE)
+  * Lizenz des Codes: Apache 2.0 Lizenz 
+    * [Link zur Lizens](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/LICENSE.md)
   * Lizenz der Daten: MIT Lizenz
     * [Link zur Lizenz](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/MIT%20LICENSE%20DATA)
 * Die Herkunft und Bedeutung der Daten und Metadaten im [Datenmanagementplan](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Datenmanagementplan-(basierend-auf-FAIR-Kriterien)), sowie in den [Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dokumentation-der-Quelldaten) als auch im [Data Warehouse](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ReHealthCo-Data-Warehouse).
