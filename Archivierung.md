@@ -7,9 +7,12 @@ links zu Wiki Seiten, Datensätzen und Skript die in Archivpaket mit aufgenommen
 Daten in FAIRDOM abgelegt werden
 
 ## GithHub
+[GitHub](https://github.com/) ist eine Plattform die bei der Entwicklung von Software den Entwickler bei der Dokumentation (über das Wiki) und Versionierung des Codes unterstützt. Daneben kann GitHub ich genutzt werden um Veränderung im Code zu kontrollieren, indem zum Beispiel Veränderungen in neuem Code mit altem Code abgeglichen wird und den Entwickler auf Bugs aufmerksam macht. <br>
+Zum Abschluss des Projekts  
 ## FAIRDOM
-[FAIRDOM](https://fair-dom.org/about) ist eine öffentliche Initiative, deren Ziel es ist Wissenschaftlern eine Plattform zu bieten, die eigenen Daten nach den FAIR-Kriterien zu archivieren und zur Verfügung zu stellen. Dabei kann der Zugriff auf die Daten auch eingeschränkt werden. 
-Daneben liefert FAIRDOM auch Unterstützung für die Dokumentation der Daten und dem Datenmanagement. Ab einem 1TB Speicherplatz muss vorher Website-Betreiber kontaktiert werden um die Date zu speichern. Unter 1 TB können Daten um sonst gespeichert werden.
+[FAIRDOM](https://fair-dom.org/about) ist eine öffentliche Initiative, deren Ziel es ist Wissenschaftlern eine Plattform zu bieten, die eigenen Daten nach den FAIR-Kriterien zu archivieren und zur Verfügung zu stellen. Dabei kann der Zugriff auf die Daten auch eingeschränkt werden. Von FAIRDOM wird auf viele weitere öffentliche Plattformen verwiesen die Wissen im Bereich Datenmanagement vermitteln. Daneben biete die Plattform auch kostenpflichtige Beratung an. <br>
+Daneben liefert FAIRDOM auch Unterstützung für die Dokumentation der Daten und dem Datenmanagement. Ab einem 1TB Speicherplatz muss vorher Website-Betreiber kontaktiert werden um die Date zu speichern. Unter 1 TB können Daten um sonst gespeichert werden. FAIRDOM ist auf Daten aus dem Bereich Life Sciences spezialisiert. <br>
+Nach Abschluss der Datenverarbeitung werden die erstellten Daten in FAIRDOM archiviert und veröffentlicht.
  
 # Forschungsdaten entsprechen FAIR
 Die Dokumentation der Forschungsdaten entspricht den FAIR-Kriterien nach Mark D. Wilkinson _et al._ [The FAIR Guiding Principles for scientific data management and stewardship](https://doi.org/10.1038/sdata.2016.18).
