@@ -43,7 +43,7 @@ Die Pseudonymisierung findet vorerst in der Relation 'patients' statt. Dabei wir
 
 * [Link zum Code RHC_PSEUDONYM](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/dev_branch_EDA_Prediction/Code/ReHealthCo_ETL.ipynb#scrollTo=O788JFWG51i-)
  
-**Schlüsseltabelle** - als csv in drive??? <br>
+**Schlüsseltabelle** <br>
 Im Schritt der Pseudonymisierung wird eine Schlüsseltabelle erstellt. Gleichsam des vorangegangenen Schrittes wird 'Id' wird der Index in 'RHC-PSEUDONYM' umbenannt und ein neuer Index erstellt. Mittels der Schlüsseltabelle ist es für die Verantwortlichen möglich auch die Pseudonymisierung der Patienten wieder rückgängig zu machen, um zum Beispiel zur Faktentabelle neue Daten hinzuzufügen. 
 
 |Relation Quelldatenbank |IndexNummer Schlüsselattribut |Pseudonym |Relation Data Warehouse|
