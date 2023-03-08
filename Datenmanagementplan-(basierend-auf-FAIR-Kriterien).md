@@ -114,7 +114,7 @@ Nachdem die benötigten Daten im ETL-Prozess in einer Faktentabelle zusammengefa
 * [Code Prediction-Prozess](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/Code/ReHealthCo_EDA.ipynb)
 * [Wiki Analysen und Ergebnisse](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Analysen-und-Ergebnisse)
 
-Zum Abschluss wird die Archivierung dokumentiert, um die Form der Reusability des Projektes ReHealthCo festzuhalten. Dazu wird beschrieben von wo Zugriff auf das Projekt ermöglicht wird. Daneben wird bestätigt, dass die Forschungsdaten den FAIR Kriterien entsprechen.
+Zum Abschluss wird die Archivierung dokumentiert, um der Umgang mit den Daten für Dritte  des Projektes ReHealthCo festgehalten (Reusability). Dazu wird beschrieben von wo Zugriff auf das Projekt ermöglicht wird. Daneben wird bestätigt, dass die Forschungsdaten den FAIR Kriterien entsprechen.
 
 * [Link zur Archierung (WIKI)](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Archivierung)
 * [Link zu FAIR](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Archivierung#forschungsdaten-entsprechen-fair)
