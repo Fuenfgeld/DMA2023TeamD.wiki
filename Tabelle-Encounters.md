@@ -1,8 +1,8 @@
 ### Spalten
 Die **Tabelle Encounters** enthält Informationen über Begegnungen der Patient:innen mit der Gesundheitseinrichtung. Die folgenden Spalten beschreiben die erhobenen Werte:
 
-|   | Bezeichnung  | Datentyp | Inhaltsbeschreibung | Link zur verbundenen Tabellen |Index | Index Name | Index Typ | 
-|---| ------------ | -------- | ------------------- | ------------------- |------| --------- |------------ |
+|   | Bezeichnung  | Datentyp | Inhaltsbeschreibung | Link zur verbundenen Tabellen |
+|---| ------------ | -------- | ------------------- | ------------------- |
 | :key: | Id | UUID | Primärschlüssel. Eindeutiger Identifikator der Begegnung |
 | | Start | iso8601 UTC Date (`yyyy-MM-dd'T'HH:mm'Z'`) | Das Datum und die Uhrzeit des Beginns der Begegnung |
 | | Stop | iso8601 UTC Date (`yyyy-MM-dd'T'HH:mm'Z'`) | Datum und Uhrzeit des Abschlusses der Begegnung |
@@ -20,7 +20,29 @@ Die **Tabelle Encounters** enthält Informationen über Begegnungen der Patient:
 | | ReasonDescription | String |Beschreibung des Codes des Grundes der Begegnung|
 
 
-### SQL-Statements zur Herstellung der Tabelle Encounters in der Rohdatenbank
+### [SQL-Statements zur Herstellung der Tabelle Encounters in der Rohdatenbank](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/source_dbs/sql_create.txt)
+```
+CREATE TABLE IF NOT EXISTS encounters (
+			   Id STRING,
+			   START DATE,
+                           STOP DATE,
+                           PATIENT STRING,
+                           ORGANIZATION	STRING,
+                           PROVIDER STRING,
+			   PAYER STRING,
+			   ENCOUNTERCLASS STRING,
+			   CODE	STRING,
+			   DESCRIPTION STRING,
+                           BASE_ENCOUNTER_COST INTEGER,
+			   TOTAL_CLAIM_COST INTEGER,
+			   PAYER_COVERAGE INTEGER,
+                           REASONCODE STRING,
+                           REASONDESCRIPTION STRING,
+			   DATENBANKART STRING,
+                           FOREIGN KEY (PATIENT)
+                              REFERENCES patients (Id) 
+                       );
+```
 
 ### Link zum Code, der die Relation Conditions aus den Datenbank Asthma Covid19 und Metabolic_Syndrom_Disease einließt
 * [Code](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/main/Code/ReHealthCo_Rohdatenbank.ipynb#scrollTo=ioHW41SabnCE)
