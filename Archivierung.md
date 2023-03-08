@@ -8,7 +8,9 @@ Daten in FAIRDOM abgelegt werden
 
 ## GithHub
 ## FAIRDOM
-
+[FAIRDOM](https://fair-dom.org/about) ist eine öffentliche Initiative, deren Ziel es ist Wissenschaftlern eine Plattform zu bieten, die eigenen Daten nach den FAIR-Kriterien zu archivieren und zur Verfügung zu stellen. Dabei kann der Zugriff auf die Daten auch eingeschränkt werden. 
+Daneben liefert FAIRDOM auch Unterstützung für die Dokumentation der Daten und dem Datenmanagement. Ab einem 1TB Speicherplatz muss vorher Website-Betreiber kontaktiert werden um die Date zu speichern. Unter 1 TB können Daten um sonst gespeichert werden.
+ 
 # Forschungsdaten entsprechen FAIR
 Die Dokumentation der Forschungsdaten entspricht den FAIR-Kriterien nach Mark D. Wilkinson _et al._ [The FAIR Guiding Principles for scientific data management and stewardship](https://doi.org/10.1038/sdata.2016.18).
 
