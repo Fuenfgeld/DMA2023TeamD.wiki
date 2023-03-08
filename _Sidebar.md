@@ -48,7 +48,3 @@
  * [Kombinierte Korrelationen aller Parameter](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Kombinierte-Korrelationen-aller-Parameter)
  * [Vorhersagemodell](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Analysen-und-Ergebnisse#das-vorhersagemodell)
 
-# [Archivierung](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Archivierung)
-  
-
-
