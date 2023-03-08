@@ -10,11 +10,11 @@ Zur Herstellung eines **Stammdatensatz** in einer Rohdatenbank werden Daten der 
 ![Kombination der Module](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/Diagramme/DW_Schema.png)
 
 ## Datenbankschema
-Exemplarisch wird hier das Relationsschema für die COVID 19 Datenbank gezeigt:
+Exemplarisch wird hier das Relationsschema für einer der kombinierten Datenbank gezeigt:
 
 ```mermaid
 ---
-title: ER-Modell der ReHealthCo Rohdatenbank
+title: ER-Modell einer Komponente der ReHealthCo Rohdatenbank
 ---
 
 erDiagram
