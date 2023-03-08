@@ -10,6 +10,7 @@
   * [Datenmanagement](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Datenmanagementplan-%28basierend-auf-FAIR-Kriterien%29#3-datenmanagement)
   * [Systemumgebung und verwendete Tool](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Datenmanagementplan-%28basierend-auf-FAIR-Kriterien%29#33-datendokumentation-und-metadaten-erstellen)
   * [Datenschutzfolgenabschätzung DSFA](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Datenschutzfolgenabsch%C3%A4tzung-DSFA)
+  * [Archivierung](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Archivierung)
 
 # [[Dokumentation der Quelldaten]]
   * [ReHealthCo verwendete Rohdaten](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Dokumentation-der-Quelldaten#rehealthco-verwendete-rohdaten)
