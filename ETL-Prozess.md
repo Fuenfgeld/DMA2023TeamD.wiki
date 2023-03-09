@@ -1,5 +1,3 @@
-[#50](https://github.com/Fuenfgeld/DMA2023TeamD/issues/50)
-
 ETL steht für Extraktion, Transformation sowie Laden und wird genutzt um Daten aus verschiedenen Quellen in eine Datenbank zu laden und aufzuarbeiten. Anhand des ETL-Prozesses werden die Quelldaten in einer Datenbank zusammengeführt. Innerhalb der ausgewählten Relationen werden Attribute ausgewählt, die für die Beantwortung der Fragestellung benötigt werden. Dabei werden alle Attribute pseudonymisiert, die benötigt werden und auf private Patientendaten schließen lassen. Außerdem werden alle Daten ausgeschlossen, die die Anonymität der Patienten gefährden und nicht der Beantwortung der Hypothese dienen. Ergänzend erfolgte eine Umbenennung der Attribute mit Anfügen eines Suffix, um auch nach Tabellenvereinigung die Ursprungstabelle identifizieren zu können.
 
 Der gesamte Code der den ETL-Prozess durchführt, befindet sich hier:
