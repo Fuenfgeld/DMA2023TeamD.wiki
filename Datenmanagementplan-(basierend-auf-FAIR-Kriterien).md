@@ -1,5 +1,3 @@
-[#27](https://github.com/Fuenfgeld/DMA2023TeamD/issues/27)
-
 ## **Inhaltsverzeichnis**
 
 **1.** [**Administrative Daten**](#1-administrative-daten)
@@ -80,8 +78,6 @@ Die Quelldatendokumentation, anhand welcher das ReHealthCo-Projekt bearbeitet wi
 
 Die Quelldaten werden Anhand des ETL-Prozesses verarbeitet (ETL -> Extract, Transform, Load). Dabei werden zuerst die Daten der drei Krankheitsbilder zusammengeführt. Daraufhin wird eine Selektion der Attribute in den vier Relationen durchgeführt, damit die Relationen spezifisch auf die Hypothese zugeschnitten werden. Außerdem findet im selben Schritt die Anonymisierung statt, um Personenbezogene Daten die nicht für die Fragestellung benötigt werden zu entfernen. Zuletzt wird im ETL-Prozess die Pseudonymisierung und die Transformation der Daten durchgeführt.
 
-**Die Datenbank wurde auf doppelt vorliegende Daten getestet. Außerdem wurden die Ausreiser aus der Datenbank entfernt. (dokumentation)**
-
 Die Dokumentation des ETL-Prozesses ist hier zu finden:
 
 * [ETL-Prozess](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/ETL-Prozess) 
@@ -108,7 +104,7 @@ Der Code der die Dimensionstabellen zu einer Faktentabelle zusammenführt, ist h
 
 * [Code Data Warehouse](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/main/Code/ReHealthCo_ETL.ipynb#scrollTo=z3FN0qX3jmul) 
 
-Nachdem die benötigten Daten im ETL-Prozess in einer Faktentabelle zusammengefasst wurden, werden sie anhand des EDA-Prozess und Prediction-Prozess analysiert. Die Ergebnisse der Analyse werden in diesem Wiki unter 'Analysen und Ergebnisse' zusammengefasst.
+Nachdem die benötigten Daten im ETL-Prozess in einer Faktentabelle zusammengefasst wurden, werden sie anhand des EDA-Prozess und Prediction-Prozess analysiert, Ausreiser wurden aus der Datenbank entfernt. [Codelink](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/main/Code/ReHealthCo_EDA.ipynb#scrollTo=1He59vjvusC7) Die Ergebnisse der Analyse werden in diesem Wiki unter 'Analysen und Ergebnisse' zusammengefasst.
 
 * [Code EDA-Prozess](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/Code/ReHealthCo_EDA.ipynb) 
 * [Code Prediction-Prozess](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/Code/ReHealthCo_EDA.ipynb)
