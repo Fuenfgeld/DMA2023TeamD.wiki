@@ -20,7 +20,7 @@ Die Dokumentation der Forschungsdaten entspricht den FAIR-Kriterien nach Mark D.
 ## Accessable
 * Über FAIRDOM und das GitHub Repository sind alle Komponenten des Codes, der Daten und der Metadaten für die Öffentlichkeit zugänglich. Um auf die Daten zuzugreifen wird keine Anmeldung benötigt. Der Code wurde in Google Colab (.ipynb) geschrieben, für die Anwendung des Codes in [Google Colab](https://colab.research.google.com/) wird eine Google Account benötigt.
 
-## Interoperalble
+## Interoperable
 * Die Formate anhand welcher der Code und die Daten abgelegt werden ist im Datenmanagementplan unter [Datenspeicherung und Zugriff](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Datenmanagementplan-(basierend-auf-FAIR-Kriterien)#32-datenspeicherung-und-datenzugriff) zu finden. Bei den verwendeten Formaten handelt es sich um gängig verwendete Formate.
 * Die Metadaten enthalten Attribute die Diagnosen enthalten. Bei diesen wurde für die spezifische Dokumentation der [SNOWMED CT](https://www.snomed.org/)  verwendet.
 * Google Colab basiert auf der Programmiersprache [Python](https://www.python.org/downloads/), welche in vielen verschiedenen Umgebungen angewandt werden kann.
