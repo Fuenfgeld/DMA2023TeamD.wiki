@@ -1,5 +1,3 @@
-#6 [Datenmodell](https://github.com/Fuenfgeld/DMA2023TeamD/issues/6)
-
 # ReHealthCo verwendete Quelldaten (Rohdaten)
 
 
