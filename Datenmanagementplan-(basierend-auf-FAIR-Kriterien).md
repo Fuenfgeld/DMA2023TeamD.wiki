@@ -104,9 +104,10 @@ Der Code der die Dimensionstabellen zu einer Faktentabelle zusammenführt, ist h
 
 * [Code Data Warehouse](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/main/Code/ReHealthCo_ETL.ipynb#scrollTo=z3FN0qX3jmul) 
 
-Nachdem die benötigten Daten im ETL-Prozess in einer Faktentabelle zusammengefasst wurden, werden sie anhand des EDA-Prozess und Prediction-Prozess analysiert, Ausreiser wurden aus der Datenbank entfernt. [Codelink](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/main/Code/ReHealthCo_EDA.ipynb#scrollTo=1He59vjvusC7) Die Ergebnisse der Analyse werden in diesem Wiki unter 'Analysen und Ergebnisse' zusammengefasst.
+Nachdem die benötigten Daten im ETL-Prozess in einer Faktentabelle zusammengefasst wurden, werden sie anhand des EDA-Prozess und Prediction-Prozess analysiert, Ausreiser wurden aus der Datenbank entfernt. Die Ergebnisse der Analyse werden in diesem Wiki unter 'Analysen und Ergebnisse' zusammengefasst.
 
 * [Code EDA-Prozess](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/Code/ReHealthCo_EDA.ipynb) 
+  * [Code Ausreisser entfernen](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamD/blob/main/Code/ReHealthCo_EDA.ipynb#scrollTo=1He59vjvusC7)
 * [Code Prediction-Prozess](https://github.com/Fuenfgeld/DMA2023TeamD/blob/main/Code/ReHealthCo_EDA.ipynb)
 * [Wiki Analysen und Ergebnisse](https://github.com/Fuenfgeld/DMA2023TeamD/wiki/Analysen-und-Ergebnisse)
 
