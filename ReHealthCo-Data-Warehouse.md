@@ -1,5 +1,3 @@
-[#54](https://github.com/Fuenfgeld/DMA2023TeamD/issues/54) 
-
 # Stern-Schema
 
 ```mermaid
