@@ -1,4 +1,3 @@
-[#128](https://github.com/Fuenfgeld/DMA2023TeamD/issues/128)
 
 ## GithHub
 [GitHub](https://github.com/) ist eine Plattform die bei der Entwicklung von Software den Entwickler bei der Dokumentation (über das Wiki) und Versionierung des Codes unterstützt. Daneben kann GitHub ich genutzt werden um Veränderung im Code zu kontrollieren, indem zum Beispiel Veränderungen in neuem Code mit altem Code abgeglichen wird und den Entwickler auf Bugs aufmerksam macht. <br>
